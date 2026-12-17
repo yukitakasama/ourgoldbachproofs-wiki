@@ -48,3 +48,28 @@ jobs:
             echo "::error::Generated content or site/dist is out of date. Run the generation commands locally and commit the result."
             exit 1
           fi
+
+  encyclopedia:
+    name: Build and check self-hosted encyclopedia (isolated)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Build and check encyclopedia
+        working-directory: encyclopedia
+        run: |
+          node scripts/build.mjs
+          node scripts/check.mjs
+
+      - name: Verify encyclopedia/dist is committed
+        run: |
+          if ! git diff --exit-code; then
+            echo "::error::encyclopedia/dist is out of date. Run node scripts/build.mjs in encyclopedia/ and commit the result."
+            exit 1
+          fi

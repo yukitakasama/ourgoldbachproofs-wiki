@@ -9,6 +9,7 @@
 - **事实错误、过时信息、措辞争议、来源不足**：先开 [事实更正](https://github.com/yukitakasama/ourgoldbachproofs-wiki/issues/new?template=fact-correction.md) 或 [补充信源](https://github.com/yukitakasama/ourgoldbachproofs-wiki/issues/new?template=source-suggestion.md) Issue。涉及活动主线与主体关系、名称沿革、组织关系、成果核验状态等敏感口径时，请先讨论再改正文。
 - **错别字、断链、样式/脚本小修复**：可直接 PR。
 - **较大改写或新增页面**：先开 Issue 说明范围与拟用信源，避免重复劳动。
+- **自建百科站（`encyclopedia/`）的口径/匿名/隐私问题**：`people.md` 名单来自项目方口径且未经独立核实；如本人希望更正、匿名或撤下信息，请通过 Issue 简要说明（不要公开贴私人信息），由维护者处理。
 - **安全问题、隐私、凭据或侵权**：不要公开贴出敏感内容，先通过 Issue 简要说明，由维护者私下联系。
 
 ## 2. 证据要求
@@ -106,7 +107,26 @@ summary: 一句话摘要（用于 meta description 与搜索）
 - 为未提交草稿；合并前需按 `提交说明与关注度评估.md` 复核关注度、利益冲突与来源。
 - 修改草稿后保持 Markdown 与 wikitext 两版内容一致，并更新提交说明中的待办与风险清单。
 
-## 6. PR 检查清单
+## 6. 自建百科站（encyclopedia/）与隔离
+
+`encyclopedia/` 是项目方自建百科站 **ourgoldbachproofs百科**（项目方口径版），与 `wikimedia/`、公开 Wiki（`content/`、`site/`）严格隔离：
+
+- 目录与构建链独立：`encyclopedia/src/pages/*.md` + `encyclopedia/scripts/` → `encyclopedia/dist/`；零 npm 依赖、无外部请求。内容更详细，允许收录项目方口径（项目方提供的自建站素材），但与公开 Wiki 是两套内容，不要在两套页面之间复制未标注的口径。
+- **口径标注是硬性要求**：仅见项目方口径草稿/自述的人名、分工、内部数字、未公开里程碑，必须用 `:::project … :::` 块或 `<span class="tag project">项目方口径</span>` 显式标注；公开来源与项目方口径冲突时以公开来源为准，并在 `encyclopedia/src/pages/sources.md` 记录更正。不得写联系方式、密钥、私聊原文、服务器 IP、未发布模型型号等隐私/敏感信息；未公开真名用化名/公开称呼。
+- **隔离**：`encyclopedia/` 的源码与构建产物不得引用 `wikimedia/`、`site/`、`content/`、`research/` 的文件或页面；`wikimedia/` 草稿不得引用 `encyclopedia/` 或本仓库作为来源。修改 `encyclopedia/` 时不要顺带修改 `wikimedia/`、`content/`、`site/`（除非另有明确需求）。
+- **构建与校验**：
+
+```bash
+cd encyclopedia
+node scripts/build.mjs      # 重建 dist/
+node scripts/check.mjs      # 校验 8 页、frontmatter、内链/锚点、隔离性与 dist 完整性
+python3 -m http.server 8090 --directory dist   # 可选本地预览
+```
+
+- 改 `encyclopedia/src/pages/`、`src/assets/` 或 `scripts/` 后必须重建 `dist/` 并提交；CI 会检查生成物一致性。`encyclopedia/preview/` 的截图与说明属于预览交付物，更新自建站后可按 `encyclopedia/preview/README.md` 重新截图。
+- 引擎、组件 class、指令与页面结构约定见 [encyclopedia/README.md](encyclopedia/README.md) 与 `encyclopedia/src/pages/` 现有用法。
+
+## 7. PR 检查清单
 
 - [ ] 事实类改动附原始 URL、访问日期、原文依据与来源层级。
 - [ ] 没有把候选/D 级线索、自评、条件结论或手稿写成已核实事实。
@@ -114,31 +134,33 @@ summary: 一句话摘要（用于 meta description 与搜索）
 - [ ] 名称与合并口径与 `content/pages/naming.md` 一致（前身为 MYGO 与 Our Proof；更正记录保留）。
 - [ ] 已运行生成链（脚注 → sources → review）并检查生成物已纳入提交。
 - [ ] `cd site && npm run test:content` 通过；引擎改动另跑 `npm run test`。
+- [ ] 自建站改动仅限 `encyclopedia/`；项目方口径内容已显式标注；`cd encyclopedia && node scripts/build.mjs && node scripts/check.mjs` 通过且 `dist/` 已更新。
+- [ ] 未引入跨版本引用：`encyclopedia/` 不引用 `wikimedia/`、`site/`、`content/`、`research/`；`wikimedia/` 不引用 `encyclopedia/`。
 - [ ] 未提交 `node_modules/`、`dist-test/`、`__pycache__/`、密钥或个人敏感信息。
 - [ ] 单个 PR 聚焦一个主题；提交信息能说明“改了什么、依据是什么”。
 
-## 7. 审核与合并
+## 8. 审核与合并
 
 - 维护者会核对来源、证据层级与测试结果；必要时在 PR 中请求补充材料。
 - 涉及事实口径、名称沿革、活动/组织关系或争议性表述的改动，需在 Issue 中形成一致意见后再合并。
 - 合并后 CI 会重新运行生成链并校验生成物一致性、链接/锚点与交互测试。
 - 重要修订会在页面的“更正记录”或 `research/context.md` 的修订说明中留痕；请勿删除历史更正记录。
 
-## 8. 行为规范
+## 9. 行为规范
 
 - 对事不对人，以证据与可核查来源讨论；不进行人身攻击、骚扰、歧视或泄露他人隐私。
 - 不冒充活动发起方、组织、负责人、研究者或平台官方；不伪造来源、截图、CI 结果或署名。
 - 尊重许可与署名：引用第三方内容时保留出处与许可，不把他人成果写成自己的。
 - 维护者有权编辑、延迟或拒绝不符合上述规则的贡献，并可在必要时隐藏不当内容。
 
-## 9. 许可与署名
+## 10. 许可与署名
 
-- 文字与数据整理：CC BY 4.0（[LICENSE](LICENSE)），署名 yukitakasama（DSH 智能体协助编写）；`wikimedia/` 草稿同此许可与署名。
+- 文字与数据整理：CC BY 4.0（[LICENSE](LICENSE)），署名 yukitakasama（DSH 智能体协助编写）；`wikimedia/` 草稿与 `encyclopedia/` 内容同此许可与署名；自建百科站中标注为项目方口径的内容权利归项目方，仅作整理与显式标注。
 - 代码：MIT（[LICENSE-CODE](LICENSE-CODE)），© 2026 yukitakasama。
 - 第三方截图、引文与依赖保留各自许可：见 [NOTICE](NOTICE) 与 `site/package-lock.json`。
 - 信源仓库 *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry*：CC BY 4.0（数据与文档）、MIT（脚本），署名 yukitakasama，<https://github.com/yukitakasama/goldbach-sources>。
 
-## 10. 提交信息与分支
+## 11. 提交信息与分支
 
 - 建议小步提交，信息以中文或英文说明“改了什么 + 依据”，例如：`naming: 记录 2026-12-17 前身构成更正（据项目方说明）`。
 - 可直接在 fork 上建分支发 PR；不需要改历史提交。维护者可能 squash 合并。

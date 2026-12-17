@@ -3,9 +3,10 @@
 本仓库采用分范围许可：
 
 - **wiki 内容与文档**（`content/`、`review/`、`wikimedia/`、`research/` 中的文字、数据整理与研究底稿、根目录文档）：**CC BY 4.0**，见 [LICENSE](LICENSE)。署名：**yukitakasama（DSH 智能体协助编写）**。建议的引用形式见下。
-- **代码**（`site/scripts/`、`site/assets/` 中的 JavaScript/CSS、`research/*.py` 等）：**MIT**，见 [LICENSE-CODE](LICENSE-CODE)，© 2026 yukitakasama。
-- **构建依赖**：按 `site/package-lock.json` 中各自的许可证使用；不包含在本仓库的许可范围内。
-- **站点产物** `site/dist/`：由其源内容（CC BY 4.0）与代码（MIT）构建而成；第三方内容适用下方例外。
+- **自建百科站内容**（`encyclopedia/src/`、`encyclopedia/dist/`、`encyclopedia/preview/` 中的文字与数据整理）：**CC BY 4.0**，署名 **yukitakasama（DSH 智能体协助编写）**。其中明确标注为「项目方口径」的陈述来自项目方提供或自述，相关材料权利归项目方；本站仅作整理与口径标注，未独立核实。引用时请保留「项目方口径」标注与更正说明。
+- **代码**（`site/scripts/`、`site/assets/`、`encyclopedia/scripts/`、`encyclopedia/src/assets/` 中的 JavaScript/CSS、`research/*.py` 等）：**MIT**，见 [LICENSE-CODE](LICENSE-CODE)，© 2026 yukitakasama。
+- **构建依赖**：按 `site/package-lock.json` 中各自的许可证使用；`encyclopedia/` 无 npm 依赖。不包含在本仓库的许可范围内。
+- **站点产物** `site/dist/` 与 `encyclopedia/dist/`：由其源内容（CC BY 4.0）与代码（MIT）构建而成；第三方内容适用下方例外。
 
 ## 建议引用
 
@@ -14,6 +15,8 @@
 引用信源库 *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry* 时，请保留 **“Source Registry by yukitakasama, CC BY 4.0”** 并链接 <https://github.com/yukitakasama/goldbach-sources>。
 
 `wikimedia/` 中的中文维基百科条目草稿（Markdown 与 wikitext）、提交说明与关注度评估同样按 CC BY 4.0 授权、署名 yukitakasama（DSH 智能体协助编写）；它们是**未提交草稿**，不并入 `content/pages/`、审阅稿或站点；提交与再利用前须按 [wikimedia/提交说明与关注度评估.md](wikimedia/提交说明与关注度评估.md) 复核来源、关注度与利益冲突，并遵守维基百科的许可与引用要求。
+
+`encyclopedia/` 是项目方自建百科站（ourgoldbachproofs百科），与 `wikimedia/`、`site/`、`content/` 严格隔离：其源码、构建产物与预览不引用 Wikimedia 草稿、公开 Wiki 页面或研究底稿；自建站允许收录项目方口径信息，但必须显式标注，不得作为 Wikimedia 草稿的来源，也不代表独立第三方核验。
 
 ## 第三方内容与例外
 

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ourgoldbachproofs百科">
+  <rect width="64" height="64" rx="14" fill="#0d2238"/>
+  <rect x="7" y="7" width="50" height="50" rx="10" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="1.5"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#f6f2e8">1+1</text>
+  <circle cx="49" cy="17" r="4" fill="#e0703c"/>
+</svg>
