@@ -85,9 +85,16 @@ function press(win, el, key, extra) {
 function pickTerm(page) {
   const text = String(page.text || '');
   const lowerText = text.toLowerCase();
-  const cands = [page.title, page.nav]
+  // 优先取正文里一定出现、且不含会被 NFKC 改写的全角符号/空白的标题词
+  // （headings 来自渲染后的 h2/h3）；否则标题词可能只出现在索引摘要而不在正文，
+  // 或因为高亮匹配未做 NFKC 归一而落空，导致高亮测试误报。
+  const clean = /^[\u4e00-\u9fffA-Za-z0-9_+.-]{2,}$/;
+  const cands = (Array.isArray(page.headings) ? page.headings : []).concat([page.title, page.nav])
     .filter(function (s) { return s && String(s).trim(); })
     .map(function (s) { return String(s).trim().split(/\s+/)[0]; });
+  for (const cand of cands) {
+    if (cand && clean.test(cand) && lowerText.indexOf(cand.toLowerCase()) !== -1) return cand;
+  }
   for (const cand of cands) {
     if (cand && lowerText.indexOf(cand.toLowerCase()) !== -1) return cand;
   }
@@ -252,15 +259,15 @@ section('3. 搜索结果落地页：?q= 高亮与清除');
 // ============================================= 4. 语法页与原始 HTML =====
 section('4. 语法特性：infobox、callout、参考列表');
 {
-  const org = boot('organization.html');
-  check('infobox 容器（::: infobox）渲染为 aside.infobox', !!org.doc.querySelector('aside.infobox') && !!org.doc.querySelector('aside.infobox .infobox-title') && !!org.doc.querySelector('aside.infobox table'));
+  const platform = boot('platform.html');
+  check('infobox 容器（::: infobox）渲染为 aside.infobox', !!platform.doc.querySelector('aside.infobox') && !!platform.doc.querySelector('aside.infobox .infobox-title') && !!platform.doc.querySelector('aside.infobox table'));
   const naming = boot('naming.html');
-  const orgCallouts = org.doc.querySelectorAll('.callout').length;
+  const platformCallouts = platform.doc.querySelectorAll('.callout').length;
   const namingCallouts = naming.doc.querySelectorAll('.callout').length;
-  check('callout 容器（::: callout）渲染为 .callout', orgCallouts + namingCallouts >= 1, 'org=' + orgCallouts + ' naming=' + namingCallouts);
+  check('callout 容器（::: callout）渲染为 .callout', platformCallouts + namingCallouts >= 1, 'platform=' + platformCallouts + ' naming=' + namingCallouts);
   const sources = boot('sources.html');
   check('信源页含自动目录', sources.doc.querySelectorAll('#toc a').length >= 5, 'toc=' + sources.doc.querySelectorAll('#toc a').length);
-  check('语法页无脚本异常', org.errors.length === 0 && naming.errors.length === 0 && sources.errors.length === 0, org.errors.concat(naming.errors, sources.errors).join(' | '));
+  check('语法页无脚本异常', platform.errors.length === 0 && naming.errors.length === 0 && sources.errors.length === 0, platform.errors.concat(naming.errors, sources.errors).join(' | '));
 }
 
 // ======================================================= 5. file:// 兼容 =====

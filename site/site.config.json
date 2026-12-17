@@ -1,15 +1,15 @@
 {
-  "siteTitle": "OurGoldbachProofs Wiki",
+  "siteTitle": "哥德巴赫猜想 AI 众包协作 Wiki",
   "lang": "zh-CN",
   "snapshotDate": "2026-12-16",
   "snapshotLabel": "资料截至 2026-12-16 快照",
-  "pageNote": "资料截至 2026-12-16 快照；动态信息（如组织、仓库与平台状态）均以该日期为准。",
+  "pageNote": "资料截至 2026-12-16 快照；动态信息（如活动进展、协作平台、仓库与组织状态）均以该日期为准。",
   "pagesDir": "../content/pages",
   "placeholderDir": "placeholder-pages",
   "contentAssetsDir": "../content/assets",
   "staticDir": "static",
   "outDir": "dist",
-  "expectedPages": ["index", "history", "organization", "repositories", "results", "publishing", "naming", "sources"],
+  "expectedPages": ["index", "history", "platform", "results", "repositories", "publishing", "naming", "sources"],
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -22,5 +22,5 @@
     "url": "https://github.com/yukitakasama/goldbach-sources",
     "license": "CC BY 4.0"
   },
-  "footerDisclaimer": "本站为独立编写的百科资料，非 OurGoldbachProofs 官方站点。"
+  "footerDisclaimer": "本站为独立编写的百科资料，非 OurGoldbachProofs、Goldbach Proofs、Our Proof 或知乎官方站点。"
 }

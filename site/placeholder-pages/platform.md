@@ -1,20 +1,20 @@
 ---
-title: 定位与治理（占位）
-slug: organization
-nav: 定位与治理
+title: 协作平台与机制（占位）
+slug: platform
+nav: 平台
 order: 3
-summary: 占位治理页：演示原始 HTML 提示框与 infobox、任务列表、代码块和锚点。
+summary: 占位平台页：演示原始 HTML 提示框与 infobox、任务列表、代码块和锚点。
 ---
 
-> **占位说明**：本页为语法自测用的示例内容，不构成对任何组织治理结构的真实描述。
+> **占位说明**：本页为语法自测用的示例内容，不构成对任何协作平台、活动组织或治理结构的真实描述。
 
 ## 定位
 
-占位段落：说明该条目在整站中的位置，以及与[历史沿革](history.md)、[仓库总览](repositories.md)的关系。
+占位段落：说明该条目在整站中的位置，以及与[发展历程](history.md)、[仓库总览](repositories.md)的关系。
 
-## 治理与协作
+## 协作平台与机制
 
-本页的 H2 标题“治理与协作”可作为锚点目标：`[定位与治理](organization.md#治理与协作)`。标题锚点自动生成，鼠标悬停可见 `#` 链接。
+本页的 H2 标题“协作平台与机制”可作为锚点目标：`[协作平台](platform.md#协作平台与机制)`。标题锚点自动生成，鼠标悬停可见 `#` 链接。
 
 - [x] 示例任务：已完成项（只读勾选）
 - [ ] 示例任务：未完成项
@@ -48,6 +48,6 @@ branch: main
 status: placeholder
 ```
 
-行内代码示例：`math-repository-standard`。另见[发布与归档](publishing.md)与[名称与关系](naming.md)。[^demo-org]
+行内代码示例：`math-repository-standard`。另见[发布与归档](publishing.md)与[名称与关系](naming.md)。[^demo-platform]
 
-[^demo-org]: 占位治理脚注：示例来源 <https://example.com/organization>。
+[^demo-platform]: 占位平台脚注：示例来源 <https://example.com/platform>。

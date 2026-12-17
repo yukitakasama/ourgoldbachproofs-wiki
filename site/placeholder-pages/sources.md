@@ -1,7 +1,7 @@
 ---
 title: 信源与引用（占位）
 slug: sources
-nav: 信源与引用
+nav: 信源
 order: 8
 summary: 占位信源页：演示脚注集中引用、外部链接、引用格式与代码块。
 ---
@@ -27,6 +27,10 @@ summary: 占位信源页：演示脚注集中引用、外部链接、引用格�
 - [带路径的示例链接](https://example.com/path?query=1&x=2)
 
 > 占位引述：本段用于演示引用样式，无实际含义。
+
+## 信源库与更正
+
+正式站点的信源库、逐条核对方式与全部参考条目由 `research/footnotes.json` 与生成脚本统一维护；本占位页只演示引用格式，不列真实信源。发现事实错误或缺失署名时，请按 `CONTRIBUTING.md` 提交 Issue。
 
 [^demo-src-1]: 占位信源一：示例记录 `demo-source-1`（占位）。<https://example.com/source-1>
 [^demo-src-2]: 占位信源二：示例记录 `demo-source-2`（占位）。<https://example.com/source-2>

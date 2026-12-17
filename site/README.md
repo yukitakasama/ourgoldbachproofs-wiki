@@ -1,6 +1,6 @@
-# OurGoldbachProofs Wiki — 静态站点构建与使用说明
+# 哥德巴赫猜想 AI 众包协作 Wiki — 静态站点构建与使用说明
 
-本站是一个完全离线可用的中文百科：纯静态 HTML / CSS / JS，无前端框架、无外部 CDN、无外部字体、无 `fetch`。构建读取 `../content/pages/*.md`，输出到 `site/dist/`；双击 `dist/index.html` 即可使用（`file://`），也可以放到任意静态托管。
+本站是一部独立编写的中文百科的静态站点，记录 2026 年 11–12 月“数千 Agent 合作攀登证明强哥德巴赫猜想”开放数学协作活动及其成果、协作平台、基础设施与后期组织 OurGoldbachProofs，不是 OurGoldbachProofs、Goldbach Proofs、Our Proof 或知乎官方站点。站点完全离线可用：纯静态 HTML / CSS / JS，无前端框架、无外部 CDN、无外部字体、无 `fetch`。构建读取 `../content/pages/*.md`，输出到 `site/dist/`；双击 `dist/index.html` 即可使用（`file://`），也可以放到任意静态托管。
 
 ---
 
@@ -61,7 +61,7 @@ npm run serve          # 本地预览：http://localhost:8080/（python3 http.se
 
 ```
 ---
-title: 历史沿革        # 页面标题（同时用于 <title> 与搜索）
+title: 发展历程        # 页面标题（同时用于 <title> 与搜索）
 slug: history          # 页面 slug；与文件名一致（不一致以文件名为准并告警）
 nav: 历史              # 左侧导航与移动抽屉里的短标签
 order: 2               # 导航顺序；index 固定第一，其后按 order 升序，再按 slug
@@ -69,13 +69,23 @@ summary: 一句话摘要     # 可选：用于搜索摘要与 <meta name="descri
 ---
 ```
 
-- 站内页面集合由 `site.config.json` 的 `expectedPages` 约束：`index, history, organization, repositories, results, publishing, naming, sources`（正好 8 页）。新增或删除页面时同步更新该数组。
+- 站内页面集合由 `site.config.json` 的 `expectedPages` 约束：`index, history, platform, results, repositories, publishing, naming, sources`（正好 8 页，顺序即导航与上下页顺序）。新增或删除页面时同步更新该数组。
+- 页面顺序：`index`（总览，1）→ `history`（发展历程，2）→ `platform`（协作平台与机制，3）→ `results`（成果与核验状态，4）→ `repositories`（仓库与基础设施，5）→ `publishing`（发布与归档实践，6）→ `naming`（名称与关系，7）→ `sources`（信源与引用，8）。
 - **正文不要再写一级标题 `#`**：若文件开头有 `#` 标题，会被当作标题回退并从正文中移除；正文从 `##` 开始。
+- 全站正式内容共 90 条参考条目，正文脚注定义由 `research/apply_footnotes.py` 从 `../research/footnotes.json` 写入页面；站点构建直接读取写好的 Markdown，不读取 `footnotes.json`。
 - 改完内容后重新 `npm run build` 并 `npm run check` 即可；不需要改引擎。
 
 ### 3.2 占位页
 
-`placeholder-pages/` 里是 8 个自述为“占位”的示例页，演示 infobox、callout、表格、脚注、任务列表、原始 HTML、互链与锚点；它们**不是**任何事实来源。`npm run test` 用它们做回归；正式构建始终优先读取 `content/pages/`。
+`placeholder-pages/` 里是 8 个自述为“占位”的示例页，演示 infobox、callout、表格、脚注、任务列表、原始 HTML、互链与锚点；它们**不是**任何事实来源。文件名与 slug 必须与正式页面一致：`index.md`、`history.md`、`platform.md`、`results.md`、`repositories.md`、`publishing.md`、`naming.md`、`sources.md`；其中 `platform.md` 提供 `aside.infobox` 与 `.callout` 示例，`repositories.md` 提供 24 行大表，`sources.md` 提供信源页目录，供 `smoke.mjs` 做语法测试。`npm run test` 用它们做回归；正式构建始终优先读取 `content/pages/`。
+
+---
+
+### 3.3 品牌与文案约束
+
+- 站名（`siteTitle`）固定为“哥德巴赫猜想 AI 众包协作 Wiki”，顶部品牌、`<title>` 后缀、`meta generator`（`<siteTitle> static builder`）、搜索索引 `siteTitle` 与页面 kicker 由模板统一生成；`check` 会逐页校验品牌文案、generator 与 kicker。
+- 品牌标记 `GB`、`ogp-*` 技术标识、`localStorage` 键 `ogp-theme` 与 `window.__OGP_SEARCH__` 为技术标识，不随站名更改。
+- 页脚免责声明（`footerDisclaimer`）为“本站为独立编写的百科资料，非 OurGoldbachProofs、Goldbach Proofs、Our Proof 或知乎官方站点。”；快照文案统一为“资料截至 2026-12-16 快照”。
 
 ---
 
@@ -85,11 +95,11 @@ summary: 一句话摘要     # 可选：用于搜索摘要与 <meta name="descri
 
 - `##` 与 `###` 自动生成锚点：中文标题保留为中文 id（空白转 `-`，重名自动加 `-2`、`-3` …）；标题右侧出现 `#` 链接，悬停可见。
 - 自动目录（桌面右侧栏；窄屏折叠为正文上方的 `details`）只收 `##` 与 `###`。页面有被引用的脚注时，目录自动追加“参考资料”。
-- 锚点写法：与标题文本一致，例如 `[治理与协作](organization.md#治理与协作)`；同页可直接写 `[回到概要](#概要)`。跨页锚点可写 `x.md#锚点` 或 `x.html#锚点`；`check` 会校验目标 id 是否存在。
+- 锚点写法：与标题文本一致，例如 `[协作平台与机制](platform.md#协作平台与机制)`；同页可直接写 `[回到概要](#概要)`。跨页锚点可写 `x.md#锚点` 或 `x.html#锚点`；`check` 会校验目标 id 是否存在。
 
 ### 4.2 页面互链与外链
 
-- 互链：`[历史沿革](history.md)`、`[仓库总览](repositories.md#24-个公开仓库)`、`[同页](#概要)`。也支持 `./history.md`、`history.html`、裸 slug（`[历史](history)`）以及原始 HTML `<a href="history.md">`；构建时统一改写为 `<slug>.html` 并保留 `#锚点`。
+- 互链：`[发展历程](history.md)`、`[仓库与基础设施](repositories.md#全部仓库)`、`[同页](#概要)`。也支持 `./history.md`、`history.html`、裸 slug（`[历史](history)`）以及原始 HTML `<a href="history.md">`；构建时统一改写为 `<slug>.html` 并保留 `#锚点`。
 - 外链：`[文字](https://example.com)`、自动链接 `<https://example.com>`；构建时自动加 `target="_blank" rel="noopener noreferrer"`（Markdown 链接与原始 HTML `<a href="https://…">` 都会处理）。
 - 裸 URL（如 `our-proof.com/goldbach`、`https://www.goldbach.tech/`）会自动转成链接；紧跟其后的全角/中文标点与正文不会被吞进链接（如 `our-proof.com/goldbach）是两个…` 只链接到 `our-proof.com/goldbach`）。含中文路径的合法 URL（如中文维基条目）保留路径，仅切掉标点。
 - 指向未知页面或未知锚点会让 `npm run check` 失败；未知页面在构建时先告警。
@@ -108,18 +118,19 @@ summary: 一句话摘要     # 可选：用于搜索摘要与 <meta name="descri
 - 渲染为页末编号列表（`[1]`、`[2]` …），每条带 `↩︎` 返回正文对应引用处；同一脚注被多次引用时只有第一个引用处有回链。
 - “参考资料”会自动加进本页目录；指向它的锚点是 `#references`。
 - 未被引用的脚注定义不会显示（markdown-it-footnote 的行为）；漏定义引用会在 `check` 中报错。
+- 正式内容中脚注的单一数据源是 `../research/footnotes.json`（90 条）；页面末尾的 `<!-- FOOTNOTES: ... -->` 标记由 `research/apply_footnotes.py` 替换为定义。站点本身不解析该标记，也不读取 `footnotes.json`。
 
 ### 4.4 infobox 信息框
 
 用容器语法，内部可写普通 Markdown（通常是两列表格）：
 
 ```
-::: infobox OurGoldbachProofs | GitHub 组织
+::: infobox 哥德巴赫猜想 AI 众包协作 Wiki | 中文百科资料（示例）
 | 字段 | 值 |
 | --- | --- |
-| 类型 | GitHub 组织 |
-| 创建 | 2026-12-12 |
-| 公开仓库 | 24 |
+| 类型 | 中文百科资料 |
+| 快照 | 截至 2026-12-16 |
+| 条目数 | 8 篇 |
 :::
 ```
 
@@ -136,7 +147,7 @@ summary: 一句话摘要     # 可选：用于搜索摘要与 <meta name="descri
 <div class="infobox-body">
 <table>
 <tr><th>字段</th><th>值</th></tr>
-<tr><th>类型</th><td>GitHub 组织</td></tr>
+<tr><th>类型</th><td>中文百科资料</td></tr>
 </table>
 </div>
 </aside>
@@ -190,10 +201,10 @@ summary: 一句话摘要     # 可选：用于搜索摘要与 <meta name="descri
 - **本地搜索**：顶部搜索框实时过滤本地索引 `assets/search-index.js`（构建时生成，覆盖全部页面：标题、nav、摘要、目录标题、纯文本正文）。多关键词为“且”关系；结果按 标题 12 / 目录 5 / 摘要 3 / 正文 1 加权，正文命中次数另加少量权重；空查询列出全部条目；带片段与 `<mark>` 高亮。键盘：`/` 或 `Ctrl+K` 聚焦，`↑↓` 选择，`Enter` 打开，`Esc` 关闭；点击外部关闭。
 - **落地高亮**：结果链接形如 `history.html?q=关键词`；目标页加载后给正文命中包 `<mark class="search-hit">`，顶部显示“当前页高亮搜索词 …：N 处”及“清除高亮”按钮；无命中时提示“未找到搜索词 …”并展示完整正文。跳过代码块、脚注编号、标题 `#` 链接与表格筛选框。
 - **主题**：浅色/深色切换，写入 `localStorage` 的 `ogp-theme`；首次访问跟随系统 `prefers-color-scheme`。`<head>` 内联脚本在首帧前应用主题，避免闪烁。`file://` 下若浏览器禁用 `localStorage`，会静默退回浅色且不报错。
-- **响应式布局**：≥1180px 三栏（左导航 / 正文 / 右目录）；900–1179px 两栏（右目录折叠到正文上方）；<900px 单栏，左侧导航变成抽屉（顶部菜单按钮、遮罩、`Esc` 关闭）；<760px 顶栏两行，搜索框占满第二行，输入字号 16px 防止手机聚焦时缩放。
+- **响应式布局**：≥1180px 三栏（左导航 / 正文 / 右目录）；900–1179px 两栏（右目录折叠到正文上方）；<900px 单栏，左侧导航变成抽屉（顶部菜单按钮、遮罩、`Esc` 关闭）；<760px 顶栏两行，搜索框占满第二行，输入字号 16px 防止手机聚焦时缩放。新站名较长，品牌字号在桌面、≤760px 与 ≤380px 三档依次缩小，保证 320px 宽度下顶栏不溢出。
 - **目录**：右侧目录随滚动高亮当前小节（scroll spy）；窄屏目录为正文上方 `<details>`，点击目录项自动收起。末页/首页的“上一篇/下一篇”按导航顺序给出（首页无上一篇，末页无下一篇）。
 - **返回顶部**：滚动超过约 700px 后浮现。
-- **页脚**：CC BY 4.0 许可与署名、信源仓库与许可、非官方声明、快照日期；正文末尾固定显示“资料截至 2026-12-16 快照；动态信息……以该日期为准。”。
+- **页脚**：CC BY 4.0 许可与署名、信源仓库与许可、非官方声明、快照日期；正文末尾固定显示“资料截至 2026-12-16 快照；动态信息（如活动进展、协作平台、仓库与组织状态）均以该日期为准。”。
 - **完全离线**：无 `fetch`、无 `XMLHttpRequest`、无外链脚本/样式/字体/图片；HTML 引用 `assets/style.css`、`assets/app.js`、`assets/search-index.js`、`assets/favicon.svg`，均为相对路径。
 
 ---
@@ -202,21 +213,21 @@ summary: 一句话摘要     # 可选：用于搜索摘要与 <meta name="descri
 
 | 字段 | 作用 |
 | --- | --- |
-| `siteTitle` | 顶部站名“OurGoldbachProofs Wiki”，同时用于 `<title>` 后缀。 |
+| `siteTitle` | 顶部站名“哥德巴赫猜想 AI 众包协作 Wiki”，同时用于 `<title>` 后缀、`meta generator`、搜索索引与 `check` 的品牌断言。 |
 | `lang` | `<html lang>`，当前 `zh-CN`。 |
 | `snapshotDate` | 快照日期（当前 `2026-12-16`），用于校验与元信息。 |
 | `snapshotLabel` | 站内“资料截至 2026-12-16 快照”文案。 |
-| `pageNote` | 每页正文末尾的说明文字（含快照口径）。 |
+| `pageNote` | 每页正文末尾的说明文字（含快照口径）：动态信息（如活动进展、协作平台、仓库与组织状态）以该日期为准。 |
 | `pagesDir` | 正式内容目录，相对 `site/`：`../content/pages`。 |
 | `placeholderDir` | 占位页目录：`placeholder-pages`。 |
 | `contentAssetsDir` | 可选的内容图片/附件目录：`../content/assets`；存在时复制到 `dist/assets/content/`，页面里用 `assets/content/xxx.png` 引用。 |
 | `staticDir` | 可选的额外静态文件目录（如 `static/`）；存在时原样覆盖复制到 `dist/` 根。 |
 | `outDir` | 输出目录，默认 `dist`。 |
-| `expectedPages` | 必有的 8 个 slug；缺页 `check` 失败，多页告警。 |
+| `expectedPages` | 必有的 8 个 slug，当前为 `index, history, platform, results, repositories, publishing, naming, sources`；缺页 `check` 失败，多页告警。 |
 | `license.name / url` | 内容许可名称与链接（页脚展示）。 |
 | `license.attribution` | **页脚署名（wiki 自身）**。当前为 `yukitakasama（DSH 智能体协助编写）`（2026-12-17 公开发布时确定）；信源仓库署名独立保存在 `source.name`（`yukitakasama`）。改动后只改此字段并重新构建即可；`_attributionNote` 仅为说明，不渲染。 |
 | `source.name / work / url / license` | 信源仓库信息：署名 `yukitakasama`、条目名、仓库链接、CC BY 4.0。 |
-| `footerDisclaimer` | 页脚免责声明：“本站为独立编写的百科资料，非 OurGoldbachProofs 官方站点。” |
+| `footerDisclaimer` | 页脚免责声明：“本站为独立编写的百科资料，非 OurGoldbachProofs、Goldbach Proofs、Our Proof 或知乎官方站点。” |
 
 修改快照日期时，请同时更新 `snapshotDate`、`snapshotLabel` 与 `pageNote` 中的日期，并重新 `npm run build`。
 
@@ -235,12 +246,12 @@ summary: 一句话摘要     # 可选：用于搜索摘要与 <meta name="descri
 
 ### 8.1 `npm run check`（`scripts/check.mjs`，jsdom 解析 `dist/`）
 
-- 8 个页面齐全（与 `expectedPages` 对照）；无多余页；产物目录内无 `.md` / `node_modules`。
-- 页面骨架：doctype、`lang`、`<title>`、meta description、内联主题脚本、标题、品牌文案、搜索控件、主题按钮、导航顺序与当前页高亮唯一、面包屑、自动目录成对/不重复、页脚（许可、署名、信源仓库、非官方声明、快照文案）、上一篇/下一篇顺序、正文长度。
+- 8 个页面齐全（与 `expectedPages` 对照，缺页报错会带上要求的页数）；多余页告警；产物目录内无 `.md` / `node_modules`。
+- 页面骨架：doctype、`lang`、`<title>`、meta description、`meta generator`（须等于 `<siteTitle> static builder`）、内联主题脚本、标题、kicker（首页“百科条目 · 首页”，其余“百科条目 · 第 N 篇 / 共 8 篇”）、品牌文案（须含 `siteTitle`）、搜索控件、主题按钮、导航顺序与当前页高亮唯一、面包屑、自动目录成对/不重复、页脚（许可、署名、信源仓库、非官方声明、快照文案）、上一篇/下一篇顺序、正文长度。
 - 链接与锚点：遍历全部 `a[href]`。外链必须 `target="_blank"` 且 `rel` 同时含 `noopener` 与 `noreferrer`；可见文字形如 URL 的外链，其 `href` 解码后须与文字一致（防止自动链接吞入标点或正文）；内部链接目标文件必须存在，不得残留 `.md` 或绝对路径；页内 `#hash` 与跨页 `x.html#hash` 的目标 id 必须存在（含 `#references`、标题锚点）。
 - 资源：HTML 引用的本地 `href/src` 必须存在，且不得出现外链样式/脚本/字体/图片。
 - 脚注：每条引用指向存在的脚注、每个脚注项有 id 与 `↩︎` 回链，页面有 `#references` 与“参考资料”目录项。
-- 搜索索引：覆盖全部页面、字段齐全、`headings` 与该页目录一致（除 `#top` 与 `#references`）。
+- 搜索索引：覆盖全部页面、字段齐全、`headings` 与该页目录一致（除 `#top` 与 `#references`）、`siteTitle` 与 `snapshotLabel` 与配置一致。
 - 残留语法告警：正文（去代码后）残留 `:::` 或 `{{` 会提示。
 
 ### 8.2 `npm run smoke`（`scripts/smoke.mjs`，jsdom 中执行 `app.js`）
@@ -251,14 +262,14 @@ summary: 一句话摘要     # 可选：用于搜索摘要与 <meta name="descri
 - 主题：切换、`localStorage` 持久化、按钮 `aria-label`；移动抽屉：打开、遮罩关闭、`Esc` 关闭；全程无脚本异常。
 - 仓库页：24 行主表、筛选框位于表格前、按首行关键词过滤、计数一致、无匹配提示、清空恢复。
 - `?q=` 落地页：`<mark class="search-hit">`、提示条与命中数、清除高亮后正文文字不丢；无命中提示。
-- 语法：`::: infobox` 渲染、`::: callout` 渲染、信源页目录。
+- 语法：`platform.html` 的 infobox（`aside.infobox` 与表格）、`platform.html`/`naming.html` 的 callout、`sources.html` 的信源页目录；三页脚本无异常。
 - `file://` 模式：脚本无异常、搜索可用、主题切换不报错。
 
-### 8.3 当前基线（2026-12-17，正式内容重建）
+### 8.3 当前基线
 
-- 构建：8 页，搜索索引 8 页 / 151,018 字节（约 148 KB）；无警告。
-- `check`：8 页；链接 1055 个（外链 298）；锚点 630 个；本地资源 33 个；脚注 156 条；id 总数 614；通过。
-- `smoke`：54 项全部通过（正式内容与占位页构建均为 54/54）。
+- 页面固定为 8 页：`index`、`history`、`platform`、`results`、`repositories`、`publishing`、`naming`、`sources`；搜索索引覆盖 8 页。
+- 占位页回归（`npm run test`，2026-12-17 实测）：构建 8 页无警告；`check` 通过（链接、锚点、本地资源、脚注与搜索索引均正常）；`smoke` 54/54 通过。
+- 正式内容基线：以最近一次 `npm run test:content` 的输出为准（链接数、锚点数、脚注引用数与搜索索引大小随内容修订变化，本文不固化具体数字）；`smoke` 固定为 54 项全部通过。正文脚注条目共 90 条（由 `research/footnotes.json` 维护）。
 - 浏览器像素级视觉回归未做成截图对比自动化；`jsdom` 只验证 DOM 结构与交互逻辑，不验证真实渲染像素。建议在手机与桌面浏览器各人工检查一次首页、仓库页与信源页。
 
 ---
@@ -267,17 +278,18 @@ summary: 一句话摘要     # 可选：用于搜索摘要与 <meta name="descri
 
 - **署名**：`license.attribution` 现为 `yukitakasama（DSH 智能体协助编写）`（wiki 自身署名，2026-12-17 公开发布时确定）；信源仓库署名仍为 `yukitakasama`（`source.name`），不随此字段变化。如项目方要求调整，只需改 `license.attribution` 后重建。
 - **无 LaTeX 渲染**：见 `4.8`；如确需公式，可再加 KaTeX（会引入额外资源，仍需离线）。
-- **搜索索引全量内联**：当前 8 页约 148 KB，尚可接受；页面或正文大幅增加时首屏会变大，可改为按页拆分或压缩索引。
+- **搜索索引全量内联**：当前 8 页正文规模尚可接受；页面或正文大幅增加时首屏会变大，可改为按页拆分或压缩索引。
 - **搜索高亮粒度**：按文本节点匹配，词被行内标签（如 `<a>`、`<code>`）拆开时不会命中；代码块与脚注编号不参与高亮（有意跳过）。
 - **锚点自动生成**：不支持手工指定标题 id；标题文字改动会改变锚点，站内旧链接会被 `check` 发现。
 - **表格筛选阈值**：仅 `tbody tr ≥ 6` 的表格启用；不提供列级筛选或多条件组合。
 - **目录范围**：仅 `##` / `###`；`####` 及以下进入正文但不进目录与搜索 `headings`。
 - **无服务端**：不提供评论、访问统计、动态更新；快照之外的变化需手工更新内容后重建。
+- **Wikimedia 草稿不在本站构建内**：`../wikimedia/` 是拟提交中文维基百科的独立草稿，不参与站点构建与 `expectedPages` 校验。
 
 ---
 
 ## 10. 许可与署名
 
-- **wiki 内容**：CC BY 4.0（`license.url`：<https://creativecommons.org/licenses/by/4.0/>），页脚署名由 `license.attribution` 控制（当前 `yukitakasama（DSH 智能体协助编写）`，2026-12-17 公开发布时确定）；引用信源仓库时仍须保留其署名 `yukitakasama`。
+- **wiki 内容**：CC BY 4.0（`license.url`：<https://creativecommons.org/licenses/by/4.0/>），页脚署名由 `license.attribution` 控制（当前 `yukitakasama（DSH 智能体协助编写）`，2026-12-17 公开发布时确定）；引用信源仓库时仍须保留其署名 `yukitakasama`。`../wikimedia/` 草稿与 `../review/` 审阅稿同此许可与署名。
 - **信源仓库**：引用“Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry”须保留 “Source Registry by yukitakasama, CC BY 4.0” 并链接 <https://github.com/yukitakasama/goldbach-sources>；本站页脚 `source` 字段已包含署名、作品名、仓库链接与许可。
 - **构建依赖**：`markdown-it`、`markdown-it-footnote`、`markdown-it-container`、`markdown-it-task-lists`、`js-yaml`、`jsdom`（仅测试用）；具体许可证见各包，`package-lock.json` 锁定版本。

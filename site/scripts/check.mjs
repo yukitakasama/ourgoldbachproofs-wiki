@@ -57,7 +57,7 @@ for (const file of htmlFiles) {
 const slugsFromFiles = htmlFiles.map(function (f) { return f.replace(/\.html$/i, ''); });
 if (expected.length) {
   expected.forEach(function (slug) {
-    if (!docs.has(slug + '.html')) fail('缺少页面 ' + slug + '.html（front matter / expectedPages 要求 8 页齐全）');
+    if (!docs.has(slug + '.html')) fail('缺少页面 ' + slug + '.html（front matter / expectedPages 要求 ' + expected.length + ' 页齐全）');
   });
   slugsFromFiles.forEach(function (slug) {
     if (!expected.includes(slug)) warn('存在未列入 expectedPages 的页面：' + slug + '.html');
@@ -96,11 +96,15 @@ for (const file of htmlFiles) {
   else if (!title.includes(config.siteTitle)) fail(file + '：<title> 未包含站名：' + title);
   const metaDesc = doc.querySelector('meta[name="description"]');
   if (!metaDesc || !(metaDesc.getAttribute('content') || '').trim()) fail(file + '：缺少 meta description');
+  const generatorEl = doc.querySelector('meta[name="generator"]');
+  const generator = generatorEl ? (generatorEl.getAttribute('content') || '') : '';
+  if (generator !== config.siteTitle + ' static builder') fail(file + '：meta generator 应为 “' + config.siteTitle + ' static builder”，实际 “' + generator + '”');
   if (!doc.querySelector('meta[name="viewport"]')) fail(file + '：缺少 viewport meta');
   if (!doc.querySelector('meta[name="color-scheme"]')) fail(file + '：缺少 color-scheme meta');
 
-  const brandText = (doc.querySelector('.brand') || {}).textContent || '';
-  if (!/OurGoldbachProofs/.test(brandText) || !/Wiki/.test(brandText)) fail(file + '：顶部站名不是 “OurGoldbachProofs Wiki”');
+  const brandText = (((doc.querySelector('.brand') || {}).textContent) || '').replace(/\s+/g, '');
+  const brandExpected = String(config.siteTitle || '').replace(/\s+/g, '');
+  if (!brandExpected || !brandText.includes(brandExpected)) fail(file + '：顶部站名不是 “' + config.siteTitle + '”');
   const bootScripts = Array.from(doc.querySelectorAll('script:not([src])')).map(function (s) { return s.textContent; }).join('\n');
   if (!bootScripts.includes('ogp-theme')) fail(file + '：缺少主题初始化内联脚本（防闪烁，localStorage 键 ogp-theme）');
 
@@ -127,6 +131,12 @@ for (const file of htmlFiles) {
   // --- page header / meta / footer ---
   const pageTitle = (doc.querySelector('.page-title') || {}).textContent || '';
   if (!pageTitle.trim()) fail(file + '：页面标题为空');
+  const kickerText = (((doc.querySelector('.page-kicker') || {}).textContent) || '').trim();
+  if (isIndex) {
+    if (kickerText !== '百科条目 · 首页') fail(file + '：首页 kicker 应为 “百科条目 · 首页”，实际 “' + kickerText + '”');
+  } else if (!/^百科条目 · 第 \d+ 篇 \/ 共 \d+ 篇$/.test(kickerText) || !kickerText.endsWith('共 ' + order.length + ' 篇')) {
+    fail(file + '：页面 kicker 文案不一致（应为“百科条目 · 第 N 篇 / 共 ' + order.length + ' 篇”），实际 “' + kickerText + '”');
+  }
   const snapshotText = config.snapshotLabel;
   const metaText = (doc.querySelector('.page-meta') || {}).textContent || '';
   if (!metaText.includes(snapshotText)) fail(file + '：页面 meta 未包含“' + snapshotText + '”');

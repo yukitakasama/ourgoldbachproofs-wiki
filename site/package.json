@@ -1,9 +1,9 @@
 {
-  "name": "ourgoldbachproofs-wiki-site",
+  "name": "goldbach-ai-wiki-site",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Static offline wiki for OurGoldbachProofs (build source + generated dist/)",
+  "description": "Static offline wiki for the Goldbach Conjecture AI crowdsourcing project (build source + generated dist/)",
   "scripts": {
     "build": "node scripts/build.mjs",
     "build:placeholder": "node scripts/build.mjs --placeholder",

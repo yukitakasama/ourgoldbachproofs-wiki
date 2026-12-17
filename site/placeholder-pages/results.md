@@ -1,8 +1,8 @@
 ---
-title: 主要成果（占位）
+title: 成果与核验状态（占位）
 slug: results
-nav: 主要成果
-order: 5
+nav: 成果
+order: 4
 summary: 占位成果页：演示任务列表、核验状态表、提示框与脚注。
 ---
 
@@ -30,6 +30,6 @@ summary: 占位成果页：演示任务列表、核验状态表、提示框与�
 本页中的“核验状态”全部为虚构占位，不应当作事实引用。请以正式内容与信源登记库为准。[^demo-res]
 :::
 
-延伸阅读：[仓库总览](repositories.md)、[发布与归档](publishing.md)。
+延伸阅读：[协作平台与机制](platform.md#协作平台与机制)、[仓库总览](repositories.md)、[发布与归档](publishing.md)。
 
 [^demo-res]: 占位成果脚注：示例条目，不构成数学陈述。<https://example.com/results>

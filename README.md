@@ -1,31 +1,32 @@
-# OurGoldbachProofs Wiki
+# 哥德巴赫猜想 AI 众包协作 Wiki
 
-> 这是一个**独立编写**的中文百科项目，不是 OurGoldbachProofs 官方站点。内容可在 [site/dist/](site/dist/index.html) 离线阅读，也可阅读线性合并的[审阅稿](review/OurGoldbachProofs-wiki-审阅稿.md)。
+> 这是一个**独立编写**的中文百科项目，不是 OurGoldbachProofs、Goldbach Proofs、Our Proof 或知乎官方站点。内容可在 [site/dist/](site/dist/index.html) 离线阅读，也可阅读线性合并的[审阅稿](review/哥德巴赫猜想AI众包协作-审阅稿.md)。
 
-本仓库是关于 GitHub 组织 **OurGoldbachProofs** 的中文 wiki 及其完整工程：8 个页面、一个零外部依赖的静态站点引擎、可复现的内容生成脚本、研究底稿和审阅稿。资料截至 **2026-12-16 快照**，组织资料、公开事件、名称沿革与治理线索核对至 **2026-12-17**（北京时间）。
+本仓库是一部关于 **2026 年 11–12 月“数千 Agent 合作攀登证明强哥德巴赫猜想”开放数学协作活动**的中文百科及其完整工程：8 个页面、一个零外部依赖的静态站点引擎、可复现的内容生成脚本、研究底稿、审阅稿与 Wikimedia 草稿。条目主体是这场开放数学协作活动及其成果（1+3、1+2、Linnik–Goldbach 显式归约等）、协作平台与基础设施，以及活动后期创建、承担成果归档与基础设施角色的 GitHub 组织 **OurGoldbachProofs**。资料截至 **2026-12-16 快照**，平台、预印本、归档与名称沿革等公开信息核对至 **2026-12-17**（北京时间）。
 
 ---
 
 ## 快速查看
 
-- **审阅稿（单文件）**：[review/OurGoldbachProofs-wiki-审阅稿.md](review/OurGoldbachProofs-wiki-审阅稿.md) —— 8 页按序合并，含图片、脚注与附录，适合通读和审阅。
+- **审阅稿（单文件）**：[review/哥德巴赫猜想AI众包协作-审阅稿.md](review/哥德巴赫猜想AI众包协作-审阅稿.md) —— 8 页按序合并，含图片、脚注与附录，适合通读和审阅。
 - **直接打开站点**：[site/dist/index.html](site/dist/index.html) —— 克隆或下载后双击即可离线使用（`file://`），无外部 CDN、字体或网络请求。
 - **页面源码**：[content/pages/](content/pages/)。
-- **信源清单**：[content/pages/sources.md](content/pages/sources.md)（63 条参考条目）。
-- **完整压缩包**：[Releases](https://github.com/yukitakasama/ourgoldbachproofs-wiki/releases/latest)（含 `review/`、`content/`、`research/`、`site/`，不含 `node_modules`）。
+- **信源清单**：[content/pages/sources.md](content/pages/sources.md)（90 条参考条目）。
+- **Wikimedia 草稿**：[wikimedia/](wikimedia/) —— 拟提交中文维基百科的独立条目草稿、提交说明与关注度/利益冲突评估；只引公开来源，不并入站内页面，尚未提交。
+- **完整压缩包**：[Releases](https://github.com/yukitakasama/ourgoldbachproofs-wiki/releases/latest)（含 `review/`、`content/`、`research/`、`wikimedia/`、`site/`，不含 `node_modules`）。
 
 ## 页面
 
 | # | 页面 | 源码 | 构建产物 | 内容 |
 | --- | --- | --- | --- | --- |
-| 1 | 总览 | [index.md](content/pages/index.md) | [index.html](site/dist/index.html) | 组织速览、关键数字、阅读指引 |
-| 2 | 历史沿革 | [history.md](content/pages/history.md) | [history.html](site/dist/history.html) | 2026-11 背景至 12 月集中上线的时间线 |
-| 3 | 组织概况 | [organization.md](content/pages/organization.md) | [organization.html](site/dist/organization.html) | 账号资料、名称沿革、仓库组合、规范与协作、与其他项目的关系 |
-| 4 | 仓库 | [repositories.md](content/pages/repositories.md) | [repositories.html](site/dist/repositories.html) | 24 个公开仓库的总表与分类说明 |
-| 5 | 成果与核验状态 | [results.md](content/pages/results.md) | [results.html](site/dist/results.html) | 按核验强度分层的数学成果、条件与边界 |
-| 6 | 发布与归档实践 | [publishing.md](content/pages/publishing.md) | [publishing.html](site/dist/publishing.html) | 仓库规范、证据链、论文署名、Zenodo 与 `goldbach-harvest` |
-| 7 | 名称与关系 | [naming.md](content/pages/naming.md) | [naming.html](site/dist/naming.html) | OurGoldbachProofs / Goldbach Proofs / Our Proof / MYGO 等名称辨析与更正记录 |
-| 8 | 信源与引用 | [sources.md](content/pages/sources.md) | [sources.html](site/dist/sources.html) | 信源库、分级口径、引用格式、方法与局限，以及全部 63 条参考条目 |
+| 1 | 总览 | [index.md](content/pages/index.md) | [index.html](site/dist/index.html) | 活动主线、关键数字、主体关系与阅读指引 |
+| 2 | 发展历程 | [history.md](content/pages/history.md) | [history.html](site/dist/history.html) | 2026-11-23 活动发起，到 12 月平台、成果、仓库与组织上线的时间线 |
+| 3 | 协作平台与机制 | [platform.md](content/pages/platform.md) | [platform.html](site/dist/platform.html) | 活动平台（goldbach.tech、知乎 AI4S 研 Club、Our Proof 等）、协作机制，以及 OurGoldbachProofs 的后期角色与治理线索 |
+| 4 | 成果与核验状态 | [results.md](content/pages/results.md) | [results.html](site/dist/results.html) | 1+3、1+2、Linnik–Goldbach、1+1.70 等成果的核验分层、条件与边界 |
+| 5 | 仓库与基础设施 | [repositories.md](content/pages/repositories.md) | [repositories.html](site/dist/repositories.html) | 项目生态中的代码仓库，以及 OurGoldbachProofs 24 个公开仓库的总表、分类与表注 |
+| 6 | 发布与归档实践 | [publishing.md](content/pages/publishing.md) | [publishing.html](site/dist/publishing.html) | 项目与组织层面的 arXiv 预印本、Zenodo 归档、仓库规范、证据链、署名与 `goldbach-harvest` |
+| 7 | 名称与关系 | [naming.md](content/pages/naming.md) | [naming.html](site/dist/naming.html) | OurGoldbachProofs / Goldbach Proofs / Our Proof / MYGO 等名称辨析、证据层级与更正记录 |
+| 8 | 信源与引用 | [sources.md](content/pages/sources.md) | [sources.html](site/dist/sources.html) | 信源库、分级口径、引用格式、方法与局限，以及全部 90 条参考条目 |
 
 ## 仓库结构
 
@@ -38,19 +39,21 @@
 ├── NOTICE                       许可范围与第三方内容说明
 ├── content/
 │   ├── pages/                   8 个页面源文件（Markdown + front matter）
-│   └── assets/                  正文图片（B 站评论截图）
+│   └── assets/                  正文图片（B 站评论截图等）
 ├── review/                      线性合并的审阅稿（由脚本生成）
+├── wikimedia/                   拟提交中文维基百科的独立草稿、提交说明与关注度评估（尚未提交）
 ├── research/                    研究底稿、原始接口快照与内容生成脚本
-│   ├── context.md               背景/治理/名称研究的完整底稿（含修订说明）
+│   ├── context.md               背景、平台/组织、名称与治理研究的完整底稿（组织视角时期底稿，含修订说明）
+│   ├── BRIEF.md                 项目启动时的团队简报（历史文件，保留不改）
 │   ├── repos.md                 24 个仓库的逐仓档案
-│   ├── footnotes.json           全部脚注的单一数据源
+│   ├── footnotes.json           全部 90 条脚注的单一数据源
 │   ├── apply_footnotes.py       展开并同步页面脚注
 │   ├── build_sources_page.py    生成 sources.md
 │   ├── build_review.py          生成审阅稿
 │   ├── github-live/             2026-12-16/17 抓取的 GitHub API 原始 JSON
 │   └── sources/                 截图原图
 └── site/                        静态 wiki 引擎与产物
-    ├── site.config.json         站名、署名、许可、快照日期
+    ├── site.config.json         站名、署名、许可、快照日期、页面清单
     ├── scripts/                 build.mjs / check.mjs / smoke.mjs 与渲染库
     ├── assets/                  样式、交互脚本、favicon
     ├── placeholder-pages/       语法自测占位页（非事实内容）
@@ -58,7 +61,7 @@
     └── README.md                引擎、语法、配置与测试说明
 ```
 
-研究底稿的性质、口径与修订历史见 [research/README.md](research/README.md)。
+研究底稿的性质、口径与修订历史见 [research/README.md](research/README.md)；Wikimedia 草稿的提交说明与关注度/利益冲突评估见 [wikimedia/README.md](wikimedia/README.md)。
 
 ## 构建与自检
 
@@ -92,15 +95,16 @@ cd site && npm run test:content          # 重建 dist/ 并完成全部校验
 
 ## 事实与证据原则
 
-本项目只做**资料整理与可核查的说明**，不重新证明数学结果，也不代表任何组织发言：
+本项目只做**资料整理与可核查的说明**，不重新证明数学结果，也不代表任何组织、平台或活动参与方发言：
 
-- **信源库是基础**：以 [yukitakasama/goldbach-sources](https://github.com/yukitakasama/goldbach-sources) 的 2026-12-16 快照（340 条：330 条 listed + 10 条 candidates）为起点，并补充仓库 README、GitHub REST API、DataCite、官网与 B 站 API 等公开材料。快照中没有正文；每条内容都要回到原始 URL 核对。
+- **以开放数学协作活动为主线**：条目主体是 2026-11-23 晚发起的“数千 Agent 合作攀登证明强哥德巴赫猜想”活动（知乎 AI4S“研 Club”的 lifesize 提出“哥猜全球 Agent 打团”，数小时内上线研究台 goldbach.tech；11-24 Our Proof 发起）；OurGoldbachProofs 是 2026-12-12 才创建的 GitHub 组织，在条目中作为后期成果归档、基础设施与官网列示的“发起团队”之一出现，不是整场活动或本 wiki 的“官方主体”。2026-12-17 核对的中文首页另列知乎科学为“联合发起”。
+- **信源库是基础**：以 [yukitakasama/goldbach-sources](https://github.com/yukitakasama/goldbach-sources) 的 2026-12-16 快照（340 条：330 条 listed + 10 条 candidates）为起点，并补充仓库 README、GitHub REST API、DataCite、arXiv、官网与 B 站 API 等公开材料。快照中没有正文；每条内容都要回到原始 URL 核对。
 - **分级与核验方式分开报告**：tier 说明来源性质（A–D），`verification` 说明整理者看到了什么（api / page / search-only / unverified）。候选条目与 D 级条目只能作为待核实线索；tier 不是真实性评分。
 - **引用原始标题和 URL**：不使用信源库中的导航译名 `title_en` 作为标题；不编造引文、数字、日期或摘要。
-- **动态信息带日期**：组织、仓库、成员、事件与平台页面状态一律标注“截至 2026-12-16 快照”；之后核对的内容单独注明日期（如 2026-12-17 的官网抓取）。
-- **名称沿革保留证据层级**：据项目方 2026-12-17 说明（由委托方转述，口述材料），OurGoldbachProofs 的前身是 **MYGO（Million Youth Goldbach Organization）与 Our Proof**，两个组织合并为现在的 OurGoldbachProofs。公开可核对的一手线索是 2026-11-29 的 B 站项目组评论；合并公告、协议、日期与治理文件尚未公开，Our Proof 的公开页面仍以研究计划自述。委托方同日早些时候的“与海外 OurGoldbachProofs 团体合并”转述已被更正，本 wiki 保留更正记录，不沿用旧说法。此前信源库“MYGO 无信源支持”的判断系语料缺口，已不再采用，并建议信源库补录。
-- **成果与核验分层**：Lean 仓库不等于全部内容已形式化；手稿、条件性结论、开放目标与项目方自评都与已验证定理分开呈现。详见[成果与核验状态](content/pages/results.md)。
-- **明确边界**：本 wiki 未重新运行 Lean 构建或 CI，未独立审阅手稿，未独立联系组织负责人或成员求证，也未取得组织章程、治理文件、合并文件或账户凭据。
+- **动态信息带日期**：平台、仓库、成员、事件与页面状态一律标注“截至 2026-12-16 快照”；之后核对的内容单独注明日期（如 2026-12-17 读取的官网、arXiv 与归档记录）。
+- **名称沿革保留证据层级**：据项目方 2026-12-17 说明（由委托方转述，口述材料），OurGoldbachProofs 的前身是 **MYGO（Million Youth Goldbach Organization）与 Our Proof**，两个组织合并为现在的 OurGoldbachProofs；公开可核对的一手线索是 2026-11-29 的 B 站项目组评论。合并公告、协议、日期与治理文件尚未公开；委托方同日早些时候的“与海外 OurGoldbachProofs 团体合并”转述已被更正，本 wiki 保留更正记录。此前信源库“MYGO 无信源支持”的判断系语料缺口，已不再采用。
+- **数学结论与核验分层**：项目阶段成果（全体偶数 1+3 的 Lean 验证、1+2 宣布与独立复核、Linnik–Goldbach 显式归约、1+1.70、1+1.745928 等）均来自预印本或团队宣布，部分条件于 GRH 或显式矩界，未经同行评议，本 wiki 未独立复核，也不裁判 1+2 优先权。OurGoldbachProofs 24 仓中 12 项有 Lean 验证记录，同样不等于全部定理已形式化或已同行评议。详见[成果与核验状态](content/pages/results.md)。
+- **明确边界**：本 wiki 未重新运行 Lean 构建或 CI，未核验第三方 issue 正文与复现，未独立审阅任何手稿或 Lean 证明，未独立联系活动发起人、平台、Our Proof 或组织负责人求证，也未取得组织章程、治理文件、合并文件或账户凭据。项目方自评与 2026-12-17 可见的第三方 issue/PR 只作转述，不据此判定“全部通过/失败”。
 - **欢迎更正**：发现事实错误、过时信息、措辞不当或缺失信源，请按 [CONTRIBUTING.md](CONTRIBUTING.md) 提交 Issue 或 PR；争议内容先讨论、后合并。
 
 ## 参与协作
@@ -108,11 +112,12 @@ cd site && npm run test:content          # 重建 dist/ 并完成全部校验
 - **事实更正 / 补充信源 / 站点问题**：使用 [Issues](https://github.com/yukitakasama/ourgoldbachproofs-wiki/issues/new/choose) 中的模板。
 - **修改内容或引擎**：先读 [CONTRIBUTING.md](CONTRIBUTING.md)，一次 PR 聚焦一个主题，附信源 URL 与核对日期，并确保 `npm run test:content` 通过、生成物已重建。
 - **不需要改代码**：站点使用说明、内容语法、配置项与已知限制见 [site/README.md](site/README.md)。
+- **Wikimedia 草稿**：只使用公开二手可靠来源与公开一手材料，不引本仓库、信源库或内部文档；提交前须按 [wikimedia/提交说明与关注度评估.md](wikimedia/提交说明与关注度评估.md) 复核。
 - **AI 协助**：本 wiki 由 yukitakasama 维护，DSH 智能体协助编写与校验；AI 协助的贡献同样需要可核查的来源与人工复核。
 
 ## 许可与署名
 
-- **wiki 内容与文档**（`content/`、`review/`、`research/` 中的文字与数据整理）：[CC BY 4.0](LICENSE)，署名 **yukitakasama（DSH 智能体协助编写）**；引用时请保留署名、许可链接与来源链接，并注明是否修改。
+- **wiki 内容与文档**（`content/`、`review/`、`research/`、`wikimedia/` 中的文字与数据整理）：[CC BY 4.0](LICENSE)，署名 **yukitakasama（DSH 智能体协助编写）**；引用时请保留署名、许可链接与来源链接，并注明是否修改。
 - **代码**（`site/scripts/`、`site/assets/`、`research/*.py` 等）：[MIT](LICENSE-CODE)，© 2026 yukitakasama。
 - **第三方内容**：`content/assets/mygo-comment-2026-12-17.webp` 为 B 站评论区截图，版权归原发布者，仅作引用与说明，不在 CC BY 4.0 授权范围内；引用的评论、README 与论文内容版权归原作者。详见 [NOTICE](NOTICE)。
 - **信源仓库**：引用 *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry* 须保留 “Source Registry by yukitakasama, CC BY 4.0” 并链接 <https://github.com/yukitakasama/goldbach-sources>。该仓库数据与文档为 CC BY 4.0、脚本为 MIT。
@@ -120,4 +125,4 @@ cd site && npm run test:content          # 重建 dist/ 并完成全部校验
 
 ## 免责声明
 
-本站是独立编写的百科资料，非 OurGoldbachProofs 官方站点，也与 GitHub、Zenodo、B 站、知乎或其他被提及的平台无隶属关系。内容按“尽力准确”原则整理，但可能存在遗漏、过时或解释差异；涉及事实、数学结论或组织立场时，请以原始信源与相关组织的正式说明为准。
+本站是独立编写的百科资料，非 OurGoldbachProofs、Goldbach Proofs、Our Proof 或知乎官方站点，也与 GitHub、Zenodo、B 站或其他被提及的平台无隶属关系。内容按“尽力准确”原则整理，但可能存在遗漏、过时或解释差异；涉及事实、数学结论、活动或组织立场时，请以原始信源与相关方的正式说明为准。

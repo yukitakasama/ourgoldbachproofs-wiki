@@ -2,29 +2,31 @@
 
 本仓库采用分范围许可：
 
-- **wiki 内容与文档**（`content/`、`review/`、`research/` 中的文字、数据整理与研究底稿、根目录文档）：**CC BY 4.0**，见 [LICENSE](LICENSE)。署名：**yukitakasama（DSH 智能体协助编写）**。建议的引用形式见下。
+- **wiki 内容与文档**（`content/`、`review/`、`wikimedia/`、`research/` 中的文字、数据整理与研究底稿、根目录文档）：**CC BY 4.0**，见 [LICENSE](LICENSE)。署名：**yukitakasama（DSH 智能体协助编写）**。建议的引用形式见下。
 - **代码**（`site/scripts/`、`site/assets/` 中的 JavaScript/CSS、`research/*.py` 等）：**MIT**，见 [LICENSE-CODE](LICENSE-CODE)，© 2026 yukitakasama。
 - **构建依赖**：按 `site/package-lock.json` 中各自的许可证使用；不包含在本仓库的许可范围内。
 - **站点产物** `site/dist/`：由其源内容（CC BY 4.0）与代码（MIT）构建而成；第三方内容适用下方例外。
 
 ## 建议引用
 
-> yukitakasama（DSH 智能体协助编写）. *OurGoldbachProofs Wiki*. 2026. 资料截至 2026-12-16 快照；名称沿革与治理线索核对至 2026-12-17. CC BY 4.0. <https://github.com/yukitakasama/ourgoldbachproofs-wiki>
+> yukitakasama（DSH 智能体协助编写）. *哥德巴赫猜想 AI 众包协作 Wiki*. 2026. 资料截至 2026-12-16 快照；平台、预印本、归档与名称沿革等公开信息核对至 2026-12-17. CC BY 4.0. <https://github.com/yukitakasama/ourgoldbachproofs-wiki>
 
 引用信源库 *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry* 时，请保留 **“Source Registry by yukitakasama, CC BY 4.0”** 并链接 <https://github.com/yukitakasama/goldbach-sources>。
+
+`wikimedia/` 中的中文维基百科条目草稿（Markdown 与 wikitext）、提交说明与关注度评估同样按 CC BY 4.0 授权、署名 yukitakasama（DSH 智能体协助编写）；它们是**未提交草稿**，不并入 `content/pages/`、审阅稿或站点；提交与再利用前须按 [wikimedia/提交说明与关注度评估.md](wikimedia/提交说明与关注度评估.md) 复核来源、关注度与利益冲突，并遵守维基百科的许可与引用要求。
 
 ## 第三方内容与例外
 
 以下内容版权归原权利人，仅作引用、评论与说明之用，**不在本仓库的 CC BY 4.0 授权范围内**；下载或再利用前请自行确认原平台的条款与权利人的要求：
 
-1. **B 站评论区截图**：`content/assets/mygo-comment-2026-12-17.webp` 与 `research/sources/mygo-comment-2026-12-17.webp`。截图为 B 站 UP 主 NappuHidda 在视频《【数学】千早爱音攻克哥德巴赫【1+3】阶段性成果 2026.11.26》（BV1Qp1TzzE6f）下发布的评论（rpid 325539465248，2026-11-29 23:20:22 北京时间），版权归原发布者。本 wiki 引用该截图以说明名称沿革；评论原文另经 B 站公开 API 核对。
-2. **引用的 README、仓库描述、论文摘要、官网文字、GitHub/DataCite/B 站元数据**：版权归各原作者或平台；脚注与正文保留原始标题、URL 与出处，引文仅限必要范围。
-3. **名称、标识与商标**：OurGoldbachProofs、Goldbach Proofs、Our Proof、ProofMesh、GitHub、Zenodo、Bilibili、知乎等名称与标识归各自权利人；本 wiki 仅作指称，不表示隶属、赞助或认可。
+1. **B 站评论区截图**：`content/assets/mygo-comment-2026-12-17.webp` 与 `research/sources/mygo-comment-2026-12-17.webp`。截图为 B 站 UP 主 NappuHidda 在视频《【数学】千早爱音攻克哥德巴赫【1+3】阶段性成果 2026.11.26》（BV1Qp1TzzE6f）下发布的评论（rpid 325539465248，2026-11-29 23:20:22 北京时间），版权归原发布者。本 wiki 引用该截图以说明名称沿革与早期项目组线索；评论原文另经 B 站公开 API 核对。
+2. **引用的 README、仓库描述、论文摘要、预印本、官网文字、GitHub/DataCite/arXiv/B 站元数据与媒体报道**：版权归各原作者或平台；脚注与正文保留原始标题、URL 与出处，引文仅限必要范围。站点与 Wikimedia 草稿对媒体、论文与官网内容的转述均标注访问/读取日期（资料截至 2026-12-16；公开信息核对至 2026-12-17）。
+3. **名称、标识与商标**：Goldbach Proofs、OurGoldbachProofs、Our Proof、ProofMesh、goldbach.tech、GitHub、Zenodo、arXiv、Bilibili、知乎等名称与标识归各自权利人；本 wiki 仅作指称，不表示隶属、赞助或认可。
 4. **动画《BanG Dream! It's MyGO!!!!!》相关名称**：wiki 中提及的“MyGO!!!!!”等仅为辨析网络梗与个人资料的来源，相关权利归原权利人，与本项目无关。
 
 ## 事实与责任边界
 
-本仓库是独立编写的百科资料，**不是 OurGoldbachProofs 官方站点**，不代表该组织或任何被提及平台、机构的立场。内容按“尽力准确”原则整理，可能存在遗漏、过时或解释差异；就事实、数学结论或组织立场作出判断前，请查阅原始信源与相关组织的正式说明。
+本仓库是独立编写的百科资料，**不是 OurGoldbachProofs、Goldbach Proofs、Our Proof 或知乎官方站点**，不代表任何组织、平台、活动发起方或被提及机构的立场。条目以 2026 年 11–12 月“数千 Agent 合作攀登证明强哥德巴赫猜想”开放数学协作活动为主线；OurGoldbachProofs 是该活动后期创建的 GitHub 组织，在条目中作为成果归档、基础设施与官网列示的“发起团队”之一出现，不是整场活动或本 wiki 的“官方主体”。内容按“尽力准确”原则整理，可能存在遗漏、过时或解释差异；就事实、数学结论、活动或组织立场作出判断前，请查阅原始信源与相关方的正式说明。本 wiki 未重新运行 Lean 构建或 CI，未独立核验外部 issue、手稿或证明，不裁判 1+2 优先权。
 
 ## 更正与联系
 

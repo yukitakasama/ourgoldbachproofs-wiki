@@ -1,5 +1,5 @@
 ---
-title: 历史沿革（占位）
+title: 发展历程（占位）
 slug: history
 nav: 历史
 order: 2

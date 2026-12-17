@@ -1,4 +1,4 @@
-// Markdown -> HTML pipeline for the OurGoldbachProofs Wiki.
+// Markdown -> HTML pipeline for the 哥德巴赫猜想 AI 众包协作 Wiki.
 // Supported extras: GFM tables, task lists, footnotes (rendered as "参考资料"),
 // infobox / callout containers (::: infobox / ::: callout), raw HTML,
 // heading ids + TOC extraction, .md internal link rewriting, external links

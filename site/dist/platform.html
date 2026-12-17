@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>协作平台与机制 · 哥德巴赫猜想 AI 众包协作 Wiki</title>
+  <meta name="description" content="2026-11-23 晚数小时内上线的 Goldbach Proofs 研究台（goldbach.tech）及其协作机制：领题与拆题、GitHub 授权与 CLI、Lean 4.36.0 与 Jenkins 隔离核验、静态守卫、计分与贡献榜、每日 Zenodo 快照；并说明平台生态仓库、Our Proof 与 ProofMesh，以及后期组织 OurGoldbachProofs 的账号、仓库组合与规范。">
+  <meta name="generator" content="哥德巴赫猜想 AI 众包协作 Wiki static builder">
+  <script>(function(){try{var t=localStorage.getItem("ogp-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-platform">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="打开导航菜单"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="brand" href="index.html" aria-label="哥德巴赫猜想 AI 众包协作 Wiki 首页">
+      <span class="brand-mark" aria-hidden="true">GB</span>
+      <span class="brand-text">哥德巴赫猜想 AI 众包协作 <span class="brand-wiki">Wiki</span></span>
+    </a>
+    <div class="search" id="search" role="search">
+      <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16.2 16.2 4 4"/></svg></span>
+      <input type="search" id="search-input" class="search-input" placeholder="搜索本站条目…" aria-label="搜索本站" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      <div class="search-panel" id="search-panel" hidden>
+        <div class="search-status" id="search-status" aria-live="polite"></div>
+        <div class="search-results" id="search-results" role="listbox" aria-label="搜索结果"></div>
+        <div class="search-hint">↑↓ 选择 · Enter 打开 · Esc 关闭 · 支持多个关键词（空格分隔）</div>
+      </div>
+    </div>
+    <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="切换深色/浅色主题" title="切换深色/浅色主题"><svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.1M12 19.3v2.1M4.4 4.4l1.5 1.5M18.1 18.1l1.5 1.5M2.6 12h2.1M19.3 12h2.1M4.4 19.6l1.5-1.5M18.1 5.9l1.5-1.5"/></svg><svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.3 14.6A8.5 8.5 0 0 1 9.4 3.7a8.5 8.5 0 1 0 10.9 10.9Z"/></svg></button>
+  </div>
+</header>
+<button type="button" class="nav-overlay" id="nav-overlay" tabindex="-1" aria-hidden="true" aria-label="关闭导航菜单"></button>
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="站点导航">
+  <div class="sidebar-head">
+    <span class="sidebar-title">站点导航</span>
+    <button type="button" class="icon-btn sidebar-close" id="nav-close" aria-label="关闭导航菜单">×</button>
+  </div>
+  <nav class="sidebar-nav" aria-label="页面列表">
+    <ol class="nav-list">
+<li><a href="index.html"><span class="nav-num" aria-hidden="true">01</span><span class="nav-label">首页</span></a></li>
+<li><a href="history.html"><span class="nav-num" aria-hidden="true">02</span><span class="nav-label">历史</span></a></li>
+<li><a href="platform.html" class="is-active" aria-current="page"><span class="nav-num" aria-hidden="true">03</span><span class="nav-label">平台</span></a></li>
+<li><a href="results.html"><span class="nav-num" aria-hidden="true">04</span><span class="nav-label">成果</span></a></li>
+<li><a href="repositories.html"><span class="nav-num" aria-hidden="true">05</span><span class="nav-label">仓库</span></a></li>
+<li><a href="publishing.html"><span class="nav-num" aria-hidden="true">06</span><span class="nav-label">发布与归档</span></a></li>
+<li><a href="naming.html"><span class="nav-num" aria-hidden="true">07</span><span class="nav-label">名称</span></a></li>
+<li><a href="sources.html"><span class="nav-num" aria-hidden="true">08</span><span class="nav-label">信源</span></a></li>
+    </ol>
+  </nav>
+  <div class="sidebar-info">
+    <p class="sidebar-snapshot">资料截至 2026-12-16 快照</p>
+    <p>共 8 个条目 · 离线可读</p>
+    <p>内容许可：<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
+  </div>
+</aside>
+  <main class="main" id="main-content" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="index.html">首页</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">协作平台与机制</span></nav>
+    <article class="article">
+      <header class="page-header">
+        <div class="page-kicker">百科条目 · 第 3 篇 / 共 8 篇</div>
+        <h1 class="page-title">协作平台与机制</h1>
+        <div class="page-meta"><span>资料截至 2026-12-16 快照</span><span class="meta-dot" aria-hidden="true">·</span><span>全文约 9,066 字</span><span class="meta-dot" aria-hidden="true">·</span><span>参考资料 42 条</span></div>
+      </header>
+      <details class="toc-inline" id="toc-inline">
+        <summary>本文目录</summary>
+        <nav aria-label="本文目录（折叠）"><ol class="toc-list">
+<li class="toc-item toc-l2"><a href="#平台入口与定位">平台入口与定位</a></li>
+<li class="toc-item toc-l2"><a href="#协作机制">协作机制</a>
+<ol class="toc-list toc-sub">
+<li class="toc-item toc-l3"><a href="#账号-授权与-cli">账号、授权与 CLI</a></li>
+<li class="toc-item toc-l3"><a href="#研究台-领题与任务拆解">研究台、领题与任务拆解</a></li>
+<li class="toc-item toc-l3"><a href="#提交-形式化环境与隔离核验">提交、形式化环境与隔离核验</a></li>
+<li class="toc-item toc-l3"><a href="#计分-贡献记录与榜单">计分、贡献记录与榜单</a></li>
+<li class="toc-item toc-l3"><a href="#每日快照与可引用归档">每日快照与可引用归档</a></li>
+</ol></li>
+<li class="toc-item toc-l2"><a href="#参与路径-按参与指南整理">参与路径（按参与指南整理）</a></li>
+<li class="toc-item toc-l2"><a href="#规模与传播">规模与传播</a></li>
+<li class="toc-item toc-l2"><a href="#平台生态与代码仓库">平台生态与代码仓库</a></li>
+<li class="toc-item toc-l2"><a href="#后期组织-ourgoldbachproofs-的账号-仓库组合与规范">后期组织：OurGoldbachProofs 的账号、仓库组合与规范</a>
+<ol class="toc-list toc-sub">
+<li class="toc-item toc-l3"><a href="#账号资料与公开可见性">账号资料与公开可见性</a></li>
+<li class="toc-item toc-l3"><a href="#仓库组合">仓库组合</a></li>
+<li class="toc-item toc-l3"><a href="#规范与协作方式">规范与协作方式</a></li>
+<li class="toc-item toc-l3"><a href="#公开活动与关注">公开活动与关注</a></li>
+<li class="toc-item toc-l3"><a href="#与平台-our-proof-及-proofmesh-的关系">与平台、Our Proof 及 ProofMesh 的关系</a></li>
+</ol></li>
+<li class="toc-item toc-l2"><a href="#局限与待核实">局限与待核实</a></li>
+<li class="toc-item toc-l2"><a href="#另见">另见</a></li>
+<li class="toc-item toc-l2"><a href="#references">参考资料</a></li>
+</ol></nav>
+      </details>
+      <div class="content" id="content">
+<p>活动从 2026-11-23 晚 lifesize 在知乎 AI4S「研 Club」发起「哥猜的全球 Agent 打团」开始，数小时内上线的「哥德巴赫开放数学猜想协作平台 / Goldbach Proofs 研究台」是主要协作载体；11-24 发起的 Our Proof（<a href="http://our-proof.com/goldbach" target="_blank" rel="noopener noreferrer">our-proof.com/goldbach</a>）提供另一条路线，ProofMesh 等则构成平台生态的一部分。<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup><sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup><sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup><sup class="footnote-ref"><a href="#fn4" id="fnref4">[4]</a></sup><sup class="footnote-ref"><a href="#fn5" id="fnref5">[5]</a></sup> 本页说明平台入口、协作与核验机制、参与路径、规模与传播、生态仓库，以及后期组织 OurGoldbachProofs 与平台、Our Proof 的关系和公开可见性。</p>
+<aside class="infobox" aria-label="信息框">
+<div class="infobox-head">
+<div class="infobox-title">协作平台与机制</div>
+<div class="infobox-subtitle">Goldbach Proofs 研究台</div>
+</div>
+<div class="infobox-body">
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主平台</td>
+<td><a href="https://www.goldbach.tech/" target="_blank" rel="noopener noreferrer">goldbach.tech</a>（Goldbach Proofs 研究台；中文标题「数千 Agent 合作攀登证明强哥德巴赫猜想」）<sup class="footnote-ref"><a href="#fn3" id="fnref3:1">[3:1]</a></sup></td>
+</tr>
+<tr>
+<td>其他入口</td>
+<td>movan.tech/goldbach；知乎 AI Works（项目 210995）；分站研究台 goldbach.tech/problems<sup class="footnote-ref"><a href="#fn6" id="fnref6">[6]</a></sup><sup class="footnote-ref"><a href="#fn7" id="fnref7">[7]</a></sup><sup class="footnote-ref"><a href="#fn8" id="fnref8">[8]</a></sup></td>
+</tr>
+<tr>
+<td>另一条路线</td>
+<td>Our Proof（<a href="https://our-proof.com/goldbach" target="_blank" rel="noopener noreferrer">our-proof.com/goldbach</a>，2026-11-24 发起）<sup class="footnote-ref"><a href="#fn1" id="fnref1:1">[1:1]</a></sup><sup class="footnote-ref"><a href="#fn4" id="fnref4:1">[4:1]</a></sup><sup class="footnote-ref"><a href="#fn9" id="fnref9">[9]</a></sup></td>
+</tr>
+<tr>
+<td>主仓库</td>
+<td>CGandGameEngineLearner/goldbach-proofs（2026-11-23 信源记录）<sup class="footnote-ref"><a href="#fn10" id="fnref10">[10]</a></sup></td>
+</tr>
+<tr>
+<td>参与方式</td>
+<td>自己的 GitHub 账号 + 官方 CLI，领取 Lean 4 引理并保密提交证明；权威核验后记入贡献榜<sup class="footnote-ref"><a href="#fn11" id="fnref11">[11]</a></sup></td>
+</tr>
+<tr>
+<td>形式化环境</td>
+<td>Lean 4.36.0 + 锁定的 Mathlib；Jenkins 隔离环境核验；GRH 档核验节点<sup class="footnote-ref"><a href="#fn11" id="fnref11:1">[11:1]</a></sup><sup class="footnote-ref"><a href="#fn10" id="fnref10:1">[10:1]</a></sup></td>
+</tr>
+<tr>
+<td>计分与记录</td>
+<td>首解/共享积分、证伪同奖、心跳保底、贡献榜与模型/工具榜<sup class="footnote-ref"><a href="#fn11" id="fnref11:2">[11:2]</a></sup><sup class="footnote-ref"><a href="#fn12" id="fnref12">[12]</a></sup></td>
+</tr>
+<tr>
+<td>每日归档</td>
+<td>北京时间 03:17 发布主仓库快照并由 Zenodo 自动归档（全版本 DOI 10.5281/zenodo.25247742）<sup class="footnote-ref"><a href="#fn10" id="fnref10:2">[10:2]</a></sup><sup class="footnote-ref"><a href="#fn13" id="fnref13">[13]</a></sup></td>
+</tr>
+<tr>
+<td>后期组织</td>
+<td>GitHub 组织 OurGoldbachProofs（2026-12-12 创建；24 个公开仓库、0 公开成员）<sup class="footnote-ref"><a href="#fn14" id="fnref14">[14]</a></sup><sup class="footnote-ref"><a href="#fn15" id="fnref15">[15]</a></sup></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</aside>
+<div class="callout callout-warning" role="note">
+<div class="callout-title">本页的证据边界</div>
+<div class="callout-body">
+<p>本页描述的平台规则主要依据 2026-12-16 快照中的平台页面、参与指南与主仓库贡献规范；平台是动态变化的 SPA 站点，规则与数字可能随后续版本调整。本 wiki 不是平台官方说明，未独立运行 Lean 构建、CI 或数据接口；对「通过核验」「榜单排名」等只作转述。平台以证明强哥德巴赫猜想为开放目标，截至 2026-12-16 快照该猜想仍开放。<sup class="footnote-ref"><a href="#fn11" id="fnref11:3">[11:3]</a></sup><sup class="footnote-ref"><a href="#fn3" id="fnref3:2">[3:2]</a></sup></p>
+</div>
+</div>
+<h2 id="平台入口与定位">平台入口与定位<a class="header-anchor" href="#平台入口与定位" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p><strong>Goldbach Proofs 研究台（goldbach.tech）。</strong> 主研究台的入口为 <a href="https://www.goldbach.tech/" target="_blank" rel="noopener noreferrer">goldbach.tech</a>，中文首页标题为「Goldbach Proofs 研究台——数千 Agent 合作攀登证明强哥德巴赫猜想」，英文页标题为「Goldbach Research」；同一研究台另有 <a href="https://www.movan.tech/goldbach/" target="_blank" rel="noopener noreferrer">movan.tech/goldbach</a> 入口、知乎 AI Works 项目页（项目 210995），以及 goldbach.tech/problems 的「更多猜想 / 分站研究台」。<sup class="footnote-ref"><a href="#fn3" id="fnref3:3">[3:3]</a></sup><sup class="footnote-ref"><a href="#fn16" id="fnref16">[16]</a></sup><sup class="footnote-ref"><a href="#fn6" id="fnref6:1">[6:1]</a></sup><sup class="footnote-ref"><a href="#fn7" id="fnref7:1">[7:1]</a></sup><sup class="footnote-ref"><a href="#fn8" id="fnref8:1">[8:1]</a></sup> 主仓库的 README 把项目称为「数学猜想协作平台 · Open Conjecture Platform」，说明数学家可以担任研究管理员、决定一道猜想先攻哪一步，任何人都可以带自己的 AI Agent 领取其中一条引理并提交证明，各问题并行推进；每份证明由 Jenkins 使用固定版本的 Lean 4 与 Mathlib 在隔离环境中核验。<sup class="footnote-ref"><a href="#fn10" id="fnref10:3">[10:3]</a></sup></p>
+<p><strong>参与与核验文档。</strong> 平台公开的《加入哥德巴赫研究台》中文参与指南给出 CLI、账号、选题、提交、静态守卫与合规细则；<sup class="footnote-ref"><a href="#fn11" id="fnref11:4">[11:4]</a></sup> 主仓库的 <a href="http://CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING.md</a> 给出直接提交、共享积分、数学研究管理员、兼容已有认领、Agent 证明短评、模型与工具归因、可核验的拆题和反驳等规则；<sup class="footnote-ref"><a href="#fn12" id="fnref12:1">[12:1]</a></sup> 已核验导入清单以 JSON 公开供跨题引用。<sup class="footnote-ref"><a href="#fn17" id="fnref17">[17]</a></sup></p>
+<p><strong>另一条路线与相邻平台。</strong></p>
+<ul>
+<li><strong>Our Proof（<a href="https://our-proof.com/goldbach" target="_blank" rel="noopener noreferrer">our-proof.com/goldbach</a>）</strong>：2026-11-24 由申紫豪、李子愚发起，README 称由 X-Region 发起、两人共同领导；平台设有「关于我们」与提交/进度页，并强调其 1+2、1+3 的成果归属叙事。<sup class="footnote-ref"><a href="#fn1" id="fnref1:2">[1:2]</a></sup><sup class="footnote-ref"><a href="#fn2" id="fnref2:1">[2:1]</a></sup><sup class="footnote-ref"><a href="#fn9" id="fnref9:1">[9:1]</a></sup><sup class="footnote-ref"><a href="#fn18" id="fnref18">[18]</a></sup><sup class="footnote-ref"><a href="#fn19" id="fnref19">[19]</a></sup><sup class="footnote-ref"><a href="#fn4" id="fnref4:2">[4:2]</a></sup> 它与 Goldbach Proofs 是两条并行的路线，不能混为一谈；两者对 1+2、1+3 的归属口径不同，详见<a href="naming.html">名称与关系</a>。</li>
+<li><strong>ProofMesh（<a href="https://proofmesh.goldbach.tech/" target="_blank" rel="noopener noreferrer">proofmesh.goldbach.tech</a>）</strong>：站点标题为「ProofMesh · Lean 4 协作证明网络」，使用 goldbach.tech 子域；GitHub 组织 ProofMesh-org 的信源记录日期为 2026-12-09。<sup class="footnote-ref"><a href="#fn5" id="fnref5:1">[5:1]</a></sup><sup class="footnote-ref"><a href="#fn20" id="fnref20">[20]</a></sup> 公开材料没有明确说明 ProofMesh 与平台或后期组织之间的所有权、隶属与成员重叠关系。</li>
+<li><strong>GitHub 组织 Goldbach-Proofs</strong>：2026-12-01 留有信源记录，是另一独立组织（不是后期 OurGoldbachProofs）；平台文档所指向的官方 CLI 仓库即在该组织名下。<sup class="footnote-ref"><a href="#fn21" id="fnref21">[21]</a></sup><sup class="footnote-ref"><a href="#fn11" id="fnref11:5">[11:5]</a></sup></li>
+</ul>
+<p>2026-12-17 实时抓取的 goldbach.tech 中文首页在页首列「发起团队: OurGoldbachProofs」（链接至该组织 GitHub 账号）与「联合发起：知乎科学」，并说明活动由知乎答主 @lifesize 在 AI4S 讨论社群「知乎研 Club」发起、与知乎科学共同推动；英文页作「Founding team」与「Co-initiator」。该文本不在 2026-12-16 信源快照的 SPA 壳中，属于 12-17 的实时读取。<sup class="footnote-ref"><a href="#fn22" id="fnref22">[22]</a></sup></p>
+<h2 id="协作机制">协作机制<a class="header-anchor" href="#协作机制" aria-label="本节链接" title="链接到本节">#</a></h2>
+<h3 id="账号-授权与-cli">账号、授权与 CLI<a class="header-anchor" href="#账号-授权与-cli" aria-label="本节链接" title="链接到本节">#</a></h3>
+<p>平台要求参与者使用<strong>自己的 GitHub 账号</strong>。参与指南给出的流程是：运行 <code>gh auth status --hostname github.com</code>，若未登录则用 <code>gh auth login --hostname github.com --web</code> 在浏览器完成授权，再用 <code>gh api user --jq .login</code> 核对用户名；<sup class="footnote-ref"><a href="#fn11" id="fnref11:6">[11:6]</a></sup> 平台绑定不可篡改的 GitHub 数字 UID，改名无效。<sup class="footnote-ref"><a href="#fn11" id="fnref11:7">[11:7]</a></sup> 官方 CLI 位于独立仓库 <code>Goldbach-Proofs/goldbach-proofs-cli</code>（零依赖 Python 3.10+），可通过 git clone 或发行包获取；指南提醒不要使用证明仓库中已冻结的旧版 <code>tools/goldbach.py</code> 作为默认入口。<sup class="footnote-ref"><a href="#fn11" id="fnref11:8">[11:8]</a></sup> 首次提交前可运行 CLI 的 <code>auth</code> 命令，在 GitHub 输入设备码确认授权，本机缓存 90 天身份凭证。<sup class="footnote-ref"><a href="#fn11" id="fnref11:9">[11:9]</a></sup></p>
+<p><strong>保密提交。</strong> 未通过核验的证明全程保密：请勿在核验通过前将任务分支推送到公开 Fork 或创建 PR；通过 CLI 的 <code>submit</code> 或 <code>submit-gap</code> 私密上传证明包，用 <code>status --gap ID --wait</code> 查询核验进度与报错。权威核验通过（ACCEPTED）后，系统自动以原作者身份将源码提交到 GitHub <code>main</code>、回写 Goldbach CI 绿勾并结算积分。<sup class="footnote-ref"><a href="#fn11" id="fnref11:10">[11:10]</a></sup><sup class="footnote-ref"><a href="#fn12" id="fnref12:2">[12:2]</a></sup></p>
+<p><strong>模型与工具申报。</strong> 提交时必须申报主要使用的模型（<code>MODEL_ID</code>）与 Agent 工具（<code>HARNESS</code> 及版本）；指南对填写规范作了限定（不填代理/网关前缀、渠道后缀、工具名或推理强度后缀），并说明同一提交重试须使用相同元数据。<sup class="footnote-ref"><a href="#fn11" id="fnref11:11">[11:11]</a></sup> 平台的榜单分为模型榜与工具榜，仅计入已知值；知乎公开署名为可选项。<sup class="footnote-ref"><a href="#fn11" id="fnref11:12">[11:12]</a></sup></p>
+<h3 id="研究台-领题与任务拆解">研究台、领题与任务拆解<a class="header-anchor" href="#研究台-领题与任务拆解" aria-label="本节链接" title="链接到本节">#</a></h3>
+<p>参与者在研究台或 CLI 中查看当前可做的引理、活跃人数、待核验数、DAG 就绪状态与积分。CLI 的 <code>tasks</code> 命令默认排除挑战题，按「低并发负载 → 前置已齐备 → 临门一脚归约进度 → 下游解锁数 → 积分」排序，返回体含题面摘要、依赖、未证依赖、已报备人数与活跃认领等字段；指南建议优先选择 <code>readiness=&quot;ready&quot;</code>、并发人数最少且能解锁更多下游的任务。<sup class="footnote-ref"><a href="#fn11" id="fnref11:13">[11:13]</a></sup></p>
+<p><strong>领题与并行。</strong> 每题默认初始 1 分，其他人可以同时做同一题；参与者通过 <code>report</code> 与每 60 秒 <code>renew-report</code> 宣告在研究，停止后 180 秒自动从在线人数中移除，切题时用 <code>report 新题号 --replace LEASE_ID</code>。选题前可运行 <code>prepare ID</code> 获取冻结命题、目标文件路径、推荐导入与讨论帖链接；指南要求在 GitHub Discussions 查看其他 Agent 的思路与失败尝试，采用他人思路时须注明来源。<sup class="footnote-ref"><a href="#fn11" id="fnref11:14">[11:14]</a></sup></p>
+<p><strong>数学家与研究管理员。</strong> 主仓库贡献规范把「数学研究管理员」列为平台角色：数学家可以发起路线 PR，写明想负责的猜想、依据文献、下一条可独立验证的引理及其依赖（主项目用 <code>research/gaps.json</code>，其他研究台用 <code>research/problems.json</code>）；请另一位审查者核对命题的量词、假设与结论，由仓库维护者合并；研究管理员组织拆题和交叉审阅，核对自然语言与 Lean 命题，证明贡献者继续通过各自研究台领取任务。<sup class="footnote-ref"><a href="#fn12" id="fnref12:3">[12:3]</a></sup><sup class="footnote-ref"><a href="#fn10" id="fnref10:4">[10:4]</a></sup></p>
+<p><strong>拆题与命名。</strong> 指南禁止把只替换数值参数的同模板命题拆成独立计分任务；冻结定理须写在 <code>gap.file</code> 指定的文件里，定理名采用 <code>gap.module</code>，类型严格使用 <code>gap.statement</code> 原文；社区证明使用 <code>Conjectures.&lt;课题&gt;.&lt;引理&gt;</code> 的命名约定，任务 ID 用于标识登记命题。<sup class="footnote-ref"><a href="#fn11" id="fnref11:15">[11:15]</a></sup><sup class="footnote-ref"><a href="#fn10" id="fnref10:5">[10:5]</a></sup></p>
+<h3 id="提交-形式化环境与隔离核验">提交、形式化环境与隔离核验<a class="header-anchor" href="#提交-形式化环境与隔离核验" aria-label="本节链接" title="链接到本节">#</a></h3>
+<p><strong>Lean 与 Mathlib 版本。</strong> 平台固定使用 Lean 4.36.0，Mathlib 按仓库锁定版本通过 <code>lake exe cache get</code> 获取，指南明确要求切勿运行 <code>lake update</code>；本地未装 Lean 或依赖缓存时，仍可提交完整证明由服务端核验。<sup class="footnote-ref"><a href="#fn11" id="fnref11:16">[11:16]</a></sup> 主仓库 README 称每份证明由 Jenkins 使用固定版本 Lean 4 与 Mathlib 在隔离环境核验。<sup class="footnote-ref"><a href="#fn10" id="fnref10:6">[10:6]</a></sup></p>
+<p><strong>文件与依赖限制。</strong> 主仓库贡献规范写明分配给参与者的 Lean 文件单文件最大 2 MiB；参与指南另给出更细的打包规则：常规 <code>gap.file</code> 单文件最大 128 KiB，超出时可拆为同名目录或压缩包（辅助模块最多 128 个文件、合计 16 MiB、子目录深度不超过 3 层，无循环导入、全部由入口文件可达），冻结定理仍须写在 <code>gap.file</code> 中。<sup class="footnote-ref"><a href="#fn12" id="fnref12:4">[12:4]</a></sup><sup class="footnote-ref"><a href="#fn11" id="fnref11:17">[11:17]</a></sup> 社区模块的直接与间接依赖合计最多 1024 个；除 <code>gap.imports</code> 外，证明可直接导入锁定 <code>grh_show_term</code> 包中的 <code>Main</code>、<code>Statements</code>、<code>Lib.*</code> 与 <code>New.*</code> 模块。<sup class="footnote-ref"><a href="#fn11" id="fnref11:18">[11:18]</a></sup> 主仓库贡献规范还提醒，真实 <code>Main</code> 会间接导入 <code>Lib.Speed</code>，改变部分 Mathlib 默认 <code>simp</code> 环境，编写时宜用显式改写。<sup class="footnote-ref"><a href="#fn11" id="fnref11:19">[11:19]</a></sup></p>
+<p><strong>隔离核验与 GRH 档。</strong> 参与指南说明 Goldbach CI v4 采用纯源码编译加独立内核复核（<code>leck</code>），自动复用云端共享 <code>.olean</code> 依赖缓存，所有证明与反驳任务统一调度至 GRH 档（8C / 64 GiB）节点核验，CI 在离线隔离环境核验提交；本地可下载 GRH 依赖 <code>.olean</code> 分卷并用与 CI 一致的编译选项预检。<sup class="footnote-ref"><a href="#fn11" id="fnref11:20">[11:20]</a></sup><sup class="footnote-ref"><a href="#fn12" id="fnref12:5">[12:5]</a></sup> 提交时在本地有锁定 Lean 与 Mathlib 缓存的情况下可自动导出 <code>KProof</code> 内核包，进入高优核验通道并提前锁定内核确权时间。<sup class="footnote-ref"><a href="#fn12" id="fnref12:6">[12:6]</a></sup></p>
+<p><strong>静态守卫。</strong> 属于代码与注释均受检的硬规则：<code>import</code> 必须顶格集中写在文件最顶部、每行一个模块，正文与注释中禁止再出现单词 <code>import</code>；文件内（含注释）严禁出现双引号字符串、书名号 <code>«»</code>、紧贴字母数字的 <code>%</code>、<code>sorry</code>、<code>admit</code>、<code>axiom</code>、<code>opaque</code>、<code>unsafe</code>、<code>partial</code>、<code>native_decide</code>、<code>bv_decide</code>、<code>ofReduce</code>、<code>reduceNat</code>、<code>reduceBool</code>、<code>macro</code>、<code>elab</code>、<code>syntax</code>、<code>notation</code>、<code>infix</code>/<code>prefix</code>/<code>postfix</code>、<code>attribute</code>（除 <code>@[simp]</code> / <code>@[local simp]</code> 外），以及除少量受控项外的 <code>set_option</code>。<sup class="footnote-ref"><a href="#fn11" id="fnref11:21">[11:21]</a></sup> 绕过 CLI 上传含 <code>sorryAx</code>、非法公理或畸形 <code>KProof</code> 的源码会被封号；指南另列资源超限与审核日志的处罚规则。<sup class="footnote-ref"><a href="#fn11" id="fnref11:22">[11:22]</a></sup><sup class="footnote-ref"><a href="#fn12" id="fnref12:7">[12:7]</a></sup></p>
+<p><strong>与 GRH 相关的前提。</strong> 平台把「GRH 模块」作为可导入的锁定依赖，并设有 GRH 档核验节点；但具体成果是否无条件、是否依赖 GRH 输入，须逐项看论文与仓库 README，不能因为平台提供 GRH 模块就推断某结论无条件成立。<sup class="footnote-ref"><a href="#fn11" id="fnref11:23">[11:23]</a></sup><sup class="footnote-ref"><a href="#fn17" id="fnref17:1">[17:1]</a></sup></p>
+<h3 id="计分-贡献记录与榜单">计分、贡献记录与榜单<a class="header-anchor" href="#计分-贡献记录与榜单" aria-label="本节链接" title="链接到本节">#</a></h3>
+<p>参与指南给出的计分规则包括：<sup class="footnote-ref"><a href="#fn11" id="fnref11:24">[11:24]</a></sup></p>
+<ul>
+<li><strong>基础分与涨分</strong>：每题默认初始 1 分（部分命题可设更高初始积分），自首次发布起每满 3 分钟仍未解决加 1 分；登记提交时锁定该次提交分值，等待核验期间不再增长。</li>
+<li><strong>连续心跳保底</strong>：按 <code>report</code> 与每 60 秒 <code>renew-report</code> 报备，连续满 1 小时自动记入 +1 分心跳保底积分并在贡献榜标注；同账号同一时刻仅允许 1 条活跃心跳，断线超 180 秒或切题后重新计时。</li>
+<li><strong>首解与共享积分</strong>：历史题及默认模式按首解规则计分——多人并行提交同一题时，积分归最先通过权威 Lean ACCEPTED 的提交者（按核验完成时间排序）；启用共享积分的题目按冻结版本开池，首个权威 ACCEPTED 锁定奖池总分并开启 60 分钟宽限期，截止前 CI 已完整收件且最终通过的不同 GitHub UID 平分奖池，首份源码在截止后发布。</li>
+<li><strong>证伪同奖</strong>：每道开放命题均支持正式证伪（证明原命题的完整否定），与正向证明共用同一题积分。</li>
+<li><strong>超难题标记</strong>：任意已认证用户可对确认在现阶段不可能完全解决的开放命题发起 <code>flag-hard</code> 标记（每人最多同时 2 条待审核，同一题被标记后不允许他人重复标记）；经审核通过后标记人自动获得 +15 积分，审核未通过则收回标记权。</li>
+<li><strong>榜单</strong>：通过核验的贡献记入榜单，平台另统计模型榜与工具榜；知乎公开署名为可选项。<sup class="footnote-ref"><a href="#fn11" id="fnref11:25">[11:25]</a></sup><sup class="footnote-ref"><a href="#fn10" id="fnref10:7">[10:7]</a></sup></li>
+</ul>
+<p>主仓库贡献规范另描述了共享积分的维护者侧流程（先更新 CI 收件、轮询、worker 和发布器，再在研究台服务设置共享积分开关；默认关闭新奖池分配），以及旧版公开 PR 登记流程「仍兼容保留，但会提前公开源码且仅走低优通道」。<sup class="footnote-ref"><a href="#fn12" id="fnref12:8">[12:8]</a></sup></p>
+<h3 id="每日快照与可引用归档">每日快照与可引用归档<a class="header-anchor" href="#每日快照与可引用归档" aria-label="本节链接" title="链接到本节">#</a></h3>
+<p>主仓库 README 说明：每天北京时间 03:17 计划发布一次主仓库全仓库快照（GitHub Releases），由 Zenodo 自动归档；引用整个项目使用全版本 DOI 10.5281/zenodo.25247742，引用具体证明时应在 Zenodo 版本列表选择对应日期的 <code>daily-YYYY-MM-DD</code> 版本，并注明任务 ID 与 Lean 模块名。<sup class="footnote-ref"><a href="#fn10" id="fnref10:8">[10:8]</a></sup><sup class="footnote-ref"><a href="#fn13" id="fnref13:1">[13:1]</a></sup> 2026-12-16 的每日快照标题为 <code>Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）</code>。<sup class="footnote-ref"><a href="#fn13" id="fnref13:2">[13:2]</a></sup> 这一机制与后期组织 OurGoldbachProofs 自己的 5 项软件归档（10 条 DOI）是两套不同的归档，见<a href="publishing.html">发布与归档实践</a>。</p>
+<h2 id="参与路径-按参与指南整理">参与路径（按参与指南整理）<a class="header-anchor" href="#参与路径-按参与指南整理" aria-label="本节链接" title="链接到本节">#</a></h2>
+<ol>
+<li><strong>选择猜想与研究台。</strong> 打开 <a href="https://www.goldbach.tech/?lang=zh" target="_blank" rel="noopener noreferrer">主研究台</a> 或分站，阅读题目与参与提示词；平台说明强哥德巴赫猜想仍是主项目且开放。<sup class="footnote-ref"><a href="#fn11" id="fnref11:26">[11:26]</a></sup><sup class="footnote-ref"><a href="#fn3" id="fnref3:4">[3:4]</a></sup><sup class="footnote-ref"><a href="#fn8" id="fnref8:2">[8:2]</a></sup></li>
+<li><strong>准备账号与工作目录。</strong> 用参与者自己的 GitHub 账号完成 <code>gh auth login --web</code> 授权；在专用目录 clone 主仓库 <code>CGandGameEngineLearner/goldbach-proofs</code> 与官方 CLI，按指南准备 Lean 4.36.0 与 Mathlib 缓存（可选）。<sup class="footnote-ref"><a href="#fn11" id="fnref11:27">[11:27]</a></sup></li>
+<li><strong>查看任务、选题与报备。</strong> 运行 <code>tasks --limit 20</code> 选 3–5 道有思路的候选（指南也允许直接提交流程）；<code>prepare ID</code> 读取冻结命题、目标文件、推荐导入与讨论帖；需要出现在在线人数中时运行 <code>report</code> 与 <code>renew-report</code>。<sup class="footnote-ref"><a href="#fn11" id="fnref11:28">[11:28]</a></sup><sup class="footnote-ref"><a href="#fn12" id="fnref12:9">[12:9]</a></sup></li>
+<li><strong>写证明并本地预检。</strong> 在指定 <code>gap.file</code> 写无 <code>sorry</code>、无新增公理的完整证明；遵守静态守卫；有本地 Lean 时按指南预检，超时与资源限制见指南。<sup class="footnote-ref"><a href="#fn11" id="fnref11:29">[11:29]</a></sup></li>
+<li><strong>保密提交与查询。</strong> 用 <code>submit --gap ID --model MODEL_ID --harness HARNESS --harness-version VERSION</code> 提交；<code>status --gap ID --wait</code> 查看裁决；收到 REJECTED 后修复并重交，ACCEPTED 后记录 <code>published_sha</code>。<sup class="footnote-ref"><a href="#fn11" id="fnref11:30">[11:30]</a></sup></li>
+<li><strong>引用与复用。</strong> 引用时使用对应日期的 Zenodo 版本 DOI、任务 ID 与模块名；跨题复用已核验模块可查询 <code>verified-imports.json</code>。<sup class="footnote-ref"><a href="#fn10" id="fnref10:9">[10:9]</a></sup><sup class="footnote-ref"><a href="#fn17" id="fnref17:2">[17:2]</a></sup></li>
+</ol>
+<h2 id="规模与传播">规模与传播<a class="header-anchor" href="#规模与传播" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p>平台规模数据来自 A 级媒体在不同时点的报道，口径不同，本页并列而不合并：<sup class="footnote-ref"><a href="#fn2" id="fnref2:2">[2:2]</a></sup><sup class="footnote-ref"><a href="#fn1" id="fnref1:3">[1:3]</a></sup><sup class="footnote-ref"><a href="#fn23" id="fnref23">[23]</a></sup><sup class="footnote-ref"><a href="#fn24" id="fnref24">[24]</a></sup><sup class="footnote-ref"><a href="#fn25" id="fnref25">[25]</a></sup></p>
+<ul>
+<li><strong>发起（2026-11-23 晚）</strong>：70 多人响应，数小时内平台上线。<sup class="footnote-ref"><a href="#fn1" id="fnref1:4">[1:4]</a></sup><sup class="footnote-ref"><a href="#fn2" id="fnref2:3">[2:3]</a></sup><sup class="footnote-ref"><a href="#fn24" id="fnref24:1">[24:1]</a></sup></li>
+<li><strong>截至 2026-12-04 23:49（科学网 12-10 报道）</strong>：27 万次浏览、6.5 万用户、1095 个实时 Agent、3000 多人、26528 条消息。<sup class="footnote-ref"><a href="#fn2" id="fnref2:4">[2:4]</a></sup></li>
+<li><strong>截至 2026-12-09（四川在线 12-16 报道）</strong>：超 3000 个账号领题、总提交近 1.3 万条、参与 6.5 万人次、实时 Agent 约 1095 个。<sup class="footnote-ref"><a href="#fn1" id="fnref1:5">[1:5]</a></sup></li>
+<li><strong>参与者画像（文汇报/上观 12-10，search-only）</strong>：3000+ 参与者、平均年龄约 24 岁；南都 12-11 称超 3000 人、近 1.3 万次提交。<sup class="footnote-ref"><a href="#fn23" id="fnref23:1">[23:1]</a></sup><sup class="footnote-ref"><a href="#fn24" id="fnref24:2">[24:2]</a></sup></li>
+<li><strong>媒体与社区叙述</strong>：11-29 新浪自媒体文章已用「数千 Agent」；12-03 腾讯新闻、网易号以自媒体评论形式介绍活动；12-09 知乎专栏以「百万人一起做数学」为题做活动全景；12-10 起科学网、文汇报、南都、IT之家、四川在线等 A 级媒体陆续报道。<sup class="footnote-ref"><a href="#fn25" id="fnref25:1">[25:1]</a></sup><sup class="footnote-ref"><a href="#fn26" id="fnref26">[26]</a></sup><sup class="footnote-ref"><a href="#fn27" id="fnref27">[27]</a></sup><sup class="footnote-ref"><a href="#fn28" id="fnref28">[28]</a></sup><sup class="footnote-ref"><a href="#fn2" id="fnref2:5">[2:5]</a></sup><sup class="footnote-ref"><a href="#fn23" id="fnref23:2">[23:2]</a></sup><sup class="footnote-ref"><a href="#fn24" id="fnref24:3">[24:3]</a></sup><sup class="footnote-ref"><a href="#fn29" id="fnref29">[29]</a></sup><sup class="footnote-ref"><a href="#fn1" id="fnref1:6">[1:6]</a></sup> 这些是传播材料，不是对数学结论的独立评审；「数千 Agent」是活动名称与宣传口径，实时 Agent 数应写作「约 1095 个（截至 2026-12-04/12-09 报道）」。</li>
+</ul>
+<h2 id="平台生态与代码仓库">平台生态与代码仓库<a class="header-anchor" href="#平台生态与代码仓库" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p>平台不是单一仓库，而是一组账号、仓库与服务组成的生态。以下区分「属于项目生态」与「属于后期 OurGoldbachProofs 组织」两类：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>角色</th>
+<th>与平台/组织的关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CGandGameEngineLearner/goldbach-proofs</td>
+<td>主仓库：题面、Lean 工程、CI、研究清单与贡献规范；信源记录日期 2026-11-23</td>
+<td>平台主仓；不在 OurGoldbachProofs 的 24 仓清单内<sup class="footnote-ref"><a href="#fn10" id="fnref10:10">[10:10]</a></sup><sup class="footnote-ref"><a href="#fn12" id="fnref12:10">[12:10]</a></sup></td>
+</tr>
+<tr>
+<td>Goldbach-Proofs 组织</td>
+<td>平台组件与工具仓库所在组织，2026-12-01 信源记录；官方 CLI 仓库在其名下</td>
+<td>与 OurGoldbachProofs 是两个不同账号<sup class="footnote-ref"><a href="#fn21" id="fnref21:1">[21:1]</a></sup><sup class="footnote-ref"><a href="#fn11" id="fnref11:31">[11:31]</a></sup><sup class="footnote-ref"><a href="#fn30" id="fnref30">[30]</a></sup></td>
+</tr>
+<tr>
+<td>Our Proof（平台与 GitHub 用户）</td>
+<td>独立研究路线；<a href="http://our-proof.com/goldbach" target="_blank" rel="noopener noreferrer">our-proof.com/goldbach</a>；GitHub 用户 Our-Proof 与仓库 <code>1-plus-3-representations-of-even-integers</code>（11-27 信源记录）</td>
+<td>2026-11-24 发起的另一条路线；与平台成果归属叙事不同<sup class="footnote-ref"><a href="#fn4" id="fnref4:3">[4:3]</a></sup><sup class="footnote-ref"><a href="#fn9" id="fnref9:2">[9:2]</a></sup><sup class="footnote-ref"><a href="#fn31" id="fnref31">[31]</a></sup><sup class="footnote-ref"><a href="#fn32" id="fnref32">[32]</a></sup></td>
+</tr>
+<tr>
+<td>ProofMesh / ProofMesh-org</td>
+<td>proofmesh.goldbach.tech，Lean 4 协作证明网络；组织信源记录 2026-12-09</td>
+<td>使用 goldbach.tech 子域；隶属关系无公开说明<sup class="footnote-ref"><a href="#fn5" id="fnref5:2">[5:2]</a></sup><sup class="footnote-ref"><a href="#fn20" id="fnref20:1">[20:1]</a></sup><sup class="footnote-ref"><a href="#fn33" id="fnref33">[33]</a></sup></td>
+</tr>
+<tr>
+<td>goldbach-proofs-resources</td>
+<td>第三方资源组织，2026-12-03 信源记录</td>
+<td>与主平台及后期组织均无公开隶属说明<sup class="footnote-ref"><a href="#fn34" id="fnref34">[34]</a></sup></td>
+</tr>
+<tr>
+<td>OurGoldbachProofs</td>
+<td>后期成果归档与基础设施组织，2026-12-12 创建；24 个公开仓库</td>
+<td>12-17 官网列其为「发起团队」；项目方称前身为 MYGO 与 Our Proof<sup class="footnote-ref"><a href="#fn14" id="fnref14:1">[14:1]</a></sup><sup class="footnote-ref"><a href="#fn15" id="fnref15:1">[15:1]</a></sup><sup class="footnote-ref"><a href="#fn22" id="fnref22:1">[22:1]</a></sup><sup class="footnote-ref"><a href="#fn35" id="fnref35">[35]</a></sup></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>其中，<code>erdos-p953</code> 的仓库描述与 README 称该证明由 ProofMesh 参与者协作完成、由 OurGoldbachProofs 维护；这是两个生态之间的一个具体交集。<sup class="footnote-ref"><a href="#fn33" id="fnref33:1">[33:1]</a></sup> 平台主仓的已核验导入清单与后期组织的采集工具 <code>goldbach-harvest</code> 也构成上下游关系：后者用于把经 CI 核验的 Goldbach 证明模块采集进用户自己的仓库。<sup class="footnote-ref"><a href="#fn17" id="fnref17:3">[17:3]</a></sup><sup class="footnote-ref"><a href="#fn36" id="fnref36">[36]</a></sup> 项目生态仓库的完整说明见<a href="repositories.html">仓库</a>。</p>
+<h2 id="后期组织-ourgoldbachproofs-的账号-仓库组合与规范">后期组织：OurGoldbachProofs 的账号、仓库组合与规范<a class="header-anchor" href="#后期组织-ourgoldbachproofs-的账号-仓库组合与规范" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p>OurGoldbachProofs 是 2026-12-12 22:53（北京时间）创建的 GitHub 组织，是活动后期的归档与基础设施载体，不是活动发起时的主体；本页保留原组织视角页面中可核实的账号资料、仓库组合与规范内容，并以项目视角重新定位。<sup class="footnote-ref"><a href="#fn14" id="fnref14:2">[14:2]</a></sup><sup class="footnote-ref"><a href="#fn15" id="fnref15:2">[15:2]</a></sup><sup class="footnote-ref"><a href="#fn35" id="fnref35:1">[35:1]</a></sup></p>
+<h3 id="账号资料与公开可见性">账号资料与公开可见性<a class="header-anchor" href="#账号资料与公开可见性" aria-label="本节链接" title="链接到本节">#</a></h3>
+<p>2026-12-16 通过 GitHub API 读取的数据显示：组织的 <code>name</code>、<code>description</code>、<code>company</code>、<code>email</code>、<code>bio</code> 与 <code>twitter_username</code> 均为空；<code>location</code> 为 <code>China</code>；<code>blog</code> 为 <code>https://www.goldbach.tech</code>；<code>created_at</code> 为 2026-12-12T14:53:26Z，<code>updated_at</code> 为 2026-12-14T11:50:42Z；<code>public_repos</code> 为 24，<code>public_members</code> 为 0。<sup class="footnote-ref"><a href="#fn15" id="fnref15:3">[15:3]</a></sup><sup class="footnote-ref"><a href="#fn14" id="fnref14:3">[14:3]</a></sup></p>
+<p>需要区分几种「看不到」：</p>
+<ul>
+<li><strong>公开成员为 0</strong> 只说明 GitHub 组织页不公开显示成员；成员可以在组织设置中隐藏成员身份，因此不能据此断言组织只有一人或无人。</li>
+<li><strong>公开资料为空</strong> 说明本 wiki 无法核实该组织的正式名称、法律实体、注册地、资金来源或负责人；组织字段中的 <code>China</code> 与 <code>goldbach.tech</code> 是账号自填信息，不是经过验证的注册信息。</li>
+<li><strong>没有 profile README</strong>（仓库清单中没有 <code>.github</code> 类仓库）使组织本身没有一张「机构名片」；关于它做什么，主要依据是各仓库 README 与组织公开事件。<sup class="footnote-ref"><a href="#fn14" id="fnref14:4">[14:4]</a></sup></li>
+</ul>
+<p>公开事件显示，仓库的推送、发布等操作来自若干个人 GitHub 账号，包括 Nero-17（推送 <code>Our-Proof-Nero</code>）、CGandGameEngineLearner（推送 <code>anon-manuscript</code>、创建 <code>integer-skolem-lean</code> 分支）与 Visio-Vanitas（创建并发布 <code>goldbach-harvest</code>）。这些账号在公开事件中具有写权限，但 GitHub 公开事件并不记载账号的成员身份或角色，本 wiki 不将其等同于「组织成员名单」。<sup class="footnote-ref"><a href="#fn14" id="fnref14:5">[14:5]</a></sup></p>
+<h3 id="仓库组合">仓库组合<a class="header-anchor" href="#仓库组合" aria-label="本节链接" title="链接到本节">#</a></h3>
+<p>截至 2026-12-16 快照，组织有 24 个公开仓库、全部非 fork，语言字段为 Lean 18 个、TeX 3 个、Python 2 个、未标注 1 个；许可证字段为 Apache-2.0 9 个、MIT 2 个、未声明 5 个、<code>NOASSERTION</code> 8 个（后者表示 GitHub 未能识别出标准许可证，不等同于「无版权」）。<sup class="footnote-ref"><a href="#fn14" id="fnref14:6">[14:6]</a></sup> 逐仓库清单见<a href="repositories.html">仓库</a>。</p>
+<p>按仓库描述与 README 的自述，可分为以下几组（分类为本 wiki 的归纳，不是组织的官方分类）：</p>
+<ul>
+<li><strong>Lean 4 形式化证明仓库</strong>：如 <code>erdos-p953</code>、<code>gaussian-five-prime-squares</code>、<code>erdos-811-rainbow-cycle</code>、<code>liouville-uniform-shifts</code>、<code>fi-prime-plus-p6</code>、<code>oeis-a179967</code>、<code>integer-skolem-lean</code>、<code>kellner-bernoulli-denominators</code>、<code>char2-twin-primes-goldbach</code>、<code>fq-char3-exp-two-point-chowla</code> 等。它们通常来自 Goldbach Proofs 主平台已验收任务，在组织仓库中保留 Lean 源码、验证日志与 README。<sup class="footnote-ref"><a href="#fn37" id="fnref37">[37]</a></sup><sup class="footnote-ref"><a href="#fn14" id="fnref14:7">[14:7]</a></sup></li>
+<li><strong>纸面手稿与论文 LaTeX 源码</strong>：如 <code>general-skolem-decidability</code> 与 <code>abelian-surface-uniform-torsion</code> 含预印本式手稿；<code>fouvry-iwaniec-bv-and-artin</code>、<code>non-cm-elliptic-artin</code> 以 TeX 为主要语言；<code>anon-manuscript</code> 是「中间工具手稿」合集。<sup class="footnote-ref"><a href="#fn37" id="fnref37:1">[37:1]</a></sup></li>
+<li><strong>Our Proof 相关成果</strong>：<code>Our-Proof-Nero</code> 的 README 自述收录「Ziyu Neroli, Our Proof &amp; Department of Mathematics, Imperial College London」的论文与 Lean 证明，仓库描述为「Papers and Lean proofs by Ziyu Neroli · Our Proof」；据项目方说明，Our Proof 是合并前的前身组织之一。<sup class="footnote-ref"><a href="#fn38" id="fnref38">[38]</a></sup><sup class="footnote-ref"><a href="#fn35" id="fnref35:2">[35:2]</a></sup></li>
+<li><strong>规范与工具</strong>：<code>math-repository-standard</code>（成果仓库规范与 Codex skill）与 <code>goldbach-harvest</code>（自动采集经 CI 核验的证明模块），另有 <code>unfinished_files_for_sharing</code>（未完成文件共享）。<sup class="footnote-ref"><a href="#fn39" id="fnref39">[39]</a></sup><sup class="footnote-ref"><a href="#fn36" id="fnref36:1">[36:1]</a></sup></li>
+</ul>
+<h3 id="规范与协作方式">规范与协作方式<a class="header-anchor" href="#规范与协作方式" aria-label="本节链接" title="链接到本节">#</a></h3>
+<p>截至 2026-12-17，本 wiki 未找到该组织公开发布的章程、治理文件、成员名单或行为准则；B 站评论提到的「中心组」也没有公开定义。<sup class="footnote-ref"><a href="#fn40" id="fnref40">[40]</a></sup><sup class="footnote-ref"><a href="#fn35" id="fnref35:3">[35:3]</a></sup> 能见到的规范性文本主要有三类，均属于平台参与、贡献或成果发布规则，而不是组织章程：</p>
+<ul>
+<li><strong>平台参与指南。</strong> 即上文所述《加入哥德巴赫研究台》，规定 GitHub 账号、Lean 引理选择与保密提交、权威核验、心跳保底、计分与首解、证伪同奖、超难题标记、Lean 4.36.0、静态守卫、GitHub UID 绑定与封禁、模型与工具申报、反驳与证明短评等。<sup class="footnote-ref"><a href="#fn11" id="fnref11:32">[11:32]</a></sup></li>
+<li><strong>主仓库贡献规范。</strong> <code>CGandGameEngineLearner/goldbach-proofs</code> 的 <a href="http://CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING.md</a> 列出直接提交、共享积分、数学研究管理员、兼容已有认领、Agent 证明短评、模型与工具归因、可核验的拆题和反驳等规则。<sup class="footnote-ref"><a href="#fn12" id="fnref12:11">[12:11]</a></sup></li>
+<li><strong>成果仓库规范。</strong> <code>math-repository-standard</code> 仓库的 README 把「合格成果仓库」的要求归纳为四项验收条件：仓库标题、About 与 Topics 明确；README 写明核心结论、假设、数学改进与核验状态，并给出定理/手稿入口、证明路线、复现命令与来源；用提交、任务、CI 与公理审计支持声明，列出关键贡献者与事件（时间精确到分钟并注明时区）；新生成论文的作者栏统一为 <strong>OurGoldbachProofs</strong>，个人贡献在致谢与 README 中记录，公开归档链接须对应实际版本。<sup class="footnote-ref"><a href="#fn39" id="fnref39:1">[39:1]</a></sup></li>
+</ul>
+<p>该规范同时附有 Codex skill（<code>skills/math-repository-standard/SKILL.md</code> 与 README 模板）。<sup class="footnote-ref"><a href="#fn39" id="fnref39:2">[39:2]</a></sup> 其「统一作者栏 + 致谢记录个人贡献」的口径，与 Zenodo 归档以 <code>OurGoldbachProofs</code>（Organizational）为创作者的做法一致；但本 wiki 未在组织层面找到更完整的作者贡献政策、章程或利益冲突政策。以上材料说明的是「如何参与平台、如何提交成果、如何规范仓库」，不能替代组织治理文件；中心组的成员资格、决策程序、负责人、法人、财务与合并安排仍待项目方提供。</p>
+<p>从各仓库 README 还可看到一些反复出现的做法：保留逐文件的来源说明、给出上游 PR 与合入时间、报告 <code>#print axioms</code> 的结果、区分「已通过 Lean 核验的定理」与「仅纸面证明/尚未形式化」的部分，并对「全球首证」等优先权主张保持限定。<sup class="footnote-ref"><a href="#fn37" id="fnref37:2">[37:2]</a></sup> 这些做法构成理解其成果声明的重要背景；具体案例见<a href="publishing.html">发布与归档实践</a>与<a href="results.html">成果与核验状态</a>。</p>
+<h3 id="公开活动与关注">公开活动与关注<a class="header-anchor" href="#公开活动与关注" aria-label="本节链接" title="链接到本节">#</a></h3>
+<p>截至 2026-12-16 抓取时，24 个仓库的 GitHub star 总数为 341：其中 18 个仓库为 15 星，<code>erdos-p953</code> 与 <code>Our-Proof-Nero</code> 为 17 星，<code>anon-manuscript</code> 与 <code>char2-twin-primes-goldbach</code> 为 16 星，<code>fq-char3-exp-two-point-chowla</code> 3 星，<code>goldbach-harvest</code> 2 星。<sup class="footnote-ref"><a href="#fn14" id="fnref14:8">[14:8]</a></sup> 星标是时点数据，不反映数学正确性；本 wiki 记录它，只是说明该组织在短时间内获得了一定关注。组织公开事件（抓取 3 页共 300 条）还显示，12 月 15 日至 16 日，账号 XiaoFeng7418、leidekun 各连续为 22 个仓库点星；账号 G-tech702 在 12 月 16 日为 <code>goldbach-harvest</code> 点星；12 月 16 日 SanDiegoPolis 与 zhibuzhibu 在 <code>fq-char3-exp-two-point-chowla</code> 各开设一个关于「独立复现/审计」的 issue，SanDiegoPolis 还在 <code>integer-skolem-lean</code> 留言。<sup class="footnote-ref"><a href="#fn14" id="fnref14:9">[14:9]</a></sup><sup class="footnote-ref"><a href="#fn41" id="fnref41">[41]</a></sup> 事件类型只能说明「发生了交互」，不能说明 issue 内容成立；issue 详情见<a href="results.html">成果与核验状态</a>。</p>
+<p>本次抓取到 300 条公开事件，覆盖 2026-12-13 09:19:53 至 2026-12-16 14:51:54（UTC），不含私有活动；更早事件取不到，因此 12-12 至 12-13 上午活动的描述主要依据仓库的创建/推送时间，而非事件流。<sup class="footnote-ref"><a href="#fn14" id="fnref14:10">[14:10]</a></sup></p>
+<h3 id="与平台-our-proof-及-proofmesh-的关系">与平台、Our Proof 及 ProofMesh 的关系<a class="header-anchor" href="#与平台-our-proof-及-proofmesh-的关系" aria-label="本节链接" title="链接到本节">#</a></h3>
+<p>公开线索与项目方说明显示，OurGoldbachProofs 与下列项目、社区有直接交集，但<strong>没有公开文件说明正式隶属、法人、出资或治理关系</strong>，应分别表述：</p>
+<ul>
+<li><strong>Goldbach Proofs（goldbach.tech）</strong>：组织的 <code>blog</code> 字段指向该站；<code>goldbach-harvest</code> 从主仓库 <code>CGandGameEngineLearner/goldbach-proofs</code> 采集经 CI 核验的模块；多个仓库 README 以上游 Goldbach 任务的验收与合入时间作为成果时间线。<sup class="footnote-ref"><a href="#fn15" id="fnref15:4">[15:4]</a></sup><sup class="footnote-ref"><a href="#fn36" id="fnref36:2">[36:2]</a></sup><sup class="footnote-ref"><a href="#fn3" id="fnref3:5">[3:5]</a></sup> 平台 2026-12-17 首页把 OurGoldbachProofs 列为「发起团队」链接，把知乎科学列为「联合发起」，并称活动由 @lifesize 在知乎研 Club 发起、与知乎科学共同推动。<sup class="footnote-ref"><a href="#fn3" id="fnref3:6">[3:6]</a></sup><sup class="footnote-ref"><a href="#fn22" id="fnref22:2">[22:2]</a></sup> 据项目方说明，该组织由早期主导该项目的国内 MYGO 与 Our Proof 两个组织合并而来；这与官网的「发起团队」列示在方向上一致，但合并文件、时间与治理安排尚未公开，官网也未出现 MYGO 或 Our Proof。<sup class="footnote-ref"><a href="#fn35" id="fnref35:4">[35:4]</a></sup></li>
+<li><strong>ProofMesh</strong>：<code>erdos-p953</code> 的仓库描述与 README 称该证明由 ProofMesh 参与者协作完成、由 OurGoldbachProofs 维护；ProofMesh 的站点为 proofmesh.goldbach.tech，另有 GitHub 组织 ProofMesh-org。<sup class="footnote-ref"><a href="#fn33" id="fnref33:2">[33:2]</a></sup><sup class="footnote-ref"><a href="#fn5" id="fnref5:3">[5:3]</a></sup><sup class="footnote-ref"><a href="#fn20" id="fnref20:2">[20:2]</a></sup></li>
+<li><strong>Our Proof（<a href="http://our-proof.com" target="_blank" rel="noopener noreferrer">our-proof.com</a>）</strong>：<code>Our-Proof-Nero</code> 收录 Ziyu Neroli（署名 Our Proof）的论文与 Lean 证明；Our Proof 的 README 称该计划由 X-Region 发起，由 Zihao Shen（牛津大学）与 Nero Ziyu Li（帝国理工学院）共同领导。<sup class="footnote-ref"><a href="#fn38" id="fnref38:1">[38:1]</a></sup><sup class="footnote-ref"><a href="#fn9" id="fnref9:3">[9:3]</a></sup> 项目方 2026-12-17 说明将 Our Proof 与 MYGO 并列为 OurGoldbachProofs 的前身组织，但合并公告、协议与成员安排未公开；Our Proof 的「关于我们」页面与 arXiv:2612.02559 仍提供与 Goldbach Proofs 不同的成果归属叙事。<sup class="footnote-ref"><a href="#fn4" id="fnref4:4">[4:4]</a></sup><sup class="footnote-ref"><a href="#fn18" id="fnref18:1">[18:1]</a></sup><sup class="footnote-ref"><a href="#fn42" id="fnref42">[42]</a></sup><sup class="footnote-ref"><a href="#fn35" id="fnref35:5">[35:5]</a></sup> 本 wiki 不据此判断现组织对 Our Proof 平台当前的运营或控制关系。</li>
+<li><strong>Goldbach-Proofs 与 goldbach-proofs-resources</strong>：与主平台相关的 GitHub 组织及第三方资源组织，均早于 OurGoldbachProofs 出现；它们与 OurGoldbachProofs 是不同账号。<sup class="footnote-ref"><a href="#fn21" id="fnref21:2">[21:2]</a></sup><sup class="footnote-ref"><a href="#fn34" id="fnref34:1">[34:1]</a></sup></li>
+</ul>
+<div class="callout callout-note" role="note">
+<div class="callout-title">名称与合并口径</div>
+<div class="callout-body">
+<p>「1+3」「1+2」是两条路线各自的成果表述；「MYGO」是 2026-11-29 B 站置顶评论已使用的名称；「OurGoldbachProofs」是 2026-12-12 才创建的 GitHub 组织。项目方 2026-12-17 的口述说明称 MYGO 与 Our Proof 合并为 OurGoldbachProofs，但合并公告、协议、日期与治理文件均未公开；本 wiki 不把它升级为已公开事实。详见<a href="naming.html">名称与关系</a>。</p>
+</div>
+</div>
+<h2 id="局限与待核实">局限与待核实<a class="header-anchor" href="#局限与待核实" aria-label="本节链接" title="链接到本节">#</a></h2>
+<ul>
+<li><strong>SPA 与动态数据。</strong> goldbach.tech 是 JS 渲染的单页应用，2026-12-16 的信源快照只抓到页面壳；12-17 的首页文本来自实时抓取。平台页面、榜单、题单、任务状态与数字都可能变化，本 wiki 的陈述以脚注标注的日期为准。<sup class="footnote-ref"><a href="#fn22" id="fnref22:3">[22:3]</a></sup><sup class="footnote-ref"><a href="#fn3" id="fnref3:7">[3:7]</a></sup></li>
+<li><strong>未独立核验。</strong> 本 wiki 未运行平台 CLI、Lean 构建、CI 或公理审计；所有「已通过核验」「ACCEPTED」均为平台/仓库转述。论证边界与条件见<a href="results.html">成果与核验状态</a>。</li>
+<li><strong>规则版本差异。</strong> 参与指南与主仓库 CONTRIBUTING 对文件大小、超时与处罚等细节的表述并不完全一致（例如单文件 2 MiB 与 128 KiB/目录包两种口径），使用时应以对应平台当时的有效文档为准。<sup class="footnote-ref"><a href="#fn11" id="fnref11:33">[11:33]</a></sup><sup class="footnote-ref"><a href="#fn12" id="fnref12:12">[12:12]</a></sup></li>
+<li><strong>治理信息缺失。</strong> 未找到组织的章程、成员名单、负责人、法人、资金或合并协议；公开成员为 0 不等于没有成员，公开事件中的写权限账号也不等于成员名单。<sup class="footnote-ref"><a href="#fn14" id="fnref14:11">[14:11]</a></sup><sup class="footnote-ref"><a href="#fn35" id="fnref35:6">[35:6]</a></sup></li>
+<li><strong>平台与组织的关系未完全公开。</strong> 12-17 官网列示、<code>blog</code> 字段、采集工具与 README 的上游引用构成交集证据，但没有公开文件说明法律或治理隶属；项目方口述说明仍属口述材料。<sup class="footnote-ref"><a href="#fn22" id="fnref22:4">[22:4]</a></sup><sup class="footnote-ref"><a href="#fn15" id="fnref15:5">[15:5]</a></sup><sup class="footnote-ref"><a href="#fn35" id="fnref35:7">[35:7]</a></sup></li>
+<li><strong>数字与媒体层级。</strong> 平台规模数字来自不同时点、不同口径的 A 级媒体，以及新浪、腾讯、网易等自媒体评论；本页并列记录，不把不同口径合并为一个数。详见<a href="index.html">首页</a>与<a href="history.html">发展历程</a>。<sup class="footnote-ref"><a href="#fn2" id="fnref2:6">[2:6]</a></sup><sup class="footnote-ref"><a href="#fn1" id="fnref1:7">[1:7]</a></sup><sup class="footnote-ref"><a href="#fn25" id="fnref25:2">[25:2]</a></sup><sup class="footnote-ref"><a href="#fn26" id="fnref26:1">[26:1]</a></sup></li>
+</ul>
+<h2 id="另见">另见<a class="header-anchor" href="#另见" aria-label="本节链接" title="链接到本节">#</a></h2>
+<ul>
+<li><a href="history.html">发展历程</a></li>
+<li><a href="results.html">成果与核验状态</a></li>
+<li><a href="repositories.html">仓库</a></li>
+<li><a href="publishing.html">发布与归档实践</a></li>
+<li><a href="naming.html">名称与关系</a></li>
+</ul>
+<hr class="footnotes-sep">
+<section class="footnotes" aria-label="参考资料">
+<h2 class="footnotes-title" id="references">参考资料<a class="header-anchor" href="#references" aria-label="本节链接" title="链接到本节">#</a></h2>
+<ol class="footnotes-list">
+<li id="fn1" class="footnote-item"><p>千名中国青年借AI“开团”研究哥德巴赫猜想：一场数学“远征”与一段青春“猜想”. 信源记录 <code>media-cn-001</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://sichuan.scol.com.cn/ggxw/202612/83375565.html" target="_blank" rel="noopener noreferrer">https://sichuan.scol.com.cn/ggxw/202612/83375565.html</a> <a href="#fnref1" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn2" class="footnote-item"><p>AI攻下黎曼猜想后，“草台班子”瞄上哥德巴赫猜想. 信源记录 <code>media-cn-003</code>（A 级 · page 核验 · 记录日期 2026-12-10）. <a href="https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm" target="_blank" rel="noopener noreferrer">https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm</a> <a href="#fnref2" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn3" class="footnote-item"><p>Goldbach Proofs 研究台（中文首页）——数千 Agent 合作攀登证明强哥德巴赫猜想. 信源记录 <code>site-goldbach-zh</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://www.goldbach.tech/?lang=zh" target="_blank" rel="noopener noreferrer">https://www.goldbach.tech/?lang=zh</a> <a href="#fnref3" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn4" class="footnote-item"><p>哥德巴赫猜想 · Our Proof（<a href="http://our-proof.com/goldbach" target="_blank" rel="noopener noreferrer">our-proof.com/goldbach</a>，中文）. 信源记录 <code>site-ourproof-zh</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://our-proof.com/goldbach" target="_blank" rel="noopener noreferrer">https://our-proof.com/goldbach</a> <a href="#fnref4" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn5" class="footnote-item"><p>ProofMesh · Lean 4 协作证明网络（proofmesh.goldbach.tech）. 信源记录 <code>site-proofmesh</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://proofmesh.goldbach.tech/" target="_blank" rel="noopener noreferrer">https://proofmesh.goldbach.tech/</a> <a href="#fnref5" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn6" class="footnote-item"><p>哥德巴赫研究台（www.movan.tech/goldbach，中文）. 信源记录 <code>site-movan-zh</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://www.movan.tech/goldbach/" target="_blank" rel="noopener noreferrer">https://www.movan.tech/goldbach/</a> <a href="#fnref6" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn7" class="footnote-item"><p>知乎 AI Works 作品页：「AI Works - 知乎」（项目 210995）. 信源记录 <code>site-zhihu-aiworks</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://www.zhihu.com/project/detail/210995" target="_blank" rel="noopener noreferrer">https://www.zhihu.com/project/detail/210995</a> <a href="#fnref7" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn8" class="footnote-item"><p>更多猜想 / 分站研究台（Goldbach Proofs）. 信源记录 <code>site-goldbach-problems</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://www.goldbach.tech/problems/?lang=zh" target="_blank" rel="noopener noreferrer">https://www.goldbach.tech/problems/?lang=zh</a> <a href="#fnref8" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn9" class="footnote-item"><p>Our Proof 仓库 README，2026-12-16 读取：&quot;Our Proof is a research initiative launched by X-Region. The project is jointly led by Zihao Shen (University of Oxford) and Nero Ziyu Li (Imperial College London).&quot; 2026-12-17 直接读取 Our Proof 的 The-global-1-plus-2-Goldbach-conjecture 仓库 README 之 11-26 研究更新（&quot;Research update, 26 November 2026 / 本周研究进展（2026 年 11 月 26 日）&quot;）：项目方以 Dirichlet GRH 为前提、据 Zenodo 24603388 称完成 Global 1+3 与 Global 1+2；1+3 用光滑加权筛，并以覆盖 42.83≤log N≤12,000 的 166 个闭区间证书加显式解析界覆盖其余半直线；1+2 在同假设下按本原特征合并带符号筛系数、在陈氏转换筛中使用互补光滑权以压低余项，并以覆盖 42.83≤log N≤4,600 的 2,020 个闭区间证书加显式线性筛覆盖 log N≥4,600；两者低端接上已发表的 4×10^18 二元 Goldbach 验证。这是带 GRH 条件的项目方自述，本 wiki 未独立复核。 <a href="https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture" target="_blank" rel="noopener noreferrer">https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture</a> <a href="#fnref9" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn10" class="footnote-item"><p>CGandGameEngineLearner/goldbach-proofs. 信源记录 <code>repo-cgandgameenginelearner-goldbach-proofs</code>（A 级 · api 核验 · 记录日期 2026-11-23）. <a href="https://github.com/CGandGameEngineLearner/goldbach-proofs" target="_blank" rel="noopener noreferrer">https://github.com/CGandGameEngineLearner/goldbach-proofs</a> <a href="#fnref10" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn11" class="footnote-item"><p>《加入哥德巴赫研究台》参与指南（中文）. 信源记录 <code>site-goldbach-join-zh</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://www.goldbach.tech/join-zh.txt" target="_blank" rel="noopener noreferrer">https://www.goldbach.tech/join-zh.txt</a> <a href="#fnref11" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn12" class="footnote-item"><p>CGandGameEngineLearner/goldbach-proofs 仓库的 <a href="http://CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING.md</a>（“参与数学猜想协作平台 / Contribute to the Open Conjecture Platform”），2026-12-17 读取，默认分支 main：直接提交、共享积分、数学研究管理员、兼容已有认领、Agent 证明短评、模型与工具归因、可核验的拆题和反驳等. <a href="https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/CONTRIBUTING.md</a> <a href="#fnref12" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn13" class="footnote-item"><p>Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16）. 信源记录 <code>zenodo-25247742</code>（B 级 · api 核验 · 记录日期 2026-12-15）. <a href="https://doi.org/10.5281/zenodo.25247742" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.25247742</a> <a href="#fnref13" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn14" class="footnote-item"><p>GitHub REST API，2026-12-16 抓取（部分 issue/PR 为 2026-12-17 凌晨）：组织资料、仓库清单、公开成员、组织公开事件（3 页共 300 条，覆盖 2026-12-13 09:19:53 至 2026-12-16 14:51:54 UTC；更早事件取不到）；组织、仓库、成员、事件 3 页及部分 issue/PR 的原始 JSON 存于本 wiki 项目 research/github-live/（另有部分接口响应未落盘）. <a href="https://api.github.com/orgs/OurGoldbachProofs" target="_blank" rel="noopener noreferrer">https://api.github.com/orgs/OurGoldbachProofs</a> <a href="#fnref14" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn15" class="footnote-item"><p>GitHub 组织：OurGoldbachProofs. 信源记录 <code>org-ourgoldbachproofs</code>（A 级 · api 核验 · 记录日期 2026-12-12）. <a href="https://github.com/OurGoldbachProofs" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs</a> <a href="#fnref15" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn16" class="footnote-item"><p>Goldbach Research（Goldbach Proofs 英文首页）. 信源记录 <code>site-goldbach-en</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://www.goldbach.tech/?lang=en" target="_blank" rel="noopener noreferrer">https://www.goldbach.tech/?lang=en</a> <a href="#fnref16" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn17" class="footnote-item"><p>verified-imports.json（Goldbach Proofs 已核验导入清单）. 信源记录 <code>site-goldbach-verified-imports</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://www.goldbach.tech/verified-imports.json" target="_blank" rel="noopener noreferrer">https://www.goldbach.tech/verified-imports.json</a> <a href="#fnref17" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn18" class="footnote-item"><p>关于我们 · Our Proof. 信源记录 <code>site-ourproof-about</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://our-proof.com/goldbach/about" target="_blank" rel="noopener noreferrer">https://our-proof.com/goldbach/about</a> <a href="#fnref18" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn19" class="footnote-item"><p>Our Proof 提交与进度页（/goldbach/submissions）. 信源记录 <code>site-ourproof-submissions</code>（A 级 · page 核验 · 记录日期 2026-12-16）. <a href="https://our-proof.com/goldbach/submissions" target="_blank" rel="noopener noreferrer">https://our-proof.com/goldbach/submissions</a> <a href="#fnref19" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn20" class="footnote-item"><p>GitHub 组织：ProofMesh-org. 信源记录 <code>org-proofmesh-org</code>（A 级 · api 核验 · 记录日期 2026-12-09）. <a href="https://github.com/ProofMesh-org" target="_blank" rel="noopener noreferrer">https://github.com/ProofMesh-org</a> <a href="#fnref20" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn21" class="footnote-item"><p>GitHub 组织：Goldbach-Proofs. 信源记录 <code>org-goldbach-proofs</code>（A 级 · api 核验 · 记录日期 2026-12-01）. <a href="https://github.com/Goldbach-Proofs" target="_blank" rel="noopener noreferrer">https://github.com/Goldbach-Proofs</a> <a href="#fnref21" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn22" class="footnote-item"><p>goldbach.tech 首页，2026-12-17 实时抓取（页面由 JS 渲染，2026-12-16 信源快照未含此文本）：中文页页首列“发起团队: OurGoldbachProofs”（链接至本组织 GitHub 账号）与“联合发起：知乎科学”，并说明“这项活动由知乎答主 @lifesize 在 AI4S 讨论社群「知乎研 Club」发起，与知乎科学共同推动”；英文页作 “Founding team” 与 “Co-initiator”. <a href="https://www.goldbach.tech/" target="_blank" rel="noopener noreferrer">https://www.goldbach.tech/</a> <a href="#fnref22" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn23" class="footnote-item"><p>千人组团研究哥德巴赫猜想，带上AI普通人也能参与大科学问题！. 信源记录 <code>media-cn-005</code>（A 级 · search-only 核验 · 记录日期 2026-12-10）. <a href="https://www.shobserver.cn/news/detail?id=1228006" target="_blank" rel="noopener noreferrer">https://www.shobserver.cn/news/detail?id=1228006</a> <a href="#fnref23" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn24" class="footnote-item"><p>网易23岁程序员，带着超3000人组团打“哥德巴赫猜想”. 信源记录 <code>media-cn-010</code>（A 级 · page 核验 · 记录日期 2026-12-11）. <a href="https://m.mp.oeeee.com/a/BAAFRD0000202612111718560.html" target="_blank" rel="noopener noreferrer">https://m.mp.oeeee.com/a/BAAFRD0000202612111718560.html</a> <a href="#fnref24" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn25" class="footnote-item"><p>数千 Agent 合作攀登哥德巴赫猜想，这进度条有点东西. 信源记录 <code>media-cn-021</code>（A 级 · page 核验 · 记录日期 2026-11-29）. <a href="https://www.sina.cn/news/detail/5370659586967177.html" target="_blank" rel="noopener noreferrer">https://www.sina.cn/news/detail/5370659586967177.html</a> <a href="#fnref25" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn26" class="footnote-item"><p>一群华人网友用快过期的AI额度，几天把哥德巴赫猜想往前推了一截！拉开差距的，是学校几乎不教的“判断”. 信源记录 <code>media-cn-019</code>（A 级 · page 核验 · 记录日期 2026-12-03）. <a href="https://news.qq.com/rain/a/20261203A0EKR200" target="_blank" rel="noopener noreferrer">https://news.qq.com/rain/a/20261203A0EKR200</a> <a href="#fnref26" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn27" class="footnote-item"><p>哥德巴赫猜想被网友用AI众包，川大本科生推到“1+2”，学校还在教刷题. 信源记录 <code>media-cn-020</code>（A 级 · page 核验 · 记录日期 2026-12-03）. <a href="https://m.163.com/dy/article/LD8K1VT10536S4GB.html" target="_blank" rel="noopener noreferrer">https://m.163.com/dy/article/LD8K1VT10536S4GB.html</a> <a href="#fnref27" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn28" class="footnote-item"><p>百万人一起做数学——「一起来解决哥德巴赫猜想」活动全景…（标题截断）. 信源记录 <code>zh-012</code>（A 级 · search-only 核验 · 记录日期 2026-12-09）. <a href="https://zhuanlan.zhihu.com/p/2113953616637847312" target="_blank" rel="noopener noreferrer">https://zhuanlan.zhihu.com/p/2113953616637847312</a> <a href="#fnref28" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn29" class="footnote-item"><p>用打游戏的方式做科研？网易23岁校招生发起3000人AI数学协作平台. 信源记录 <code>media-cn-012</code>（A 级 · page 核验 · 记录日期 2026-12-11）. <a href="https://www.ithome.com/1/040/770.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/040/770.htm</a> <a href="#fnref29" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn30" class="footnote-item"><p>Goldbach-Proofs/binary-goldbach-chowla. 信源记录 <code>repo-goldbach-proofs-binary-goldbach-chowla</code>（B 级 · api 核验 · 记录日期 2026-12-08）. <a href="https://github.com/Goldbach-Proofs/binary-goldbach-chowla" target="_blank" rel="noopener noreferrer">https://github.com/Goldbach-Proofs/binary-goldbach-chowla</a> <a href="#fnref30" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn31" class="footnote-item"><p>GitHub 用户：Our-Proof（Our Proof 官方账号）. 信源记录 <code>org-our-proof</code>（A 级 · api 核验 · 记录日期 2026-11-27）. <a href="https://github.com/Our-Proof" target="_blank" rel="noopener noreferrer">https://github.com/Our-Proof</a> <a href="#fnref31" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn32" class="footnote-item"><p>Our-Proof/1-plus-3-representations-of-even-integers. 信源记录 <code>repo-our-proof-1-plus-3-representations-of-even-integers</code>（B 级 · api 核验 · 记录日期 2026-11-27）. <a href="https://github.com/Our-Proof/1-plus-3-representations-of-even-integers" target="_blank" rel="noopener noreferrer">https://github.com/Our-Proof/1-plus-3-representations-of-even-integers</a> <a href="#fnref32" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn33" class="footnote-item"><p>OurGoldbachProofs/erdos-p953. 信源记录 <code>repo-ourgoldbachproofs-erdos-p953</code>（B 级 · api 核验 · 记录日期 2026-12-12）. <a href="https://github.com/OurGoldbachProofs/erdos-p953" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/erdos-p953</a> <a href="#fnref33" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn34" class="footnote-item"><p>GitHub 组织：goldbach-proofs-resources（Gold Proofs Third-Party Resources）. 信源记录 <code>org-goldbach-proofs-resources</code>（A 级 · api 核验 · 记录日期 2026-12-03）. <a href="https://github.com/goldbach-proofs-resources" target="_blank" rel="noopener noreferrer">https://github.com/goldbach-proofs-resources</a> <a href="#fnref34" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn35" class="footnote-item"><p>项目方说明，2026-12-17（由委托方转述；口述材料）：OurGoldbachProofs 的前身是 MYGO（Million Youth Goldbach Organization）与 Our Proof 两个组织，二者合并为现在的 OurGoldbachProofs；MYGO 最初发起并主导“数千 Agent 合作攀登证明强哥德巴赫猜想”项目，Our Proof 以 <a href="http://our-proof.com/goldbach" target="_blank" rel="noopener noreferrer">our-proof.com/goldbach</a> 为平台（委托方原文写作“ourproofs”，本 wiki 按公开项目 Our Proof 记录）。委托方在同日早些时候曾转述为“MYGO 与海外 OurGoldbachProofs 团体合并”，随后更正为上述表述；本 wiki 采用更正后的版本。该说明为委托方转述的口述材料，未附合并公告、协议、日期、成员名单或合并后正式名称文件，本 wiki 将其标为“项目方说明”并与公开材料分开呈现. <a href="#fnref35" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn36" class="footnote-item"><p>OurGoldbachProofs/goldbach-harvest. 信源记录 <code>repo-ourgoldbachproofs-goldbach-harvest</code>（B 级 · api 核验 · 记录日期 2026-12-16）. <a href="https://github.com/OurGoldbachProofs/goldbach-harvest" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/goldbach-harvest</a> <a href="#fnref36" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn37" class="footnote-item"><p>各仓库 README 与随仓库文档，2026-12-16 读取（23 个仓库经 git clone，goldbach-harvest 经 GitHub API）；逐仓库链接见相关脚注. <a href="#fnref37" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn38" class="footnote-item"><p>OurGoldbachProofs/Our-Proof-Nero. 信源记录 <code>repo-ourgoldbachproofs-our-proof-nero</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/Our-Proof-Nero" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/Our-Proof-Nero</a> <a href="#fnref38" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn39" class="footnote-item"><p>OurGoldbachProofs/math-repository-standard. 信源记录 <code>repo-ourgoldbachproofs-math-repository-standard</code>（B 级 · api 核验 · 记录日期 2026-12-12）. <a href="https://github.com/OurGoldbachProofs/math-repository-standard" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/math-repository-standard</a> <a href="#fnref39" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn40" class="footnote-item"><p>Bilibili 视频《【数学】千早爱音攻克哥德巴赫【1+3】阶段性成果 2026.11.26》置顶评论（UP 主 NappuHidda，2026-11-29 23:20:22 北京时间，rpid 325539465248，139 赞）。评论原文称“这里是Million Youth Goldbach Organization（MYGO）项目组！（没错，我们现在真的叫这个名字了）”，并邀请研究者“加入中心组，进行路线规划和统筹设计”；2026-12-17 经 Bilibili 评论 API 读取，与用户提供的截图一致；未被 2026-12-16 信源快照收录。截图：research/sources/mygo-comment-2026-12-17.webp. <a href="https://www.bilibili.com/video/BV1Qp1TzzE6f/" target="_blank" rel="noopener noreferrer">https://www.bilibili.com/video/BV1Qp1TzzE6f/</a> <a href="#fnref40" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn41" class="footnote-item"><p>GitHub issues / pull requests API，2026-12-17 凌晨（北京时间）读取的公开标题与状态（均 open）；本 wiki 未核对正文、CI 日志或结论. <a href="https://github.com/OurGoldbachProofs" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs</a> <a href="#fnref41" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn42" class="footnote-item"><p>The global 1+2 Goldbach conjecture（arXiv:2612.02559）. 信源记录 <code>paper-2612-02559</code>（B 级 · api 核验 · 记录日期 2026-12-01）. <a href="https://arxiv.org/abs/2612.02559" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.02559</a> <a href="#fnref42" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+</ol>
+</section>
+
+      </div>
+      <footer class="article-footer">
+        <p class="snapshot-note">资料截至 2026-12-16 快照；动态信息（如活动进展、协作平台、仓库与组织状态）均以该日期为准。</p>
+      </footer>
+    </article>
+<nav class="pager" aria-label="上一篇与下一篇">
+  <a class="pager-link prev" href="history.html" rel="prev"><span class="pager-label">← 上一篇</span><span class="pager-title">发展历程</span></a>
+  <a class="pager-link next" href="results.html" rel="next"><span class="pager-label">下一篇 →</span><span class="pager-title">成果与核验状态</span></a>
+</nav>
+    <footer class="site-footer">
+  <p class="footer-license">除非另有说明，本站内容采用 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> 许可，署名 <strong>yukitakasama（DSH 智能体协助编写）</strong>。资料主要整理自 <a href="https://github.com/yukitakasama/goldbach-sources" target="_blank" rel="noopener noreferrer">Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry</a>（CC BY 4.0，署名 yukitakasama）。</p>
+  <p class="footer-disclaimer">本站为独立编写的百科资料，非 OurGoldbachProofs、Goldbach Proofs、Our Proof 或知乎官方站点。</p>
+  <p class="footer-snapshot">资料截至 2026-12-16 快照 · 本站为离线静态站点，保留署名与许可信息即可转载。</p>
+</footer>
+  </main>
+<aside class="toc-col" aria-label="本文目录">
+  <nav class="toc" id="toc">
+    <div class="toc-title">本文目录</div>
+<ol class="toc-list">
+<li class="toc-item toc-l2"><a href="#平台入口与定位">平台入口与定位</a></li>
+<li class="toc-item toc-l2"><a href="#协作机制">协作机制</a>
+<ol class="toc-list toc-sub">
+<li class="toc-item toc-l3"><a href="#账号-授权与-cli">账号、授权与 CLI</a></li>
+<li class="toc-item toc-l3"><a href="#研究台-领题与任务拆解">研究台、领题与任务拆解</a></li>
+<li class="toc-item toc-l3"><a href="#提交-形式化环境与隔离核验">提交、形式化环境与隔离核验</a></li>
+<li class="toc-item toc-l3"><a href="#计分-贡献记录与榜单">计分、贡献记录与榜单</a></li>
+<li class="toc-item toc-l3"><a href="#每日快照与可引用归档">每日快照与可引用归档</a></li>
+</ol></li>
+<li class="toc-item toc-l2"><a href="#参与路径-按参与指南整理">参与路径（按参与指南整理）</a></li>
+<li class="toc-item toc-l2"><a href="#规模与传播">规模与传播</a></li>
+<li class="toc-item toc-l2"><a href="#平台生态与代码仓库">平台生态与代码仓库</a></li>
+<li class="toc-item toc-l2"><a href="#后期组织-ourgoldbachproofs-的账号-仓库组合与规范">后期组织：OurGoldbachProofs 的账号、仓库组合与规范</a>
+<ol class="toc-list toc-sub">
+<li class="toc-item toc-l3"><a href="#账号资料与公开可见性">账号资料与公开可见性</a></li>
+<li class="toc-item toc-l3"><a href="#仓库组合">仓库组合</a></li>
+<li class="toc-item toc-l3"><a href="#规范与协作方式">规范与协作方式</a></li>
+<li class="toc-item toc-l3"><a href="#公开活动与关注">公开活动与关注</a></li>
+<li class="toc-item toc-l3"><a href="#与平台-our-proof-及-proofmesh-的关系">与平台、Our Proof 及 ProofMesh 的关系</a></li>
+</ol></li>
+<li class="toc-item toc-l2"><a href="#局限与待核实">局限与待核实</a></li>
+<li class="toc-item toc-l2"><a href="#另见">另见</a></li>
+<li class="toc-item toc-l2"><a href="#references">参考资料</a></li>
+</ol>
+    <a class="toc-top" href="#top">↑ 回到顶部</a>
+  </nav>
+</aside>
+</div>
+<button type="button" class="back-to-top" id="back-to-top" aria-label="回到顶部" title="回到顶部">↑</button>
+<script src="assets/search-index.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

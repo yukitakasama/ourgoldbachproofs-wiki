@@ -2,7 +2,7 @@
 title: 仓库总览（占位）
 slug: repositories
 nav: 仓库
-order: 4
+order: 5
 summary: 占位仓库页：24 行大表格，支持表内筛选与横向滚动。
 ---
 
@@ -47,6 +47,6 @@ summary: 占位仓库页：24 行大表格，支持表内筛选与横向滚动�
 - **手稿与论文**：示例条目，占位。
 - **规范与工具**：示例条目，占位。
 
-相关页面：[定位与治理](organization.md#治理与协作)、[主要成果](results.md)、[发布与归档](publishing.md)。[^demo-repo]
+相关页面：[协作平台与机制](platform.md#协作平台与机制)、[成果与核验状态](results.md)、[发布与归档](publishing.md)。[^demo-repo]
 
 [^demo-repo]: 占位仓库脚注：示例仓库清单为虚构。<https://example.com/repos>

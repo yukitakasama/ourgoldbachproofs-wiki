@@ -1,4 +1,4 @@
-/* OurGoldbachProofs Wiki — stylesheet
+/* 哥德巴赫猜想 AI 众包协作 Wiki — stylesheet
  * Academic / encyclopedic, mobile-first, light + dark. No external fonts or CDNs.
  * Breakpoints: >=1180px three columns (nav + article + TOC);
  *              900-1179px two columns (nav + article), inline TOC;
@@ -158,7 +158,7 @@ button, input { -webkit-appearance: none; appearance: none; }
   font-family: var(--font-body);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28), 0 1px 2px rgba(0, 0, 0, 0.12);
 }
-.brand-text { font-family: var(--font-heading); font-weight: 700; font-size: 16.5px; letter-spacing: 0.01em; white-space: nowrap; }
+.brand-text { font-family: var(--font-heading); font-weight: 700; font-size: 16px; letter-spacing: 0.01em; white-space: nowrap; }
 .brand-wiki { color: var(--accent-text); }
 
 .icon-btn {
@@ -565,7 +565,7 @@ mark.search-hit { scroll-margin-top: calc(var(--header-h, 60px) + 80px); }
   .header-inner { flex-wrap: wrap; min-height: 0; padding: 8px 12px 10px; row-gap: 8px; gap: 8px; }
   .nav-toggle { order: 0; }
   .brand { order: 1; margin-right: auto; }
-  .brand-text { font-size: 15px; }
+  .brand-text { font-size: 14px; }
   .brand-mark { width: 24px; height: 24px; font-size: 10px; }
   .theme-toggle { order: 2; }
   .search { order: 3; flex: 0 0 100%; max-width: none; margin-left: 0; }
@@ -586,7 +586,7 @@ mark.search-hit { scroll-margin-top: calc(var(--header-h, 60px) + 80px); }
 }
 
 @media (max-width: 380px) {
-  .brand-text { font-size: 13.5px; }
+  .brand-text { font-size: 12.5px; }
   .brand { gap: 6px; }
   .brand-mark { width: 22px; height: 22px; }
   .main { padding-left: 13px; padding-right: 13px; }

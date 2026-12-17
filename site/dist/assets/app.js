@@ -1,4 +1,4 @@
-/* OurGoldbachProofs Wiki — client behaviour.
+/* 哥德巴赫猜想 AI 众包协作 Wiki — client behaviour.
  * Works from file:// : no fetch, no modules, no external dependencies.
  * Features: theme toggle, mobile nav drawer, local search (index in
  * assets/search-index.js), result-target highlighting, table filtering,
