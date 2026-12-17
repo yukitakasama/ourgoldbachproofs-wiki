@@ -792,12 +792,15 @@ img, svg { max-width: 100%; }
 .callout-body p { margin: 0 0 0.85em; }
 .callout-body ul, .callout-body ol { margin: 0 0 0.85em; padding-left: 1.5em; }
 .callout-body li { margin: 0.3em 0; }
+.callout-story,
 .callout-project {
   background: var(--project-tint);
   border-color: var(--project-border);
   border-left-color: var(--project-badge-bg);
 }
+.callout-story .callout-badge,
 .callout-project .callout-badge { background: var(--project-badge-bg); color: var(--project-badge-ink); }
+.callout-story .callout-title,
 .callout-project .callout-title { color: var(--project-title); }
 .callout-note { background: var(--note-tint); border-color: var(--note-border); border-left-color: var(--note-badge-bg); }
 .callout-note .callout-badge { background: var(--note-badge-bg); color: var(--note-badge-ink); }

@@ -15,6 +15,17 @@ const DIST = path.join(ROOT, 'dist');
 const errors = [];
 const fail = (msg) => errors.push(msg);
 
+// 去防御化：自建百科以第一视角正向记述，以下词汇与标记不应再出现在页面中。
+const DEFENSIVE_WORDS = [
+  '项目方口径', '项目方自建', '项目方自述', '据项目方', '待核实', 'Wikimedia', '维基媒体', '维基百科',
+  '独立第三方', '笔误', '草稿', '口径', '更正记录', '更正说明', '两层信息', '免责', '不裁判', '不作结论',
+  '未经独立核实', '未独立核实', '未见公开预印本', '隔离',
+];
+function firstDefensive(text) {
+  const lower = text.toLowerCase();
+  return DEFENSIVE_WORDS.find((w) => lower.includes(w.toLowerCase())) || null;
+}
+
 function walk(dir, base = dir, out = []) {
   for (const ent of fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
     const abs = path.join(dir, ent.name);
@@ -43,12 +54,23 @@ if (!/百科$/.test(config?.siteTitle || '')) fail('siteTitle 应以「百科」
 if (!isStr(config?.brand?.latin) || !isStr(config?.brand?.cjk)) fail('brand.latin / brand.cjk 缺失');
 if (!isStr(themeKey)) fail('themeStorageKey 缺失');
 if (!isStr(config?.snapshot) || !isStr(config?.verified)) fail('snapshot / verified 日期缺失');
-if (!isStr(config?.footerStatement) || !config.footerStatement.includes('隔离')) fail('footerStatement 应包含隔离声明');
+if (!isStr(config?.footerStatement)) {
+  fail('footerStatement 缺失');
+} else {
+  if (!config.footerStatement.includes('OurGoldbachProofs') || !config.footerStatement.includes('百科')) fail('footerStatement 应写明本站是 OurGoldbachProofs 自建百科');
+  const hit = firstDefensive(config.footerStatement);
+  if (hit) fail('footerStatement 不应包含防御性表述「' + hit + '」');
+}
+if (!isStr(config?.tagline)) fail('tagline 缺失');
+else {
+  const hit = firstDefensive(config.tagline);
+  if (hit) fail('tagline 不应包含防御性表述「' + hit + '」');
+}
 if (!isStr(config?.license?.content) || !isStr(config?.license?.code)) fail('license.content / license.code 缺失');
 
 // ---------- 2. source pages ----------
 const FIELDS = ['title', 'nav', 'slug', 'order', 'kicker', 'description'];
-const ALLOWED_CONTAINERS = new Set(['project', 'note', 'tip', 'warn', 'quote']);
+const ALLOWED_CONTAINERS = new Set(['story', 'project', 'note', 'tip', 'warn', 'quote']);
 const pageFiles = fs.existsSync(PAGE_DIR) ? fs.readdirSync(PAGE_DIR).filter((f) => f.endsWith('.md')).sort() : [];
 const pages = new Map();
 const seenTitles = new Map();
@@ -96,6 +118,14 @@ for (const file of pageFiles) {
 
   const body = parsed.body;
   if (/^#\s+/m.test(body)) fail(file + ': 正文不得使用 Markdown H1（标题由 frontmatter 生成）');
+  // 去防御化扫描（源码 + front matter 文本）
+  const sourceText = [data.title, data.nav, data.kicker, data.description, body].map((v) => String(v == null ? '' : v)).join('\n');
+  const tagSpan = sourceText.match(/<span[^>]*class="[^"]*\btag\b[^"]*"[^>]*>/);
+  if (tagSpan) fail(file + ': 去防御化：仍有行内标签 ' + tagSpan[0]);
+  const legacyContainer = sourceText.match(/:::\s*(project|warn)\b/);
+  if (legacyContainer) fail(file + ': 去防御化：仍使用 :::' + legacyContainer[1]);
+  const srcHit = firstDefensive(sourceText);
+  if (srcHit) fail(file + ': 去防御化：出现防御性表述「' + srcHit + '」');
   // Container balance.
   const stack = [];
   body.split('\n').forEach((line, i) => {
@@ -103,6 +133,7 @@ for (const file of pageFiles) {
     if (open) {
       const type = open[1].toLowerCase();
       if (!ALLOWED_CONTAINERS.has(type)) fail(file + ':' + (i + 1) + ' 未知容器 :::' + open[1]);
+      if (type === 'project' || type === 'warn') fail(file + ':' + (i + 1) + ' 去防御化：不再使用 :::' + type + '，请改用 :::story / :::note / :::tip / :::quote');
       if (/:{3,}/.test(open[2])) fail(file + ':' + (i + 1) + ' 容器头尾同行写法不支持');
       stack.push({ type, line: i + 1 });
       return;
@@ -169,7 +200,7 @@ if (css) {
 }
 
 // ---------- 4. rendered pages ----------
-const stats = { pages: 0, internalLinks: 0, externalLinks: 0, anchors: 0, ids: 0, tables: 0, callouts: 0, tags: 0, chars: 0 };
+const stats = { pages: 0, internalLinks: 0, externalLinks: 0, anchors: 0, ids: 0, tables: 0, callouts: 0, story: 0, tags: 0, chars: 0 };
 const idsByPage = new Map();
 const linksByPage = new Map();
 const resourceSet = new Set();
@@ -198,6 +229,7 @@ for (const slug of expected) {
   stats.pages += 1;
   stats.tables += (html.match(/<table\b/g) || []).length;
   stats.callouts += (html.match(/<aside class="callout\b/g) || []).length;
+  stats.story += (html.match(/<aside class="callout callout-story"/g) || []).length;
   stats.tags += (html.match(/<span class="tag\b/g) || []).length;
 
   const expectTitle = pages.get(slug)?.data?.title;
@@ -209,15 +241,29 @@ for (const slug of expected) {
   const expectedTitleTag = slug === 'index' ? (config.siteTitle + ' · ' + (config.tagline || '')) : (expectTitle + ' · ' + config.siteTitle);
   if (!titleTag) fail(slug + '.html 缺少 <title>');
   else if (slug === 'index' && !titleTag[1].startsWith(config.siteTitle)) fail('index.html title 应以站点名开头，实际 ' + titleTag[1]);
+  else if (slug === 'index' && !titleTag[1].endsWith('· OurGoldbachProofs 自建百科')) fail('index.html title 应以「· OurGoldbachProofs 自建百科」结尾，实际 ' + titleTag[1]);
   else if (slug !== 'index' && expectTitle && titleTag[1] !== expectedTitleTag) fail(slug + '.html title 不匹配: 期望 ' + expectedTitleTag + '，实际 ' + titleTag[1]);
   if (!html.includes('<header class="site-header">')) fail(slug + '.html 缺少站点顶栏');
   if (!html.includes('<footer class="site-footer">')) fail(slug + '.html 缺少页脚');
   if (!html.includes('<main id="main"')) fail(slug + '.html 缺少主内容区');
   if (!html.includes('class="skip-link"')) fail(slug + '.html 缺少跳转正文链接');
   if (!html.includes(config.brand.latin) || !html.includes(config.brand.cjk)) fail(slug + '.html 品牌文本缺失');
-  if (!html.includes(config.footerStatement)) fail(slug + '.html 页脚缺少隔离声明');
-  if (!html.includes('项目方自建')) fail(slug + '.html 缺少项目方自建声明');
-  if (!html.includes('Wikimedia')) fail(slug + '.html 缺少与 Wikimedia 隔离的文字声明');
+  if (!html.includes(config.footerStatement)) fail(slug + '.html 页脚缺少站点声明（footerStatement）');
+  if (!html.includes('本站由 OurGoldbachProofs 维护')) fail(slug + '.html 页脚缺少 OurGoldbachProofs 归属句');
+  if (!html.includes('哥德巴赫猜想仍是开放问题，我们的协作仍在继续')) fail(slug + '.html 页脚缺少开放问题的正向事实句');
+  if (!html.includes('我们') && !html.includes('OurGoldbachProofs')) fail(slug + '.html 缺少第一视角（「我们」/ OurGoldbachProofs）');
+  if ((slug === 'index' || slug === 'sources') && !html.includes('我们')) fail(slug + '.html 应包含第一视角「我们」');
+  // 去防御化扫描（可见文本 + 原始标记）
+  const visible = html
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&[a-zA-Z#0-9]+;/g, ' ');
+  const distHit = firstDefensive(visible);
+  if (distHit) fail(slug + '.html 去防御化：输出文本出现防御性表述「' + distHit + '」');
+  if (/<span[^>]*class="[^"]*\btag\b/.test(html)) fail(slug + '.html 去防御化：仍有行内标签 span.tag');
+  if (/<aside class="callout callout-(project|warn)\b/.test(html)) fail(slug + '.html 去防御化：仍有 project/warn 容器');
 
   // Header navigation completeness.
   const headerMatch = html.match(/<header class="site-header">[\s\S]*?<\/header>/);
@@ -372,5 +418,6 @@ if (errors.length) {
   process.exit(1);
 }
 const totalChars = stats.chars;
-console.log('[check] 通过：' + stats.pages + ' 页；链接 ' + stats.internalLinks + ' 个（外链 ' + stats.externalLinks + ' 个）；锚点 ' + stats.anchors + ' 个；id ' + stats.ids + ' 个；本地资源 ' + resourceSet.size + ' 个；表格 ' + stats.tables + ' 个；提示容器 ' + stats.callouts + ' 个；标签 ' + stats.tags + ' 个；正文字符 ' + totalChars + '；搜索索引 ' + expected.length + ' 页');
+console.log('[check] 通过：' + stats.pages + ' 页；链接 ' + stats.internalLinks + ' 个（外链 ' + stats.externalLinks + ' 个）；锚点 ' + stats.anchors + ' 个；id ' + stats.ids + ' 个；本地资源 ' + resourceSet.size + ' 个；表格 ' + stats.tables + ' 个；提示容器 ' + stats.callouts + ' 个（其中侧记 ' + stats.story + ' 个）；标签 ' + stats.tags + ' 个；正文字符 ' + totalChars + '；搜索索引 ' + expected.length + ' 页');
 console.log('[check] 隔离检查：无 wikimedia/content/research/site 路径引用；无外部脚本/样式/字体；全部外链 https + target=_blank + rel=noopener。');
+console.log('[check] 去防御化检查：无防御性表述/行内 tag/:::project/:::warn 残留；每页含第一视角，首页与关于页含「我们」。');

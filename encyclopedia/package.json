@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "ourgoldbachproofs百科：项目方自建百科静态站点（零依赖 Node 构建，与 Wikimedia 草稿严格隔离）",
+  "description": "ourgoldbachproofs百科：OurGoldbachProofs 自建百科静态站点（以我们的视角记录项目历程、成果、群像、平台与档案；零依赖 Node 构建）",
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",

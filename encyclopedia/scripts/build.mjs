@@ -81,7 +81,7 @@ function rawHtmlStart(line) {
 }
 
 function directiveMatch(line) {
-  return String(line).match(/^:::\s*(project|note|tip|warn|quote)(?:\s+(.*))?$/);
+  return String(line).match(/^:::\s*(story|project|note|tip|warn|quote)(?:\s+(.*))?$/);
 }
 
 function isBlockStart(line, nextLine) {
@@ -110,7 +110,7 @@ function renderBlocks(lines, state) {
       throw new Error('出现了多余的 ::: 结束行（第 ' + (i + 1) + ' 行）');
     }
 
-    // 容器指令 :::project / note / tip / warn / quote
+    // 容器指令 :::story / note / tip / quote（兼容 :::project / :::warn，徽标同为「侧记」/「注意」）
     const dm = directiveMatch(line);
     if (dm) {
       const type = dm[1];
@@ -141,7 +141,7 @@ function renderBlocks(lines, state) {
           '</figure>'
         );
       } else {
-        const badge = { project: '项目方口径', note: '说明', tip: '提示', warn: '注意' }[type];
+        const badge = { story: '侧记', project: '侧记', note: '说明', tip: '提示', warn: '注意' }[type];
         const body = renderBlocks(inner, state);
         out.push(
           '<aside class="callout callout-' + type + '" role="note">' +
@@ -386,13 +386,13 @@ function footerHtml(currentTitle) {
     '    <div class="footer-brand">',
     '      <a class="brand footer-logo" href="index.html"><span class="brand-mark" aria-hidden="true">' + escapeHtml((config.brand && config.brand.mark) || '1+1') + '</span><span class="brand-name"><span class="brand-our">' + escapeHtml((config.brand && config.brand.latin) || 'ourgoldbachproofs') + '</span><span class="brand-enc">' + escapeHtml((config.brand && config.brand.cjk) || '百科') + '</span></span></a>',
     '      <p class="footer-statement">' + escapeHtml(config.footerStatement || '') + '</p>',
-    '      <p class="footer-note">本站不是维基百科条目，不代表 Wikimedia 或任何维基媒体项目的立场；项目方口径内容权利归项目方所有。</p>',
+    '      <p class="footer-note">本站由 OurGoldbachProofs 维护，记录我们的历程、成果与参与者。</p>',
     '    </div>',
     '    <div class="footer-meta">',
     '      <p><strong>资料快照</strong> ' + escapeHtml(config.snapshot || '') + ' · 动态核对至 ' + escapeHtml(config.verified || '') + '</p>',
     '      <p><strong>许可</strong> 正文 ' + escapeHtml(license.content || 'CC BY 4.0') + ' · 代码 ' + escapeHtml(license.code || 'MIT') + '</p>',
     '      <p><strong>署名</strong> ' + escapeHtml(license.author || '') + '</p>',
-    '      <p class="footer-quote">「1+1」仍是开放问题。本站记录的是协作历程与阶段性进展，不作「猜想已被证明」一类表述。</p>',
+    '      <p class="footer-quote">哥德巴赫猜想仍是开放问题，我们的协作仍在继续。</p>',
     '    </div>',
     '  </div>',
     '</footer>',
@@ -401,7 +401,7 @@ function footerHtml(currentTitle) {
 
 function pageShell(page, pages, contentHtml, toc, index) {
   const isIndex = page.slug === 'index';
-  const docTitle = isIndex ? page.title + ' · 项目方自建百科' : page.title + ' · ' + config.siteTitle;
+  const docTitle = isIndex ? page.title + ' · OurGoldbachProofs 自建百科' : page.title + ' · ' + config.siteTitle;
   const desc = escapeAttr(page.description);
   let mainContent;
   if (isIndex) {

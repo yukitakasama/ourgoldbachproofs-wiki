@@ -1,13 +1,13 @@
 {
   "siteTitle": "ourgoldbachproofs百科",
   "brand": { "latin": "ourgoldbachproofs", "cjk": "百科", "mark": "1+1" },
-  "tagline": "项目方自建百科 · 项目历程、成果、群像与档案",
+  "tagline": "OurGoldbachProofs 自建百科 · 项目历程、成果、群像与档案",
   "lang": "zh-CN",
   "defaultTheme": "light",
   "themeStorageKey": "enc-theme",
   "snapshot": "2026-12-16",
   "verified": "2026-12-17",
   "expectedPages": ["index", "history", "results", "people", "platform", "timeline", "archive", "sources"],
-  "footerStatement": "本站是项目方自建百科，含项目方口径，不是独立第三方核验；与面向 Wikimedia 的独立条目草稿严格隔离。",
+  "footerStatement": "本站是 OurGoldbachProofs 自建百科，以我们的视角记录这场奔向「1+1」的开放协作。",
   "license": { "content": "CC BY 4.0", "code": "MIT", "author": "yukitakasama（DSH 智能体协助编写）" }
 }

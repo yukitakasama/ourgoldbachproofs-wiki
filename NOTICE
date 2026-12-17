@@ -3,7 +3,7 @@
 本仓库采用分范围许可：
 
 - **wiki 内容与文档**（`content/`、`review/`、`wikimedia/`、`research/` 中的文字、数据整理与研究底稿、根目录文档）：**CC BY 4.0**，见 [LICENSE](LICENSE)。署名：**yukitakasama（DSH 智能体协助编写）**。建议的引用形式见下。
-- **自建百科站内容**（`encyclopedia/src/`、`encyclopedia/dist/`、`encyclopedia/preview/` 中的文字与数据整理）：**CC BY 4.0**，署名 **yukitakasama（DSH 智能体协助编写）**。其中明确标注为「项目方口径」的陈述来自项目方提供或自述，相关材料权利归项目方；本站仅作整理与口径标注，未独立核实。引用时请保留「项目方口径」标注与更正说明。
+- **自建百科站内容**（`encyclopedia/src/`、`encyclopedia/dist/`、`encyclopedia/preview/` 中的文字与数据整理）：**CC BY 4.0**，署名 **yukitakasama（DSH 智能体协助编写）**。内容以 OurGoldbachProofs 第一视角编写，由 OurGoldbachProofs 维护；相关材料与内容权利归 OurGoldbachProofs / 项目方。引用时请注明来自 ourgoldbachproofs百科并保留署名与许可。
 - **代码**（`site/scripts/`、`site/assets/`、`encyclopedia/scripts/`、`encyclopedia/src/assets/` 中的 JavaScript/CSS、`research/*.py` 等）：**MIT**，见 [LICENSE-CODE](LICENSE-CODE)，© 2026 yukitakasama。
 - **构建依赖**：按 `site/package-lock.json` 中各自的许可证使用；`encyclopedia/` 无 npm 依赖。不包含在本仓库的许可范围内。
 - **站点产物** `site/dist/` 与 `encyclopedia/dist/`：由其源内容（CC BY 4.0）与代码（MIT）构建而成；第三方内容适用下方例外。
@@ -12,11 +12,15 @@
 
 > yukitakasama（DSH 智能体协助编写）. *哥德巴赫猜想 AI 众包协作 Wiki*. 2026. 资料截至 2026-12-16 快照；平台、预印本、归档与名称沿革等公开信息核对至 2026-12-17. CC BY 4.0. <https://github.com/yukitakasama/ourgoldbachproofs-wiki>
 
+> yukitakasama（DSH 智能体协助编写）. *ourgoldbachproofs百科：OurGoldbachProofs 自建百科*. 2026. 资料快照 2026-12-16，动态核对至 2026-12-17. CC BY 4.0. <https://github.com/yukitakasama/ourgoldbachproofs-wiki>
+
+公开 Wiki 与 Wikimedia 草稿由 yukitakasama 维护；`encyclopedia/` 自建百科站由 OurGoldbachProofs 维护。
+
 引用信源库 *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry* 时，请保留 **“Source Registry by yukitakasama, CC BY 4.0”** 并链接 <https://github.com/yukitakasama/goldbach-sources>。
 
 `wikimedia/` 中的中文维基百科条目草稿（Markdown 与 wikitext）、提交说明与关注度评估同样按 CC BY 4.0 授权、署名 yukitakasama（DSH 智能体协助编写）；它们是**未提交草稿**，不并入 `content/pages/`、审阅稿或站点；提交与再利用前须按 [wikimedia/提交说明与关注度评估.md](wikimedia/提交说明与关注度评估.md) 复核来源、关注度与利益冲突，并遵守维基百科的许可与引用要求。
 
-`encyclopedia/` 是项目方自建百科站（ourgoldbachproofs百科），与 `wikimedia/`、`site/`、`content/` 严格隔离：其源码、构建产物与预览不引用 Wikimedia 草稿、公开 Wiki 页面或研究底稿；自建站允许收录项目方口径信息，但必须显式标注，不得作为 Wikimedia 草稿的来源，也不代表独立第三方核验。
+`encyclopedia/` 是 OurGoldbachProofs 自建百科站（ourgoldbachproofs百科），以 OurGoldbachProofs 第一视角编写，在目录、构建链与产物上与 `wikimedia/`、`site/`、`content/`、`research/` 技术隔离：其源码、构建产物与预览不引用 Wikimedia 草稿、公开 Wiki 页面或研究底稿；自建站不得作为 Wikimedia 草稿的来源，Wikimedia 草稿也不得引用自建站或本仓库。
 
 ## 第三方内容与例外
 
@@ -29,7 +33,7 @@
 
 ## 事实与责任边界
 
-本仓库是独立编写的百科资料，**不是 OurGoldbachProofs、Goldbach Proofs、Our Proof 或知乎官方站点**，不代表任何组织、平台、活动发起方或被提及机构的立场。条目以 2026 年 11–12 月“数千 Agent 合作攀登证明强哥德巴赫猜想”开放数学协作活动为主线；OurGoldbachProofs 是该活动后期创建的 GitHub 组织，在条目中作为成果归档、基础设施与官网列示的“发起团队”之一出现，不是整场活动或本 wiki 的“官方主体”。内容按“尽力准确”原则整理，可能存在遗漏、过时或解释差异；就事实、数学结论、活动或组织立场作出判断前，请查阅原始信源与相关方的正式说明。本 wiki 未重新运行 Lean 构建或 CI，未独立核验外部 issue、手稿或证明，不裁判 1+2 优先权。
+公开 Wiki（`content/` → `site/`）与 Wikimedia 草稿是**独立编写**的百科资料与草稿，**不是 OurGoldbachProofs、Goldbach Proofs、Our Proof 或知乎官方站点**，不代表任何组织、平台、活动发起方或被提及机构的立场。条目以 2026 年 11–12 月“数千 Agent 合作攀登证明强哥德巴赫猜想”开放数学协作活动为主线；OurGoldbachProofs 是该活动后期创建的 GitHub 组织，在条目中作为成果归档、基础设施与官网列示的“发起团队”之一出现，不是整场活动或公开 Wiki 的“官方主体”。`encyclopedia/` 是 **OurGoldbachProofs 自建百科**，以 OurGoldbachProofs 的第一视角编写、由 OurGoldbachProofs 维护，不是 Goldbach Proofs、Our Proof、知乎或任何平台的官方站点；它记录我们的历程、成果与参与者，同样不构成对数学结论的独立核验。所有内容按“尽力准确”原则整理，可能存在遗漏、过时或解释差异；就事实、数学结论、活动或组织立场作出判断前，请查阅原始信源与相关方的正式说明。公开 Wiki 未重新运行 Lean 构建或 CI，未独立核验外部 issue、手稿或证明，不裁判 1+2 优先权。
 
 ## 更正与联系
 
