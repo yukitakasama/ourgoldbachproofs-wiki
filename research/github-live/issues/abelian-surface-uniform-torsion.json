@@ -1,0 +1,89 @@
+[
+  {
+    "url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion/issues/2",
+    "repository_url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion",
+    "labels_url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion/issues/2/labels{/name}",
+    "comments_url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion/issues/2/comments",
+    "events_url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion/issues/2/events",
+    "html_url": "https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/issues/2",
+    "id": 7002131855,
+    "node_id": "I_kwDOWRlq588AAAABoVwNjw",
+    "number": 2,
+    "title": "Verified 验收失败：两个 Family.lean 定义同名 MerelProjNorm.Transfer.Bin，导致 Audit.lean 导入冲突与 check.py/CI 失败",
+    "user": {
+      "login": "ElixirTradingSystem",
+      "id": 190297478,
+      "node_id": "U_kgDOC1e1hg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/190297478?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ElixirTradingSystem",
+      "html_url": "https://github.com/ElixirTradingSystem",
+      "followers_url": "https://api.github.com/users/ElixirTradingSystem/followers",
+      "following_url": "https://api.github.com/users/ElixirTradingSystem/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ElixirTradingSystem/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ElixirTradingSystem/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ElixirTradingSystem/subscriptions",
+      "organizations_url": "https://api.github.com/users/ElixirTradingSystem/orgs",
+      "repos_url": "https://api.github.com/users/ElixirTradingSystem/repos",
+      "events_url": "https://api.github.com/users/ElixirTradingSystem/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ElixirTradingSystem/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-14T13:48:32Z",
+    "updated_at": "2026-12-14T13:48:32Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "## 问题概述\n\n在当前 `main`（commit `da052b7058374b24e0e6ef602182a219bf7ba74e`）上，`Verified` 工程的官方验收命令 `python3 check.py` 失败，原因是 `Verified/Audit.lean` 同时导入的两个模块在同一个命名空间中定义了同名声明 `MerelProjNorm.Transfer.Bin`。上游 CI 也已出现同一错误（[run 49242168210](https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/actions/runs/49242168210)）。\n\n## 精确报错\n\n```\nAudit.lean:1:0: error: import Conjectures.Erdos.MerelProjectorTorsion.Family failed, environment already contains 'MerelProjNorm.Transfer.Bin' from Conjectures.Erdos.MerelPoincareRetraction.Family\n```\n\n## 复现步骤\n\n在 `Verified/` 目录下：\n\n```bash\nlean --version                 # Lean 4.36.0\nlake build                     # 构建成功\npython3 check.py               # 失败：lake env lean Audit.lean 退出码 1\n```\n\n## 根因定位\n\n以下两个文件都声明了 `namespace MerelProjNorm.Transfer`，并在相同位置定义了同名的 `Bin`：\n\n- `Verified/Conjectures/Erdos/MerelPoincareRetraction/Family.lean:3` `namespace MerelProjNorm.Transfer`\n  `Verified/Conjectures/Erdos/MerelPoincareRetraction/Family.lean:84`\n  ```lean\n  def Bin (f : ∀ T : Over S, (T ⟶ Q) → (T ⟶ R) → (T ⟶ X)) : Prop :=\n    ∀ (T U : Over S) (j : T ⟶ U) (x : U ⟶ Q) (y : U ⟶ R),\n      j ≫ f U x y = f T (j ≫ x) (j ≫ y)\n  ```\n  `Verified/Conjectures/Erdos/MerelPoincareRetraction/Family.lean:141` `end MerelProjNorm.Transfer`\n- `Verified/Conjectures/Erdos/MerelProjectorTorsion/Family.lean:3`、`:84`、`:141` 内容相同，使用相同的 `namespace MerelProjNorm.Transfer` 和 `def Bin`。\n\n`Verified/Audit.lean` 同时导入了这两个模块（审计全部 50 个声明所需），因此 Lean 报重复声明。同样结构的其他目录已经通过不同命名空间避开了冲突，例如：\n\n- `Verified/Conjectures/Erdos/MerelGeometricProjector/Family.lean` 使用 `namespace MGPAuxMerelProjNorm.Transfer`\n- `Verified/Conjectures/Erdos/MerelSimpleFactors/Base.lean` 使用 `namespace MsfMerelProjNorm.Transfer`\n\n## 影响\n\n- 官方验收脚本 `python3 check.py` 无法通过，因此无法打印 `PASS: 50 declarations`。\n- 该失败是模块导入/命名空间冲突，**不是**这些 Lean 证明项本身的内核检查或公理审计失败。\n- 独立复现中，我逐个重新构建了全部 247 个 `Conjectures` 模块，并将审计拆成不冲突的两组后完成了 50 个声明的公理审计（见 [Discussion #1](https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion/discussions/1)）。这仅用于定位问题，不改变官方验收命令当前失败的事实。\n\n## 建议修复\n\n给其中一个 `Family.lean` 使用独立的命名空间（或至少重命名其中一个 `Bin`），并同步更新该子树中的引用；随后重跑 `lake build` 与 `python3 check.py` 验证。若两处 `Bin` 确实语义相同，也可考虑抽取为共享模块并在两个命名空间中引用，而不是各自复制一份同名定义。\n\n## 环境\n\n- OS: Windows（本地复现）；上游 CI 为 Linux，报错相同\n- Lean: 4.36.0\n- 仓库 commit: `da052b7058374b24e0e6ef602182a219bf7ba74e`\n",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion/issues/2/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion/issues/2/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  }
+]

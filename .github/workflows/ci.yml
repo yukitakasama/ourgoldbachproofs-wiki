@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  wiki:
+    name: Build, check and verify generated files
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install site dependencies
+        working-directory: site
+        run: npm ci
+
+      - name: Rebuild generated content
+        run: |
+          python3 research/apply_footnotes.py
+          python3 research/build_sources_page.py
+          python3 research/build_review.py
+
+      - name: Build, check and smoke-test the site
+        working-directory: site
+        run: npm run test:content
+
+      - name: Verify generated files and site/dist are committed
+        run: |
+          if ! git diff --exit-code; then
+            echo "::error::Generated content or site/dist is out of date. Run the generation commands locally and commit the result."
+            exit 1
+          fi

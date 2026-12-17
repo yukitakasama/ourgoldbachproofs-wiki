@@ -1,0 +1,3075 @@
+[
+  {
+    "id": "23491218311",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 74227248,
+      "login": "GWDx",
+      "display_login": "GWDx",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/GWDx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/74227248?"
+    },
+    "repo": {
+      "id": 1496093816,
+      "name": "OurGoldbachProofs/char2-twin-primes-goldbach",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/char2-twin-primes-goldbach"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:18:19Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491215950",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1495958872,
+      "name": "OurGoldbachProofs/oeis-a179967",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/oeis-a179967"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:18:19Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491211899",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1494827823,
+      "name": "OurGoldbachProofs/non-cm-elliptic-artin",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/non-cm-elliptic-artin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:18:15Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491208110",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1495815907,
+      "name": "OurGoldbachProofs/moving-shift-erdos-kac",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/moving-shift-erdos-kac"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:18:12Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491201383",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1494114917,
+      "name": "OurGoldbachProofs/math-repository-standard",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/math-repository-standard"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:18:08Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491198700",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1495700115,
+      "name": "OurGoldbachProofs/liouville-uniform-shifts",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/liouville-uniform-shifts"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:18:06Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491196047",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1495958920,
+      "name": "OurGoldbachProofs/kellner-bernoulli-denominators",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/kellner-bernoulli-denominators"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:18:04Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491190271",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1495958881,
+      "name": "OurGoldbachProofs/integer-skolem-lean",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/integer-skolem-lean"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:59Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491186213",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1494826704,
+      "name": "OurGoldbachProofs/general-skolem-decidability",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/general-skolem-decidability"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:56Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491179870",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1494827258,
+      "name": "OurGoldbachProofs/fouvry-iwaniec-bv-and-artin",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:49Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491179134",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1495000081,
+      "name": "OurGoldbachProofs/gaussian-five-prime-squares",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/gaussian-five-prime-squares"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:53Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491169396",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1495700138,
+      "name": "OurGoldbachProofs/fi-prime-plus-p6",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fi-prime-plus-p6"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:45Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491164091",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1493927187,
+      "name": "OurGoldbachProofs/erdos-p953",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-p953"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:41Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491160679",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1495700063,
+      "name": "OurGoldbachProofs/erdos-811-rainbow-cycle",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-811-rainbow-cycle"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:38Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491155093",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1496093816,
+      "name": "OurGoldbachProofs/char2-twin-primes-goldbach",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/char2-twin-primes-goldbach"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:35Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491151905",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1494838144,
+      "name": "OurGoldbachProofs/beal-darmon-witt2-closures",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:33Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491149263",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1494116908,
+      "name": "OurGoldbachProofs/anon-manuscript",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:29Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491142410",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1495815746,
+      "name": "OurGoldbachProofs/adjacent-divisor-ratio",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/adjacent-divisor-ratio"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:26Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23491137617",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367649546,
+      "login": "Cyarcaea",
+      "display_login": "Cyarcaea",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Cyarcaea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367649546?"
+    },
+    "repo": {
+      "id": 1494837991,
+      "name": "OurGoldbachProofs/abelian-surface-uniform-torsion",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T04:17:23Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30200914995",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1494826704,
+      "name": "OurGoldbachProofs/general-skolem-decidability",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/general-skolem-decidability"
+    },
+    "payload": {
+      "repository_id": 1494826704,
+      "push_id": 54606143062,
+      "ref": "refs/heads/main",
+      "head": "c8ca7a97174f3091b474992deaa09c9a49d2ed97",
+      "before": "90834ac057d4c092501a3aa984cde577ae42a645"
+    },
+    "public": true,
+    "created_at": "2026-12-14T08:14:07Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30200741428",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495700138,
+      "name": "OurGoldbachProofs/fi-prime-plus-p6",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fi-prime-plus-p6"
+    },
+    "payload": {
+      "repository_id": 1495700138,
+      "push_id": 54609898040,
+      "ref": "refs/heads/main",
+      "head": "a12943ee69820f720a0f977bab0fc35298652552",
+      "before": "d10e54a7f145a8ab810c671eeae59f6a8227a706"
+    },
+    "public": true,
+    "created_at": "2026-12-14T08:44:59Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30200002452",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1494116908,
+      "name": "OurGoldbachProofs/anon-manuscript",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript"
+    },
+    "payload": {
+      "repository_id": 1494116908,
+      "push_id": 54609246428,
+      "ref": "refs/heads/main",
+      "head": "50bfa2f59a742f49a158c0579a160ad544592f04",
+      "before": "1257027d9d1d8e031839aa026d7e733eff5e8794"
+    },
+    "public": true,
+    "created_at": "2026-12-14T08:39:35Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30198835807",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495958920,
+      "name": "OurGoldbachProofs/kellner-bernoulli-denominators",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/kellner-bernoulli-denominators"
+    },
+    "payload": {
+      "repository_id": 1495958920,
+      "push_id": 54603498045,
+      "ref": "refs/heads/main",
+      "head": "77f33c76d9acd8169c3033f65edb323342866af5",
+      "before": "98aca836a7b8179dfd37d97a5b5ecc739b3266ef"
+    },
+    "public": true,
+    "created_at": "2026-12-14T07:51:49Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488191896",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1496093816,
+      "name": "OurGoldbachProofs/char2-twin-primes-goldbach",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/char2-twin-primes-goldbach"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:42:00Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488188196",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495958881,
+      "name": "OurGoldbachProofs/integer-skolem-lean",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/integer-skolem-lean"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:58Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488188165",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495958920,
+      "name": "OurGoldbachProofs/kellner-bernoulli-denominators",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/kellner-bernoulli-denominators"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:59Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488187523",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495958872,
+      "name": "OurGoldbachProofs/oeis-a179967",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/oeis-a179967"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:57Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488185174",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495823945,
+      "name": "OurGoldbachProofs/thomas-fermi-choquard-uniqueness",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/thomas-fermi-choquard-uniqueness"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:55Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488182914",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495815907,
+      "name": "OurGoldbachProofs/moving-shift-erdos-kac",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/moving-shift-erdos-kac"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:54Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488181539",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495815746,
+      "name": "OurGoldbachProofs/adjacent-divisor-ratio",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/adjacent-divisor-ratio"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:53Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488179921",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495700138,
+      "name": "OurGoldbachProofs/fi-prime-plus-p6",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fi-prime-plus-p6"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:52Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488178424",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495700115,
+      "name": "OurGoldbachProofs/liouville-uniform-shifts",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/liouville-uniform-shifts"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:51Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488178058",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495700063,
+      "name": "OurGoldbachProofs/erdos-811-rainbow-cycle",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-811-rainbow-cycle"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:49Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488175031",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495440607,
+      "name": "OurGoldbachProofs/unfinished_files_for_sharing",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/unfinished_files_for_sharing"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:48Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488172776",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1495000081,
+      "name": "OurGoldbachProofs/gaussian-five-prime-squares",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/gaussian-five-prime-squares"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:47Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488171566",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1494875536,
+      "name": "OurGoldbachProofs/Our-Proof-Nero",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:46Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488170999",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1494838144,
+      "name": "OurGoldbachProofs/beal-darmon-witt2-closures",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:44Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488169326",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1494837991,
+      "name": "OurGoldbachProofs/abelian-surface-uniform-torsion",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:43Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488165825",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1494827258,
+      "name": "OurGoldbachProofs/fouvry-iwaniec-bv-and-artin",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:41Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488165795",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1494827823,
+      "name": "OurGoldbachProofs/non-cm-elliptic-artin",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/non-cm-elliptic-artin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:42Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488164051",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1494826704,
+      "name": "OurGoldbachProofs/general-skolem-decidability",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/general-skolem-decidability"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:39Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488162175",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1494116908,
+      "name": "OurGoldbachProofs/anon-manuscript",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:38Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488158042",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1494111131,
+      "name": "OurGoldbachProofs/vilenkin-dirichlet-pairing",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/vilenkin-dirichlet-pairing"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:36Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488157258",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1494114917,
+      "name": "OurGoldbachProofs/math-repository-standard",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/math-repository-standard"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:37Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23488155856",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 330876944,
+      "login": "yazhanzhong",
+      "display_login": "yazhanzhong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yazhanzhong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/330876944?"
+    },
+    "repo": {
+      "id": 1493927187,
+      "name": "OurGoldbachProofs/erdos-p953",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-p953"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T03:41:34Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30197023272",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1494837991,
+      "name": "OurGoldbachProofs/abelian-surface-uniform-torsion",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion"
+    },
+    "payload": {
+      "repository_id": 1494837991,
+      "push_id": 54606120904,
+      "ref": "refs/heads/main",
+      "head": "da052b7058374b24e0e6ef602182a219bf7ba74e",
+      "before": "06b888500756a25e94f4f8ad4b43a9bbd278800c"
+    },
+    "public": true,
+    "created_at": "2026-12-14T08:13:56Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30195640942",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495958872,
+      "name": "OurGoldbachProofs/oeis-a179967",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/oeis-a179967"
+    },
+    "payload": {
+      "ref": "main",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/main",
+      "master_branch": "main",
+      "description": "Goldbach 主仓首次用 Lean 形式化证明 Manyama 关于 OEIS A179967 的两个排列计数猜想，给出 n > 5 的通项和从 n = 0 开始的普通生成函数。",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-14T07:18:54Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30194506001",
+    "type": "PushEvent",
+    "actor": {
+      "id": 262899510,
+      "login": "lXiaoSel1",
+      "display_login": "lXiaoSel1",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lXiaoSel1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/262899510?"
+    },
+    "repo": {
+      "id": 1495440607,
+      "name": "OurGoldbachProofs/unfinished_files_for_sharing",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/unfinished_files_for_sharing"
+    },
+    "payload": {
+      "repository_id": 1495440607,
+      "push_id": 54603359830,
+      "ref": "refs/heads/main",
+      "head": "ccb8d68d27df3f37e6a2732ee92f64a6664a2e6b",
+      "before": "ad2e75c8b928ea4af295228560371e009da29910"
+    },
+    "public": true,
+    "created_at": "2026-12-14T07:50:36Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30192777208",
+    "type": "PushEvent",
+    "actor": {
+      "id": 262899510,
+      "login": "lXiaoSel1",
+      "display_login": "lXiaoSel1",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lXiaoSel1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/262899510?"
+    },
+    "repo": {
+      "id": 1495440607,
+      "name": "OurGoldbachProofs/unfinished_files_for_sharing",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/unfinished_files_for_sharing"
+    },
+    "payload": {
+      "repository_id": 1495440607,
+      "push_id": 54601550344,
+      "ref": "refs/heads/main",
+      "head": "ad2e75c8b928ea4af295228560371e009da29910",
+      "before": "4144ee057f3b0a939b2477839b8b4a8eff741ae8"
+    },
+    "public": true,
+    "created_at": "2026-12-14T07:34:28Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480308437",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495958920,
+      "name": "OurGoldbachProofs/kellner-bernoulli-denominators",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/kellner-bernoulli-denominators"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:19Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480306781",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495958872,
+      "name": "OurGoldbachProofs/oeis-a179967",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/oeis-a179967"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:19Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480304108",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495823945,
+      "name": "OurGoldbachProofs/thomas-fermi-choquard-uniqueness",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/thomas-fermi-choquard-uniqueness"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:17Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480303991",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495958881,
+      "name": "OurGoldbachProofs/integer-skolem-lean",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/integer-skolem-lean"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:17Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480302390",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495815907,
+      "name": "OurGoldbachProofs/moving-shift-erdos-kac",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/moving-shift-erdos-kac"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:15Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480301247",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1496093816,
+      "name": "OurGoldbachProofs/char2-twin-primes-goldbach",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/char2-twin-primes-goldbach"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:15Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480299859",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495815746,
+      "name": "OurGoldbachProofs/adjacent-divisor-ratio",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/adjacent-divisor-ratio"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:14Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480297305",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495700138,
+      "name": "OurGoldbachProofs/fi-prime-plus-p6",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fi-prime-plus-p6"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:13Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480296365",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495700115,
+      "name": "OurGoldbachProofs/liouville-uniform-shifts",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/liouville-uniform-shifts"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:12Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480296044",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495700063,
+      "name": "OurGoldbachProofs/erdos-811-rainbow-cycle",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-811-rainbow-cycle"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:10Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480289222",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495440607,
+      "name": "OurGoldbachProofs/unfinished_files_for_sharing",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/unfinished_files_for_sharing"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:07Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480287534",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1495000081,
+      "name": "OurGoldbachProofs/gaussian-five-prime-squares",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/gaussian-five-prime-squares"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:04Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480282220",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1494875536,
+      "name": "OurGoldbachProofs/Our-Proof-Nero",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:02Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480281840",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1494838144,
+      "name": "OurGoldbachProofs/beal-darmon-witt2-closures",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:01Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480280871",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1494837991,
+      "name": "OurGoldbachProofs/abelian-surface-uniform-torsion",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/abelian-surface-uniform-torsion"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:10:00Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480277435",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1494827823,
+      "name": "OurGoldbachProofs/non-cm-elliptic-artin",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/non-cm-elliptic-artin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:09:59Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480276557",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1494827258,
+      "name": "OurGoldbachProofs/fouvry-iwaniec-bv-and-artin",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:09:58Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480276014",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1494826704,
+      "name": "OurGoldbachProofs/general-skolem-decidability",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/general-skolem-decidability"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:09:57Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480273550",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1494116908,
+      "name": "OurGoldbachProofs/anon-manuscript",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:09:56Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480270329",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1494114917,
+      "name": "OurGoldbachProofs/math-repository-standard",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/math-repository-standard"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:09:54Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480270294",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1494111131,
+      "name": "OurGoldbachProofs/vilenkin-dirichlet-pairing",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/vilenkin-dirichlet-pairing"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:09:54Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23480268619",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20702285,
+      "login": "Allylether",
+      "display_login": "Allylether",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Allylether",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20702285?"
+    },
+    "repo": {
+      "id": 1493927187,
+      "name": "OurGoldbachProofs/erdos-p953",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-p953"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:09:52Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30191312967",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1494826704,
+      "name": "OurGoldbachProofs/general-skolem-decidability",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/general-skolem-decidability"
+    },
+    "payload": {
+      "repository_id": 1494826704,
+      "push_id": 54599960753,
+      "ref": "refs/heads/main",
+      "head": "90834ac057d4c092501a3aa984cde577ae42a645",
+      "before": "cb108ea1bd05e5d0bc59a58413bf486182ff970c"
+    },
+    "public": true,
+    "created_at": "2026-12-14T07:20:14Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30191304604",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495958920,
+      "name": "OurGoldbachProofs/kellner-bernoulli-denominators",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/kellner-bernoulli-denominators"
+    },
+    "payload": {
+      "repository_id": 1495958920,
+      "push_id": 54599951821,
+      "ref": "refs/heads/main",
+      "head": "ca56e66c362a69fb97969a664bff1b6486494b02",
+      "before": "22ea5435a48adad3c77dea4a390be9e891334294"
+    },
+    "public": true,
+    "created_at": "2026-12-14T07:20:10Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30191304385",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495958881,
+      "name": "OurGoldbachProofs/integer-skolem-lean",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/integer-skolem-lean"
+    },
+    "payload": {
+      "repository_id": 1495958881,
+      "push_id": 54599951611,
+      "ref": "refs/heads/main",
+      "head": "379ebd724e30a67d93d135a9cc2bedd1c0c3a1d9",
+      "before": "a14c88f3830d2b417148f9ad62fee9a8bdba09eb"
+    },
+    "public": true,
+    "created_at": "2026-12-14T07:20:09Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30186024889",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495700063,
+      "name": "OurGoldbachProofs/erdos-811-rainbow-cycle",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-811-rainbow-cycle"
+    },
+    "payload": {
+      "ref": "main",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/main",
+      "master_branch": "main",
+      "description": "Lean proof of the rainbow C6 case of Erdős problem 811 for all sufficiently large balanced complete graphs.",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-14T01:59:02Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30180771412",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 262899510,
+      "login": "lXiaoSel1",
+      "display_login": "lXiaoSel1",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lXiaoSel1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/262899510?"
+    },
+    "repo": {
+      "id": 1495815907,
+      "name": "OurGoldbachProofs/moving-shift-erdos-kac",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/moving-shift-erdos-kac"
+    },
+    "payload": {
+      "ref": "main",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/main",
+      "master_branch": "main",
+      "description": "A two-dimensional Erdős–Kac local law for growing shifts on fixed progressions, for both distinct and repeated prime factors. Lean 4 proof and manuscript.",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-14T04:31:34Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30175402081",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 262899510,
+      "login": "lXiaoSel1",
+      "display_login": "lXiaoSel1",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lXiaoSel1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/262899510?"
+    },
+    "repo": {
+      "id": 1495815746,
+      "name": "OurGoldbachProofs/adjacent-divisor-ratio",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/adjacent-divisor-ratio"
+    },
+    "payload": {
+      "ref": "main",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/main",
+      "master_branch": "main",
+      "description": "A quantitative local law for ratios of consecutive divisor counts, uniform in the integer exponent at every sufficiently large cutoff. Lean 4 proof and manuscript.",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-14T04:31:21Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30174093295",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495700138,
+      "name": "OurGoldbachProofs/fi-prime-plus-p6",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fi-prime-plus-p6"
+    },
+    "payload": {
+      "repository_id": 1495700138,
+      "push_id": 54569168789,
+      "ref": "refs/heads/main",
+      "head": "d10e54a7f145a8ab810c671eeae59f6a8227a706",
+      "before": "ab14a68e603ce20d129542f19112fb3dc0da4afe"
+    },
+    "public": true,
+    "created_at": "2026-12-14T02:03:47Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30173712803",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495700115,
+      "name": "OurGoldbachProofs/liouville-uniform-shifts",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/liouville-uniform-shifts"
+    },
+    "payload": {
+      "repository_id": 1495700115,
+      "push_id": 54568791515,
+      "ref": "refs/heads/main",
+      "head": "a63cbac42001b5e50e550871a5e51ae770b20a6f",
+      "before": "eec675741e990464a3086a7c837a9923af4bd0bb"
+    },
+    "public": true,
+    "created_at": "2026-12-14T02:00:04Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30169917412",
+    "type": "PushEvent",
+    "actor": {
+      "id": 214479757,
+      "login": "Nero-17",
+      "display_login": "Nero-17",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Nero-17",
+      "avatar_url": "https://avatars.githubusercontent.com/u/214479757?"
+    },
+    "repo": {
+      "id": 1494875536,
+      "name": "OurGoldbachProofs/Our-Proof-Nero",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero"
+    },
+    "payload": {
+      "repository_id": 1494875536,
+      "push_id": 54508913620,
+      "ref": "refs/heads/main",
+      "head": "ee2ee21bd4c36ef7533072a0280c80b0212f4bea",
+      "before": "c1ab04a5faa7fb03c9980971342a0dcd84751a23"
+    },
+    "public": true,
+    "created_at": "2026-12-13T15:29:54Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30168168471",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495700063,
+      "name": "OurGoldbachProofs/erdos-811-rainbow-cycle",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-811-rainbow-cycle"
+    },
+    "payload": {
+      "repository_id": 1495700063,
+      "push_id": 54569107403,
+      "ref": "refs/heads/main",
+      "head": "0f22185920aa42ae44333eb31d56ee671951e81c",
+      "before": "62593e5c6da1e70e520d09eed2609ed50a08a69e"
+    },
+    "public": true,
+    "created_at": "2026-12-14T02:03:09Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30163289499",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495700115,
+      "name": "OurGoldbachProofs/liouville-uniform-shifts",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/liouville-uniform-shifts"
+    },
+    "payload": {
+      "repository_id": 1495700115,
+      "push_id": 54569161548,
+      "ref": "refs/heads/main",
+      "head": "e39111bc31915ca8315e43df5b7ac19163012aef",
+      "before": "f662aa1a7ff4f80d4425693b675147020ede3c68"
+    },
+    "public": true,
+    "created_at": "2026-12-14T02:03:42Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30162985278",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495700138,
+      "name": "OurGoldbachProofs/fi-prime-plus-p6",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fi-prime-plus-p6"
+    },
+    "payload": {
+      "repository_id": 1495700138,
+      "push_id": 54568803753,
+      "ref": "refs/heads/main",
+      "head": "12a084d1c6240083a0eafa75e9b062ce918c782a",
+      "before": "195b5ceaa15a060e48e4e76895275d38d724a1be"
+    },
+    "public": true,
+    "created_at": "2026-12-14T02:00:09Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30162915645",
+    "type": "CreateEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495700138,
+      "name": "OurGoldbachProofs/fi-prime-plus-p6",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fi-prime-plus-p6"
+    },
+    "payload": {
+      "ref": "main",
+      "ref_type": "branch",
+      "full_ref": "refs/heads/main",
+      "master_branch": "main",
+      "description": "Lean proof that every sufficiently large even integer is a Fouvry–Iwaniec prime plus a squarefree rough P6.",
+      "pusher_type": "user"
+    },
+    "public": true,
+    "created_at": "2026-12-14T01:59:14Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "30161088669",
+    "type": "PushEvent",
+    "actor": {
+      "id": 103875245,
+      "login": "CGandGameEngineLearner",
+      "display_login": "CGandGameEngineLearner",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CGandGameEngineLearner",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103875245?"
+    },
+    "repo": {
+      "id": 1495700063,
+      "name": "OurGoldbachProofs/erdos-811-rainbow-cycle",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-811-rainbow-cycle"
+    },
+    "payload": {
+      "repository_id": 1495700063,
+      "push_id": 54568783667,
+      "ref": "refs/heads/main",
+      "head": "62593e5c6da1e70e520d09eed2609ed50a08a69e",
+      "before": "7798b01561f6144ada2c09c787535848956fb9b6"
+    },
+    "public": true,
+    "created_at": "2026-12-14T01:59:59Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23434131088",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 190297478,
+      "login": "ElixirTradingSystem",
+      "display_login": "ElixirTradingSystem",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ElixirTradingSystem",
+      "avatar_url": "https://avatars.githubusercontent.com/u/190297478?"
+    },
+    "repo": {
+      "id": 1494116908,
+      "name": "OurGoldbachProofs/anon-manuscript",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript"
+    },
+    "payload": {
+      "action": "opened",
+      "issue": {
+        "url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3",
+        "repository_url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript",
+        "labels_url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3/labels{/name}",
+        "comments_url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3/comments",
+        "events_url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3/events",
+        "html_url": "https://github.com/OurGoldbachProofs/anon-manuscript/issues/3",
+        "id": 7006002465,
+        "node_id": "I_kwDOWQ5qLM8AAAABoZcdIQ",
+        "number": 3,
+        "title": "CommunityTasks check.py fails: Audit.lean import collision (CI run 49242188396)",
+        "user": {
+          "login": "ElixirTradingSystem",
+          "id": 190297478,
+          "node_id": "U_kgDOC1e1hg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/190297478?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/ElixirTradingSystem",
+          "html_url": "https://github.com/ElixirTradingSystem",
+          "followers_url": "https://api.github.com/users/ElixirTradingSystem/followers",
+          "following_url": "https://api.github.com/users/ElixirTradingSystem/following{/other_user}",
+          "gists_url": "https://api.github.com/users/ElixirTradingSystem/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/ElixirTradingSystem/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/ElixirTradingSystem/subscriptions",
+          "organizations_url": "https://api.github.com/users/ElixirTradingSystem/orgs",
+          "repos_url": "https://api.github.com/users/ElixirTradingSystem/repos",
+          "events_url": "https://api.github.com/users/ElixirTradingSystem/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/ElixirTradingSystem/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [
+
+        ],
+        "state": "open",
+        "locked": false,
+        "assignees": [
+
+        ],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-14T16:40:23Z",
+        "updated_at": "2026-12-14T16:40:23Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [
+
+        ],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "## 问题\n\nCommunityTasks 的独立验收脚本在 CI（workflow `eps-tasks.yml`，run [49242188396](https://github.com/OurGoldbachProofs/anon-manuscript/actions/runs/49242188396)，commit `1257027d`）中失败；`lake build` 成功后执行 `python3 check.py` 时 Lean 报错并退出 1：\n\n```text\nAudit.lean:1:0: error: import Conjectures.Erdos.EpsMrtMajorArc.P001 failed, environment already contains 'OAI.TwoPointCorrelations.FiniteLaw.weight' from Conjectures.Erdos.P1201\n```\n\n`check.py` 随后因 `lake env lean Audit.lean` 返回 1 而抛出 `CalledProcessError`，因此没有产生 `PASS: 17 declarations`。\n\n## 原因\n\n`Audit.lean` 一次性导入 17 个顶层模块，每个模块本身都能单独构建，但其中两个模块定义了同一个全局名称：\n\n- `Conjectures/Erdos/EpsMrtMajorArc/P001.lean`（2691 行）包含重复的 `namespace TwoPointCorrelations` 块；例如第 1963 行 `structure FiniteLaw`、第 1968 行 `namespace FiniteLaw`、第 1972/1975 行 `average`/`probability`。\n- `Conjectures/Erdos/P1201.lean`（33530 行）也定义了 `OAI.TwoPointCorrelations` 下的相同辅助定义，并且被 `Audit.lean` 中的其他模块（经 `EpsMrtHalaszBound`）间接导入。\n\n因此，单独检查声明时 17 项都能通过，但把全部模块放进同一个 Lean 环境时发生全局名称冲突；这不是证明错误，而是验收环境的导入冲突。\n\n## 建议修复\n\n无需改动证明源码。可以让 `check.py` 像逐项验收一样，对每个 `#check` 名称在**独立的 Lean 进程**中导入对应模块并运行 `#print axioms`，同时保留现有的名称一一对应检查、公理白名单和 `PASS: 17 declarations` 输出；并同步更新 README 对验收方式的说明。这样既避免不相关模块的全局名称冲突，也保持逐条声明审计的强度。\n\n我可以提交包含该修复和本地复现结果的 PR。",
+        "reactions": {
+          "url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:49:44Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429785033",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1496093816,
+      "name": "OurGoldbachProofs/char2-twin-primes-goldbach",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/char2-twin-primes-goldbach"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:15Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429784992",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1495958881,
+      "name": "OurGoldbachProofs/integer-skolem-lean",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/integer-skolem-lean"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:14Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429784284",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1495958920,
+      "name": "OurGoldbachProofs/kellner-bernoulli-denominators",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/kellner-bernoulli-denominators"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:14Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429784089",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1495958872,
+      "name": "OurGoldbachProofs/oeis-a179967",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/oeis-a179967"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:13Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429781064",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1495823945,
+      "name": "OurGoldbachProofs/thomas-fermi-choquard-uniqueness",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/thomas-fermi-choquard-uniqueness"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:11Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429780002",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1495815746,
+      "name": "OurGoldbachProofs/adjacent-divisor-ratio",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/adjacent-divisor-ratio"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:09Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429779828",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1495815907,
+      "name": "OurGoldbachProofs/moving-shift-erdos-kac",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/moving-shift-erdos-kac"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:10Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429777101",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1495700138,
+      "name": "OurGoldbachProofs/fi-prime-plus-p6",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/fi-prime-plus-p6"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:09Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429772908",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1495700115,
+      "name": "OurGoldbachProofs/liouville-uniform-shifts",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/liouville-uniform-shifts"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:08Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429771401",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1495700063,
+      "name": "OurGoldbachProofs/erdos-811-rainbow-cycle",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-811-rainbow-cycle"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:07Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429768756",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1494875536,
+      "name": "OurGoldbachProofs/Our-Proof-Nero",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:04Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429768075",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1493927187,
+      "name": "OurGoldbachProofs/erdos-p953",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/erdos-p953"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:05:57Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429767274",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1495000081,
+      "name": "OurGoldbachProofs/gaussian-five-prime-squares",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/gaussian-five-prime-squares"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:06:05Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  },
+  {
+    "id": "23429766480",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 350916093,
+      "login": "G-tech702",
+      "display_login": "G-tech702",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/G-tech702",
+      "avatar_url": "https://avatars.githubusercontent.com/u/350916093?"
+    },
+    "repo": {
+      "id": 1494114917,
+      "name": "OurGoldbachProofs/math-repository-standard",
+      "url": "https://api.github.com/repos/OurGoldbachProofs/math-repository-standard"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T18:05:58Z",
+    "org": {
+      "id": 368257618,
+      "login": "OurGoldbachProofs",
+      "gravatar_id": "",
+      "url": "https://api.github.com/orgs/OurGoldbachProofs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368257618?"
+    }
+  }
+]

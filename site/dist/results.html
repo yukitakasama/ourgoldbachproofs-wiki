@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>成果与核验状态 · OurGoldbachProofs Wiki</title>
+  <meta name="description" content="按核验强度分层汇总 OurGoldbachProofs 仓库中的数学成果：哪些通过了 Lean 证明与公理审计，哪些只是手稿或部分形式化，以及各自的适用边界。">
+  <meta name="generator" content="OurGoldbachProofs Wiki static builder">
+  <script>(function(){try{var t=localStorage.getItem("ogp-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-results">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="打开导航菜单"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="brand" href="index.html" aria-label="OurGoldbachProofs Wiki 首页">
+      <span class="brand-mark" aria-hidden="true">GB</span>
+      <span class="brand-text">OurGoldbachProofs <span class="brand-wiki">Wiki</span></span>
+    </a>
+    <div class="search" id="search" role="search">
+      <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16.2 16.2 4 4"/></svg></span>
+      <input type="search" id="search-input" class="search-input" placeholder="搜索本站条目…" aria-label="搜索本站" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      <div class="search-panel" id="search-panel" hidden>
+        <div class="search-status" id="search-status" aria-live="polite"></div>
+        <div class="search-results" id="search-results" role="listbox" aria-label="搜索结果"></div>
+        <div class="search-hint">↑↓ 选择 · Enter 打开 · Esc 关闭 · 支持多个关键词（空格分隔）</div>
+      </div>
+    </div>
+    <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="切换深色/浅色主题" title="切换深色/浅色主题"><svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.1M12 19.3v2.1M4.4 4.4l1.5 1.5M18.1 18.1l1.5 1.5M2.6 12h2.1M19.3 12h2.1M4.4 19.6l1.5-1.5M18.1 5.9l1.5-1.5"/></svg><svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.3 14.6A8.5 8.5 0 0 1 9.4 3.7a8.5 8.5 0 1 0 10.9 10.9Z"/></svg></button>
+  </div>
+</header>
+<button type="button" class="nav-overlay" id="nav-overlay" tabindex="-1" aria-hidden="true" aria-label="关闭导航菜单"></button>
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="站点导航">
+  <div class="sidebar-head">
+    <span class="sidebar-title">站点导航</span>
+    <button type="button" class="icon-btn sidebar-close" id="nav-close" aria-label="关闭导航菜单">×</button>
+  </div>
+  <nav class="sidebar-nav" aria-label="页面列表">
+    <ol class="nav-list">
+<li><a href="index.html"><span class="nav-num" aria-hidden="true">01</span><span class="nav-label">首页</span></a></li>
+<li><a href="history.html"><span class="nav-num" aria-hidden="true">02</span><span class="nav-label">历史</span></a></li>
+<li><a href="organization.html"><span class="nav-num" aria-hidden="true">03</span><span class="nav-label">组织</span></a></li>
+<li><a href="repositories.html"><span class="nav-num" aria-hidden="true">04</span><span class="nav-label">仓库</span></a></li>
+<li><a href="results.html" class="is-active" aria-current="page"><span class="nav-num" aria-hidden="true">05</span><span class="nav-label">成果</span></a></li>
+<li><a href="publishing.html"><span class="nav-num" aria-hidden="true">06</span><span class="nav-label">发布与归档</span></a></li>
+<li><a href="naming.html"><span class="nav-num" aria-hidden="true">07</span><span class="nav-label">名称</span></a></li>
+<li><a href="sources.html"><span class="nav-num" aria-hidden="true">08</span><span class="nav-label">信源</span></a></li>
+    </ol>
+  </nav>
+  <div class="sidebar-info">
+    <p class="sidebar-snapshot">资料截至 2026-12-16 快照</p>
+    <p>共 8 个条目 · 离线可读</p>
+    <p>内容许可：<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
+  </div>
+</aside>
+  <main class="main" id="main-content" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="index.html">首页</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">成果与核验状态</span></nav>
+    <article class="article">
+      <header class="page-header">
+        <div class="page-kicker">百科条目 · 第 5 篇 / 共 8 篇</div>
+        <h1 class="page-title">成果与核验状态</h1>
+        <div class="page-meta"><span>资料截至 2026-12-16 快照</span><span class="meta-dot" aria-hidden="true">·</span><span>全文约 4,663 字</span><span class="meta-dot" aria-hidden="true">·</span><span>参考资料 28 条</span></div>
+      </header>
+      <details class="toc-inline" id="toc-inline">
+        <summary>本文目录</summary>
+        <nav aria-label="本文目录（折叠）"><ol class="toc-list">
+<li class="toc-item toc-l2"><a href="#核验分层">核验分层</a></li>
+<li class="toc-item toc-l2"><a href="#有-lean-验证记录的-12-项">有 Lean 验证记录的 12 项</a></li>
+<li class="toc-item toc-l2"><a href="#部分形式化与条件性成果">部分形式化与条件性成果</a></li>
+<li class="toc-item toc-l2"><a href="#仅手稿与有限数值核验">仅手稿与有限数值核验</a></li>
+<li class="toc-item toc-l2"><a href="#依赖与前提">依赖与前提</a></li>
+<li class="toc-item toc-l2"><a href="#外部关注与待核实事项">外部关注与待核实事项</a></li>
+<li class="toc-item toc-l2"><a href="#references">参考资料</a></li>
+</ol></nav>
+      </details>
+      <div class="content" id="content">
+<p>本页按“证据强度”而非按宣传措辞来组织 24 个仓库的数学内容。阅读时请记住三点：</p>
+<ol>
+<li><strong>Lean 通过 ≠ 同行评议。</strong> 通过 Lean 编译和公理审计说明形式化证明在给定公理下成立，不等于数学界已经评审或接受，也不等于“全球首证”。</li>
+<li><strong>每个结果都有适用范围。</strong> 多数成果是“充分大”“固定参数”“某个特殊情形”或“唯一性”的定理；把这些限定去掉就会变成错误陈述。</li>
+<li><strong>项目方自评不是独立评价。</strong> 本组织多个 README 含有“数学影响力自评”“菲尔兹奖级潜力”“四大刊级潜力”等表述，本 wiki 只把它们作为项目方自述，不作背书。<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup></li>
+</ol>
+<blockquote>
+<p><strong>与强哥德巴赫猜想的关系：</strong> 截至 2026-12-16 的仓库文档，本 wiki 没有发现任何仓库声称完整证明了整数上的强哥德巴赫猜想。与哥德巴赫最直接相关的是 <code>fi-prime-plus-p6</code>（明确没有推出强哥德巴赫）、<code>liouville-uniform-shifts</code>（二点 Liouville 相关）、<code>fouvry-iwaniec-bv-and-artin</code>（手稿）以及特征二函数域上的 <code>char2-twin-primes-goldbach</code>（函数域上的类比，不是整数猜想本身）。<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup><sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup><sup class="footnote-ref"><a href="#fn4" id="fnref4">[4]</a></sup><sup class="footnote-ref"><a href="#fn5" id="fnref5">[5]</a></sup></p>
+</blockquote>
+<h2 id="核验分层">核验分层<a class="header-anchor" href="#核验分层" aria-label="本节链接" title="链接到本节">#</a></h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>层级</th>
+<th>含义</th>
+<th>仓库</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lean 通过 + 独立 CI + 公理审计</td>
+<td>主结果有 Lean 4.36.0 证明，独立构建与 <code>#print axioms</code> 记录可查，仅三条标准公理（部分仓库另有限定）</td>
+<td><code>erdos-p953</code>、<code>erdos-811-rainbow-cycle</code>、<code>fi-prime-plus-p6</code>、<code>liouville-uniform-shifts</code>、<code>adjacent-divisor-ratio</code>、<code>moving-shift-erdos-kac</code>、<code>gaussian-five-prime-squares</code>、<code>integer-skolem-lean</code>、<code>oeis-a179967</code>、<code>kellner-bernoulli-denominators</code>、<code>thomas-fermi-choquard-uniqueness</code>、<code>char2-twin-primes-goldbach</code></td>
+</tr>
+<tr>
+<td>部分形式化或条件性</td>
+<td>Lean 只覆盖支撑引理、接口或部分模块；主结论仍依赖假设、开放任务或纸面论证</td>
+<td><code>fq-char3-exp-two-point-chowla</code>、<code>abelian-surface-uniform-torsion</code>、<code>beal-darmon-witt2-closures</code>、<code>vilenkin-dirichlet-pairing</code>、<code>anon-manuscript</code>（混合）、<code>Our-Proof-Nero</code>（未见统一审计）</td>
+</tr>
+<tr>
+<td>仅手稿 + 有限数值核验</td>
+<td>纸面预印本与确定性脚本，无 Lean 形式化</td>
+<td><code>fouvry-iwaniec-bv-and-artin</code>、<code>non-cm-elliptic-artin</code>、<code>general-skolem-decidability</code></td>
+</tr>
+<tr>
+<td>规范、工具与其他</td>
+<td>仓库规范、采集工具、内容不明的共享目录</td>
+<td><code>math-repository-standard</code>、<code>goldbach-harvest</code>、<code>unfinished_files_for_sharing</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="有-lean-验证记录的-12-项">有 Lean 验证记录的 12 项<a class="header-anchor" href="#有-lean-验证记录的-12-项" aria-label="本节链接" title="链接到本节">#</a></h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>成果</th>
+<th>结论（按仓库 README 的限定）</th>
+<th>核验记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Erdős 问题 953<sup class="footnote-ref"><a href="#fn6" id="fnref6">[6]</a></sup></td>
+<td>设 M(R) 为平面开圆盘中两两距离不为整数的可测集面积上确界。对充分大的 R 有 M(R) ≥ c√R，且同一个常数 c 对所有充分大 R 成立。<strong>只证下界</strong>；与外部 Chojecki 的独立上界合得 M(R)=Θ(√R)，最优常数未知。</td>
+<td>Lean 4.36.0；Audit 对主定理与 11 个支撑声明审计，12 项公理列表均为三条标准公理，无 <code>sorryAx</code>；上游 PR #10137，2026-12-12 15:54（北京时间）合入。</td>
+</tr>
+<tr>
+<td>Erdős 问题 811 彩虹 C6<sup class="footnote-ref"><a href="#fn7" id="fnref7">[7]</a></sup></td>
+<td>对充分大的 n，若完全图 K_{6n+1} 的每个顶点都恰好关联每种颜色的 n 条边（六色平衡染色），则存在彩虹六环。<strong>仅 C6 一支、仅充分大 n</strong>；不回答其他子问题。</td>
+<td>Lean 4.36.0；独立 CI 与 Audit，只接受三条标准公理；上游 PR #10880，2026-12-14 08:45:46（北京时间）首次合入。</td>
+</tr>
+<tr>
+<td>充分大偶数 = FI 素数 + 粗糙 P6<sup class="footnote-ref"><a href="#fn2" id="fnref2:1">[2:1]</a></sup></td>
+<td>每个充分大的偶数 X 可写为 X=p+r，其中 p=ℓ²+m² 为 Fouvry–Iwaniec 素数（ℓ 素数），r 为正的无平方因子整数、至多六个素因子且 q^56≥X，允许 r=1。<strong>README 明言未推出强哥德巴赫猜想。</strong></td>
+<td>Lean 4.36.0；独立 CI run 49195322507，主定理与关键输入仅三条标准公理；上游 PR #10896，2026-12-14 09:41:05（北京时间）首次合入；仓库含 GRH 证明源码（见下文“依赖与前提”）。</td>
+</tr>
+<tr>
+<td>全移位二点 Liouville 相关<sup class="footnote-ref"><a href="#fn3" id="fnref3:1">[3:1]</a></sup></td>
+<td>对每个 ε&gt;0，存在 N0，使所有 N≥N0 与所有 1≤h≤N 同时满足 |∑_{n=1}^N λ(n)λ(n+h)|≤εN。<strong>不给对数节省速率，不是全 Chowla 猜想</strong>；全球优先权尚待与同期 Elliott 定理的位移范围比较。</td>
+<td>Lean 4.36.0；独立构建与公理审计（run 49195318485），仅三条标准公理；上游 PR #10732，2026-12-14 01:48:09（北京时间）首次合入；含 GRH 证明源码。</td>
+</tr>
+<tr>
+<td>相邻除数比的定量局部极限定理<sup class="footnote-ref"><a href="#fn8" id="fnref8">[8]</a></sup></td>
+<td>固定互素正奇数 a,b，τ 为除数函数。对充分大截点 X，对所有整数指数 m 一致地有 (1/X)#{n≤X: τ(n+1)/τ(n)=2^m a/b} = c_{a,b}·exp(−m²/(4U))/(2√(πU)) + O_{a,b}(U^{−5/8})，U=log log X。<strong>a,b 固定</strong>；中心窗外只有绝对误差；不主张优先权。</td>
+<td>Lean 4.36.0；Audit 仅三条标准公理；README 称四项解析输入均有证明、终点定理无待传入假设；未经同行评议。</td>
+</tr>
+<tr>
+<td>移动位移二维 Erdős–Kac 局部律<sup class="footnote-ref"><a href="#fn9" id="fnref9">[9]</a></sup></td>
+<td>固定模数 ℓ、充分大 X、U=log log X，取 1≤h≤exp(c√U)。对 n 与 n+h 的 ω/Ω 四种组合，在固定同余类上给出一致的二维局部极限定理。<strong>模数随 X 增长与零位移 h=0 除外</strong>；不主张优先权。</td>
+<td>Lean 4.36.0；Audit 仅三条标准公理；依赖四项按 README 已证的解析输入；未经同行评议。</td>
+</tr>
+<tr>
+<td>五个奇高斯素数的平方和<sup class="footnote-ref"><a href="#fn10" id="fnref10">[10]</a></sup></td>
+<td>对任意高斯整数 z=a+bi，z 可表为五个奇高斯素数平方之和，<strong>当且仅当</strong> a 为奇数且 4|b。允许重复与相伴元；无范数下界、无象限限制；<strong>不能直接推出普通素数的五平方定理</strong>；不判定优先权。</td>
+<td>Lean 4.36.0；独立 Linux 构建与公理检查（run 49110988340）覆盖 89 个模块；Zenodo v1.0.0（版本 DOI 10.5281/zenodo.25156355）。<sup class="footnote-ref"><a href="#fn11" id="fnref11">[11]</a></sup></td>
+</tr>
+<tr>
+<td>整数 Skolem 问题与有效零集<sup class="footnote-ref"><a href="#fn12" id="fnref12">[12]</a></sup></td>
+<td>对任意正阶整数线性递推，存在统一可计算算法判定零项是否存在，并输出有限集与有限个起点/周期对，精确表示全部零点；当前分支还覆盖代数数输入与受限正性。<strong>固定阶多项式时间界只在论文中论证，未纳入 Lean 审计</strong>；Zenodo 仅归档整数版；不主张全球首证（Baccetti v1.0.0 更早）。</td>
+<td>Lean 4.36.0；<code>lake build</code> + <code>check.py</code> 输出 PASS，47 项声明仅三条标准公理；独立构建日志 run 49236277772；Zenodo v1.0.0（版本 DOI 10.5281/zenodo.25181672）。<sup class="footnote-ref"><a href="#fn13" id="fnref13">[13]</a></sup></td>
+</tr>
+<tr>
+<td>OEIS A179967 两个排列计数猜想<sup class="footnote-ref"><a href="#fn14" id="fnref14">[14]</a></sup></td>
+<td>OEIS A179967 统计 2n+9 个元素、相邻项差的绝对值均严格大于 n 的排列数。Lean 证明 Manyama 的两个猜想：n&gt;5 的通项公式，以及从 n=0 开始的普通生成函数。<strong>全球优先权待核实</strong>。</td>
+<td>Lean 4.36.0；独立 CI（run 49236295762），仅三条标准公理；上游 PR #10933，2026-12-14 11:43:22（北京时间）首次合入；Zenodo v1.0.0（版本 DOI 10.5281/zenodo.25181631）。<sup class="footnote-ref"><a href="#fn15" id="fnref15">[15]</a></sup></td>
+</tr>
+<tr>
+<td>Kellner 伯努利多项式分母猜想<sup class="footnote-ref"><a href="#fn16" id="fnref16">[16]</a></sup></td>
+<td>设 D_n 为使 D_n(B_n(x)−B_n) 的所有系数为整数的最小正整数。确定 {n≥1 : D_n=rad(n+1)}={3,5,8,9,11,27,29,35,59}。<strong>不主张数学首证</strong>：仓库 README 与 Zenodo 描述称 Sai Smaran S B 的 Hexagon 2612.00232v1 已给出同一解集（外部材料，本 wiki 未核验）。</td>
+<td>Lean 4.36.0；独立 CI 与空公理审计，仅三条标准公理；<strong>证明链依赖 GRH/Schoenfeld 估计输入</strong>；上游 PR #10979，2026-12-14 14:59:35（北京时间）首次合入；Zenodo v1.0.0（版本 DOI 10.5281/zenodo.25181724）。<sup class="footnote-ref"><a href="#fn17" id="fnref17">[17]</a></sup></td>
+</tr>
+<tr>
+<td>Thomas–Fermi–Choquard 基态唯一性<sup class="footnote-ref"><a href="#fn18" id="fnref18">[18]</a></sup></td>
+<td>对允许参数 N&gt;0、0&lt;α&lt;N、p&gt;1+α/N、q&gt;2Np/(N+α)，任意两个非负全局基态在平移后几乎处处相等。<strong>只证唯一性</strong>：存在性引 GHLM Theorem 1.2；不覆盖全部驻解，不断言动力学稳定性。</td>
+<td>Lean 4.36.0；保留上游 178 个 Lean 源文件，逐字节审计仅三条标准公理；最终证明提交者 zhilizeng6648；平台 2026-12-13 接受，PR #10597 合入。</td>
+</tr>
+<tr>
+<td>特征二函数域上的孪生素数与强二元 Goldbach<sup class="footnote-ref"><a href="#fn5" id="fnref5:1">[5:1]</a></sup></td>
+<td>对每个固定特征二有限域 K=F_q（q=2^a≥2，含 F2）：①次数 &lt;n 的容许非零移位上一致的孪生素数（及等次 Goldbach）Hardy–Littlewood 渐近；②次数 n 的容许首一目标上一致的不等次强二元 Goldbach 渐近。<strong>固定特征二、阈值 n_*(K) 仅定性存在而未有效化</strong>；本仓是 429349613/fq-char2-superpoly-chowla v1.0.0 的最小传递依赖抽取仓。</td>
+<td>Lean 4.36.0；457 个 <code>.lean</code> 文件、115,020 行；记录显示 19,268 项任务、0 错误 0 警告 0 sorry 0 admit；Audit 9 项声明仅三条标准公理；主体 MIT（代码作者 Changlong Du / @429349613）。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>上表“核验记录”依据各仓库 README、独立 CI 日志编号与审计文件；本 wiki 没有重新运行 Lean 构建。</p>
+<h2 id="部分形式化与条件性成果">部分形式化与条件性成果<a class="header-anchor" href="#部分形式化与条件性成果" aria-label="本节链接" title="链接到本节">#</a></h2>
+<ul>
+<li><strong><code>fq-char3-exp-two-point-chowla</code>（F3[T] 上两点 Möbius/Liouville 相关）</strong>：论文 §2–§6 是纸面证明；<strong>Lean 工程只证明支撑引理和条件推论</strong>。<code>Interfaces.lean</code> 把主结论所需的解析输入写成带 <strong>7 项显式假设</strong>的命题包（固定的除数进程界、非退化环面、宏观界、四项 Selberg 筛界、小斜率 Möbius/Liouville 界、保留矩阵范数界），主装配定理以该假设包为参数。有限核验脚本 <code>verify.py</code> 用精确有理数与 Z[ζ3] 算术检查有限实例，不替代渐近证明。<strong>不能写成“fq-char3 已由 Lean 证明”。</strong> 2026-12-16 有外部用户在仓库提出“独立复现/审计”议题，截至 2026-12-17 凌晨仍为 open；本 wiki 未核验其结论，见下文“外部关注与待核实事项”。<sup class="footnote-ref"><a href="#fn19" id="fnref19">[19]</a></sup><sup class="footnote-ref"><a href="#fn20" id="fnref20">[20]</a></sup></li>
+<li><strong><code>abelian-surface-uniform-torsion</code>（全维阿贝尔簇一致扭点）</strong>：README 开头明确说明“全维主定理尚未通过 Lean 验证、仍有 7 题开放”，根目录构建只是条件装配；已验收的是 50 项部件（全维 44 项、原二维 6 项），其中二维 Merel 的 6 个社区任务 6/6 完成。README 同时称有完整自包含证明、8 模块 1,714 行 40 定理——这是项目方表述，与本仓自身的“未验证”声明并列，<strong>不得写成“全维主定理已通过 Lean”</strong>。相关结果依赖强 Bombieri–Lang 与 Dedekind ERH（README 称为 2026-12-12 已确立的 383/384 输入）。<sup class="footnote-ref"><a href="#fn21" id="fnref21">[21]</a></sup></li>
+<li><strong><code>beal-darmon-witt2-closures</code>（Beal 猜想与广义 Fermat 方程）</strong>：主论文八项主定理<strong>未作完整 Lean 形式化</strong>，证据是纸面证明与 Python/SymPy/PARI-GP 确定性证书重放；Wave 14A/14B 的核心机制有 Lean 4.36.0 形式化（18 模块、72 项导出定理，仅三条标准公理）。应写成“主论文论证 + 部分 Lean 形式化”，不能写成“Beal 猜想已整体 Lean 证明”。(3,4,p) 的若干小素数、(3,5,p) 等情形仍开放。<sup class="footnote-ref"><a href="#fn22" id="fnref22">[22]</a></sup></li>
+<li><strong><code>vilenkin-dirichlet-pairing</code>（任意底 Vilenkin–Dirichlet 配对）</strong>：自述为“Lean 4 部分形式化与社区证明框架”。已证的是跨基支撑不确定性等支撑引理；目标结论（逐位配对指数收缩与稀疏字母表幂节省）当前表示成 10 个（V2 另 6 个）<code>Prop</code> 接口，任务台只对陈述做了类型检查。<strong>不能写成“已证明逐位配对主定理”。</strong> <sup class="footnote-ref"><a href="#fn23" id="fnref23">[23]</a></sup></li>
+<li><strong><code>anon-manuscript</code>（20 项手稿合集）</strong>：混合状态。根目录静态验收脚本不运行 Lean、不回放数值脚本；20 项中 00、15、16、19 等有 Lean 记录，01–07、12–14、17–18 在自评表中为“纸面 + 有限核验”。其自评表把 15（Merel）与 16（Beal）标为 P+L“已解决”，但独立仓 README 分别写“全维主目标未验证、7 题开放”和“主论文未完整 Lean 化”——<strong>本 wiki 以独立仓边界为准</strong>。<sup class="footnote-ref"><a href="#fn24" id="fnref24">[24]</a></sup></li>
+<li><strong><code>Our-Proof-Nero</code>（Ziyu Neroli 论文与 Lean 证明合集）</strong>：README 署名 “Ziyu Neroli, Our Proof &amp; Department of Mathematics, Imperial College London”。收录 6 个 Erdős 问题（其中 1084 仅 PDF）与 15 项猜想/论文，多数条目带 Lean 链接；但 README <strong>未给出统一公理审计、CI 记录或“全部已验证”声明</strong>，也无许可证。不能把“是 Lean 仓库”当作每篇论文均已形式化的证据。<sup class="footnote-ref"><a href="#fn25" id="fnref25">[25]</a></sup></li>
+</ul>
+<h2 id="仅手稿与有限数值核验">仅手稿与有限数值核验<a class="header-anchor" href="#仅手稿与有限数值核验" aria-label="本节链接" title="链接到本节">#</a></h2>
+<ul>
+<li><strong><code>fouvry-iwaniec-bv-and-artin</code></strong>：32 页手稿，README 作者 Anon.；在“已证 Dirichlet GRH 与 Dedekind ERH”框架下证明 Fouvry–Iwaniec 素数（&lt;1/8）与对角二元二次型的一致 Bombieri–Vinogradov 定理、可分解模分布（&lt;3/22）与单底 Artin 原根结果。<strong>未经同行评议、未作 Lean 形式化</strong>；<code>verify.py</code> 只是有限数值核验。<sup class="footnote-ref"><a href="#fn4" id="fnref4:1">[4:1]</a></sup></li>
+<li><strong><code>non-cm-elliptic-artin</code></strong>：21 页手稿；在 Dedekind ERH 下给出 rank≥7 的幂节省渐近、rank=6 的 Cohn–Elkies 判据、13 点生成与 17 点锐利性定理。仅有确定性证书与至 2×10⁶ 的素数普查，无 Lean，未经同行评议。<sup class="footnote-ref"><a href="#fn26" id="fnref26">[26]</a></sup></li>
+<li><strong><code>general-skolem-decidability</code></strong>：13 页预印本；对一般 Skolem 判定与有效 Skolem–Mahler–Lech 的证明、固定阶确定性多项式时间（Theorem 2）与主根正性结果<strong>只在该手稿中论证</strong>，仓库未做 Lean 编译或公理审计；配套 Lean 在 <code>integer-skolem-lean</code>，但不覆盖固定阶复杂度。README 承认 Baccetti v1.0.0（2026-12-13）已更早公开同范围的整数版判定与零集证明，<strong>不主张全球首证</strong>。<sup class="footnote-ref"><a href="#fn27" id="fnref27">[27]</a></sup></li>
+</ul>
+<h2 id="依赖与前提">依赖与前提<a class="header-anchor" href="#依赖与前提" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p>一些成果的证明链并非只依赖 Mathlib 与三条标准公理，本 wiki 按 README 的表述标出如下（不替项目方下“已确立”的结论）：</p>
+<ul>
+<li><strong>GRH 源码。</strong> <code>fi-prime-plus-p6</code>、<code>liouville-uniform-shifts</code> 包含主仓的 GRH 证明源码（<code>Migrated/lsernau/grh-lean</code>），README 称顶层定理没有 GRH 假设参数、实际公理依赖以独立检查为准；<code>kellner-bernoulli-denominators</code> 的 README 与 Zenodo 描述则明确提到证明链使用 GRH/Schoenfeld 估计输入。因此本 wiki 对 kellner 写“在 GRH 输入的 Lean 证明链下”，对 fi、liouville 标注“含 GRH 源码，公理边界以仓库审计为准”。</li>
+<li><strong>2026-12-12 定理栈。</strong> <code>fouvry-iwaniec-bv-and-artin</code>、<code>non-cm-elliptic-artin</code>、<code>general-skolem-decidability</code>、<code>abelian-surface-uniform-torsion</code>、<code>beal-darmon-witt2-closures</code> 与 <code>anon-manuscript</code> 的部分旗舰，均以 README 称为“已确立”的 OpenAI 2026-12-12 定理声明（有效 abc、有效截断 Vojta、Dedekind ERH 等；仓库中简称 382/383/384）为前提。这些前提不在本组织仓库内重建，其“已确立”地位是项目方表述，本 wiki 不将其视为独立社区已确认的事实。</li>
+<li><strong>上游任务与“首次”。</strong> 各仓库多把优先权限定为“上游任务首次验收”或“项目首次”，多处明确“全球首证优先权尚未确认”“不主张全球首证”。上表所列 PR 合入时间是 GitHub 记录，不等于数学结果首次公开的时间。</li>
+</ul>
+<h2 id="外部关注与待核实事项">外部关注与待核实事项<a class="header-anchor" href="#外部关注与待核实事项" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p>截至 2026-12-17 凌晨，本组织仓库上可见第三方公开 issue 7 个、PR 2 个，均为 open；其中 5 个 issue 与 2 个 PR 集中在 2026-12-14。这些标题分别提出验收失败、审计失败或文档/构建问题，也有外部复现声明；本 wiki 只记录标题与状态，未核对正文、CI 日志或复现结论，不据此判定“全部通过”或“全部失败”。<sup class="footnote-ref"><a href="#fn20" id="fnref20:1">[20:1]</a></sup></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>仓库</th>
+<th>公开 issue / PR 标题所述</th>
+<th>作者 · 日期（UTC）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>abelian-surface-uniform-torsion</code> #2</td>
+<td>验收失败：两个 <code>Family.lean</code> 定义同名 <code>MerelProjNorm.Transfer.Bin</code>，导致 <code>Audit.lean</code> 导入冲突与 <code>check.py</code>/CI 失败</td>
+<td>ElixirTradingSystem · 12-14</td>
+</tr>
+<tr>
+<td><code>beal-darmon-witt2-closures</code> #4 / PR #5</td>
+<td>README 称 29 页 PDF，但 <code>paper/main.pdf</code> 有 56 页；PR 标题为修正 README 页数</td>
+<td>ElixirTradingSystem · 12-14</td>
+</tr>
+<tr>
+<td><code>integer-skolem-lean</code> #3</td>
+<td>在 <code>ba1757ac</code> 上 <code>Audit.lean</code> 因两处全局重名失败；47 项单独审计通过</td>
+<td>WowQAQ · 12-14</td>
+</tr>
+<tr>
+<td><code>Our-Proof-Nero</code> #2 / PR #3</td>
+<td>Czipszer Lean 子项目缺 Lake library 目标与 <code>lake-manifest.json</code>；PR 标题为修正构建目标并固定依赖</td>
+<td>WowQAQ · 12-14</td>
+</tr>
+<tr>
+<td><code>anon-manuscript</code> #3</td>
+<td><code>CommunityTasks check.py</code> 失败：<code>Audit.lean</code> 导入冲突（CI run 49242188396）</td>
+<td>ElixirTradingSystem · 12-14</td>
+</tr>
+<tr>
+<td><code>fq-char3-exp-two-point-chowla</code> #1</td>
+<td>独立 Lean 4.36 复现：F₃[T] 两点 Chowla，12 个模块、172 条内核回放及七项假设边界</td>
+<td>SanDiegoPolis · 12-16</td>
+</tr>
+<tr>
+<td><code>fq-char3-exp-two-point-chowla</code> #2</td>
+<td>Independent Reproduction &amp; Audit：标题称 PASS（Conditional Hybrid P+L，33/33 <code>--trust=0</code>）</td>
+<td>zhibuzhibu · 12-16</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>上述 issue 中，<code>fq-char3-exp-two-point-chowla</code> 的两条属于“独立复现/审计”声明，其余五条属于对验收/审计/构建或文档的质疑；两组结论都未经本 wiki 复核。SanDiegoPolis 还在 <code>integer-skolem-lean</code> 留言。<sup class="footnote-ref"><a href="#fn28" id="fnref28">[28]</a></sup><sup class="footnote-ref"><a href="#fn20" id="fnref20:2">[20:2]</a></sup></li>
+<li>优先权对照（均由各仓库 README 自己提及）：Kellner 解集与 Sai Smaran S B 的 Hexagon 2612.00232v1 重合；整数 Skolem 与 Baccetti v1.0.0（2026-12-13）重合；erdos-811 与 a179967 的全球优先权在 README 中自认未确认。</li>
+<li>本页未逐篇复核 24 个仓库的全部证明细节，也未检查项目方自评的合理性；具体到某项成果的引用，应以仓库内的 README、Lean 源码、Audit 文件与 CI 日志为准。<sup class="footnote-ref"><a href="#fn1" id="fnref1:1">[1:1]</a></sup></li>
+</ul>
+<hr class="footnotes-sep">
+<section class="footnotes" aria-label="参考资料">
+<h2 class="footnotes-title" id="references">参考资料<a class="header-anchor" href="#references" aria-label="本节链接" title="链接到本节">#</a></h2>
+<ol class="footnotes-list">
+<li id="fn1" class="footnote-item"><p>各仓库 README 与随仓库文档，2026-12-16 读取（23 个仓库经 git clone，goldbach-harvest 经 GitHub API）；逐仓库链接见相关脚注. <a href="#fnref1" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn2" class="footnote-item"><p>OurGoldbachProofs/fi-prime-plus-p6. 信源记录 <code>repo-ourgoldbachproofs-fi-prime-plus-p6</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/fi-prime-plus-p6" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/fi-prime-plus-p6</a> <a href="#fnref2" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn3" class="footnote-item"><p>OurGoldbachProofs/liouville-uniform-shifts. 信源记录 <code>repo-ourgoldbachproofs-liouville-uniform-shifts</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/liouville-uniform-shifts" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/liouville-uniform-shifts</a> <a href="#fnref3" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn4" class="footnote-item"><p>OurGoldbachProofs/fouvry-iwaniec-bv-and-artin. 信源记录 <code>repo-ourgoldbachproofs-fouvry-iwaniec-bv-and-artin</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin</a> <a href="#fnref4" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn5" class="footnote-item"><p>OurGoldbachProofs/char2-twin-primes-goldbach. 信源记录 <code>repo-ourgoldbachproofs-char2-twin-primes-goldbach</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach</a> <a href="#fnref5" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn6" class="footnote-item"><p>OurGoldbachProofs/erdos-p953. 信源记录 <code>repo-ourgoldbachproofs-erdos-p953</code>（B 级 · api 核验 · 记录日期 2026-12-12）. <a href="https://github.com/OurGoldbachProofs/erdos-p953" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/erdos-p953</a> <a href="#fnref6" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn7" class="footnote-item"><p>OurGoldbachProofs/erdos-811-rainbow-cycle. 信源记录 <code>repo-ourgoldbachproofs-erdos-811-rainbow-cycle</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle</a> <a href="#fnref7" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn8" class="footnote-item"><p>OurGoldbachProofs/adjacent-divisor-ratio. 信源记录 <code>repo-ourgoldbachproofs-adjacent-divisor-ratio</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/adjacent-divisor-ratio" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/adjacent-divisor-ratio</a> <a href="#fnref8" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn9" class="footnote-item"><p>OurGoldbachProofs/moving-shift-erdos-kac. 信源记录 <code>repo-ourgoldbachproofs-moving-shift-erdos-kac</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/moving-shift-erdos-kac" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/moving-shift-erdos-kac</a> <a href="#fnref9" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn10" class="footnote-item"><p>OurGoldbachProofs/gaussian-five-prime-squares. 信源记录 <code>repo-ourgoldbachproofs-gaussian-five-prime-squares</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/gaussian-five-prime-squares" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/gaussian-five-prime-squares</a> <a href="#fnref10" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn11" class="footnote-item"><p>Five squares of odd Gaussian primes: a Lean 4 formalization（v1.0.0）. 信源记录 <code>zenodo-25156355</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://doi.org/10.5281/zenodo.25156355" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.25156355</a> <a href="#fnref11" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn12" class="footnote-item"><p>OurGoldbachProofs/integer-skolem-lean. 信源记录 <code>repo-ourgoldbachproofs-integer-skolem-lean</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/integer-skolem-lean" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/integer-skolem-lean</a> <a href="#fnref12" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn13" class="footnote-item"><p>The integer Skolem problem and effective zero sets of linear recurrences in Lean 4（v1.0.0）. 信源记录 <code>zenodo-25181672</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://doi.org/10.5281/zenodo.25181672" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.25181672</a> <a href="#fnref13" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn14" class="footnote-item"><p>OurGoldbachProofs/oeis-a179967. 信源记录 <code>repo-ourgoldbachproofs-oeis-a179967</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/oeis-a179967" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/oeis-a179967</a> <a href="#fnref14" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn15" class="footnote-item"><p>Permutations with large adjacent differences (OEIS A179967) in Lean 4（v1.0.0）. 信源记录 <code>zenodo-25181631</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://doi.org/10.5281/zenodo.25181631" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.25181631</a> <a href="#fnref15" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn16" class="footnote-item"><p>OurGoldbachProofs/kellner-bernoulli-denominators. 信源记录 <code>repo-ourgoldbachproofs-kellner-bernoulli-denominators</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators</a> <a href="#fnref16" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn17" class="footnote-item"><p>Kellner's Bernoulli polynomial denominator conjecture (OEIS A195441) in Lean 4（v1.0.0）. 信源记录 <code>zenodo-25181724</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://doi.org/10.5281/zenodo.25181724" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.25181724</a> <a href="#fnref17" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn18" class="footnote-item"><p>OurGoldbachProofs/thomas-fermi-choquard-uniqueness. 信源记录 <code>repo-ourgoldbachproofs-thomas-fermi-choquard-uniqueness</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness</a> <a href="#fnref18" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn19" class="footnote-item"><p>OurGoldbachProofs/fq-char3-exp-two-point-chowla. 信源记录 <code>repo-ourgoldbachproofs-fq-char3-exp-two-point-chowla</code>（B 级 · api 核验 · 记录日期 2026-12-15）. <a href="https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla</a> <a href="#fnref19" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn20" class="footnote-item"><p>GitHub issues / pull requests API，2026-12-17 凌晨（北京时间）读取的公开标题与状态（均 open）；本 wiki 未核对正文、CI 日志或结论. <a href="https://github.com/OurGoldbachProofs" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs</a> <a href="#fnref20" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn21" class="footnote-item"><p>OurGoldbachProofs/abelian-surface-uniform-torsion. 信源记录 <code>repo-ourgoldbachproofs-abelian-surface-uniform-torsion</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion</a> <a href="#fnref21" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn22" class="footnote-item"><p>OurGoldbachProofs/beal-darmon-witt2-closures. 信源记录 <code>repo-ourgoldbachproofs-beal-darmon-witt2-closures</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures</a> <a href="#fnref22" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn23" class="footnote-item"><p>OurGoldbachProofs/vilenkin-dirichlet-pairing. 信源记录 <code>repo-ourgoldbachproofs-vilenkin-dirichlet-pairing</code>（B 级 · api 核验 · 记录日期 2026-12-12）. <a href="https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing</a> <a href="#fnref23" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn24" class="footnote-item"><p>OurGoldbachProofs/anon-manuscript. 信源记录 <code>repo-ourgoldbachproofs-anon-manuscript</code>（B 级 · api 核验 · 记录日期 2026-12-12）. <a href="https://github.com/OurGoldbachProofs/anon-manuscript" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/anon-manuscript</a> <a href="#fnref24" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn25" class="footnote-item"><p>OurGoldbachProofs/Our-Proof-Nero. 信源记录 <code>repo-ourgoldbachproofs-our-proof-nero</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/Our-Proof-Nero" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/Our-Proof-Nero</a> <a href="#fnref25" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn26" class="footnote-item"><p>OurGoldbachProofs/non-cm-elliptic-artin. 信源记录 <code>repo-ourgoldbachproofs-non-cm-elliptic-artin</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/non-cm-elliptic-artin" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/non-cm-elliptic-artin</a> <a href="#fnref26" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn27" class="footnote-item"><p>OurGoldbachProofs/general-skolem-decidability. 信源记录 <code>repo-ourgoldbachproofs-general-skolem-decidability</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/general-skolem-decidability" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/general-skolem-decidability</a> <a href="#fnref27" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn28" class="footnote-item"><p>GitHub REST API，2026-12-16 抓取（部分 issue/PR 为 2026-12-17 凌晨）：组织资料、仓库清单、公开成员、组织公开事件（3 页共 300 条，覆盖 2026-12-13 09:19:53 至 2026-12-16 14:51:54 UTC；更早事件取不到）；组织、仓库、成员、事件 3 页及部分 issue/PR 的原始 JSON 存于本 wiki 项目 research/github-live/（另有部分接口响应未落盘）. <a href="https://api.github.com/orgs/OurGoldbachProofs" target="_blank" rel="noopener noreferrer">https://api.github.com/orgs/OurGoldbachProofs</a> <a href="#fnref28" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+</ol>
+</section>
+
+      </div>
+      <footer class="article-footer">
+        <p class="snapshot-note">资料截至 2026-12-16 快照；动态信息（如组织、仓库与平台状态）均以该日期为准。</p>
+      </footer>
+    </article>
+<nav class="pager" aria-label="上一篇与下一篇">
+  <a class="pager-link prev" href="repositories.html" rel="prev"><span class="pager-label">← 上一篇</span><span class="pager-title">仓库</span></a>
+  <a class="pager-link next" href="publishing.html" rel="next"><span class="pager-label">下一篇 →</span><span class="pager-title">发布与归档实践</span></a>
+</nav>
+    <footer class="site-footer">
+  <p class="footer-license">除非另有说明，本站内容采用 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> 许可，署名 <strong>yukitakasama（DSH 智能体协助编写）</strong>。资料主要整理自 <a href="https://github.com/yukitakasama/goldbach-sources" target="_blank" rel="noopener noreferrer">Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry</a>（CC BY 4.0，署名 yukitakasama）。</p>
+  <p class="footer-disclaimer">本站为独立编写的百科资料，非 OurGoldbachProofs 官方站点。</p>
+  <p class="footer-snapshot">资料截至 2026-12-16 快照 · 本站为离线静态站点，保留署名与许可信息即可转载。</p>
+</footer>
+  </main>
+<aside class="toc-col" aria-label="本文目录">
+  <nav class="toc" id="toc">
+    <div class="toc-title">本文目录</div>
+<ol class="toc-list">
+<li class="toc-item toc-l2"><a href="#核验分层">核验分层</a></li>
+<li class="toc-item toc-l2"><a href="#有-lean-验证记录的-12-项">有 Lean 验证记录的 12 项</a></li>
+<li class="toc-item toc-l2"><a href="#部分形式化与条件性成果">部分形式化与条件性成果</a></li>
+<li class="toc-item toc-l2"><a href="#仅手稿与有限数值核验">仅手稿与有限数值核验</a></li>
+<li class="toc-item toc-l2"><a href="#依赖与前提">依赖与前提</a></li>
+<li class="toc-item toc-l2"><a href="#外部关注与待核实事项">外部关注与待核实事项</a></li>
+<li class="toc-item toc-l2"><a href="#references">参考资料</a></li>
+</ol>
+    <a class="toc-top" href="#top">↑ 回到顶部</a>
+  </nav>
+</aside>
+</div>
+<button type="button" class="back-to-top" id="back-to-top" aria-label="回到顶部" title="回到顶部">↑</button>
+<script src="assets/search-index.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

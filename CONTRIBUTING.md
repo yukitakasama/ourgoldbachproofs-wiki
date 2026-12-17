@@ -1,0 +1,132 @@
+# 参与协作
+
+感谢你愿意改进这部关于 **OurGoldbachProofs** 的中文 wiki。它是一个公开协作项目：事实更正、补充信源、改进表达、修复站点与脚本都欢迎。
+
+本仓库是独立编写的百科资料，**不是 OurGoldbachProofs 官方站点**。提交内容即表示你同意：文字与数据整理按 [CC BY 4.0](LICENSE) 授权，代码按 [MIT](LICENSE-CODE) 授权，并同意按本仓库的署名方式注明贡献。
+
+## 1. 先开 Issue，还是直接 PR？
+
+- **事实错误、过时信息、措辞争议、来源不足**：先开 [事实更正](https://github.com/yukitakasama/ourgoldbachproofs-wiki/issues/new?template=fact-correction.md) 或 [补充信源](https://github.com/yukitakasama/ourgoldbachproofs-wiki/issues/new?template=source-suggestion.md) Issue。涉及名称沿革、组织关系、成果核验状态等敏感口径时，请先讨论再改正文。
+- **错别字、断链、样式/脚本小修复**：可直接 PR。
+- **较大改写或新增页面**：先开 Issue 说明范围与拟用信源，避免重复劳动。
+- **安全问题、隐私、凭据或侵权**：不要公开贴出敏感内容，先通过 Issue 简要说明，由维护者私下联系。
+
+## 2. 证据要求
+
+wiki 采用的是“信源库 + 原始材料 + 可核查时间点”的写法。新增或修改断言时，请同时提供：
+
+1. **原始 URL**（必须能访问，或明确说明需要登录/已失效），以及访问日期。
+2. **原文引文或截图**：引文尽量短而准确；不要转述成引语的语气。
+3. **来源类型与核验方式**：对应信源库的 `tier`（A–D）与 `verification`（api / page / search-only / unverified），或说明它是否是项目方说明、口述、媒体报道、个人资料等。
+4. **时间限定**：动态信息写成“截至 2026-12-16 快照”并另注核对日期；不要写“目前”“最近”这类会过期的表述。
+5. **证据层级**：公开一手材料、项目方自述、委托方转述的口述材料要分开写。不能把口述当公告，也不能把项目方自述当独立核验。
+6. **原始标题与 URL**：引用 `goldbach-sources` 条目时用原始 `title` 与 `url`，不要用 `title_en` 或 `source_en` 作为标题/来源名。
+
+明确不要做的事：
+
+- 不把 `candidates`（待核实线索）或 D 级条目当作已确认事实。
+- 不把 tier 当真实性评分；tier 与 verification 要一起报告。
+- 不写没有来源的引文、数字、日期、摘要、贡献者或“全球首证”判断；成品自评（如“菲尔兹奖级”“四大刊级潜力”）只能标为项目方自评。
+- 不把 Lean 仓库等同于全部内容已形式化；不把条件性结论写成无条件定理；不把“已通过”用于全维主定理等尚未验证的目标。
+- 不删除或弱化已有的证据层级、条件、更正记录与局限说明。
+- **名称口径**：`OurGoldbachProofs` 是真实存在的 GitHub 组织；据项目方 2026-12-17 说明（由委托方转述），其前身为 **MYGO 与 Our Proof** 两个组织，二者合并为现在的 OurGoldbachProofs。公开一手线索是 2026-11-29 的 B 站项目组评论；合并公告、协议、日期与治理文件尚未公开。此前委托方“与海外 OurGoldbachProofs 团体合并”的转述已更正，不要回退为旧说法；不要把 MYGO 写成当前 GitHub 账号正式全称，也不要与动画 MyGO!!!!!、UP 主个人简介或成员个人资料混同。不要把 Our Proof 平台直接写成现组织当前运营/控制的平台。
+- 不引入外部 CDN、分析脚本、跟踪像素或在线字体；站点必须保持离线可用。
+- 不提交 `site/node_modules/`、`site/dist-test/`、`__pycache__/` 或密钥、凭据、个人非公开信息。
+
+## 3. 内容改动流程
+
+内容的事实来源是 `content/pages/*.md` 与 `research/footnotes.json`；`sources.md` 与 `review/OurGoldbachProofs-wiki-审阅稿.md` 由脚本生成，`site/dist/` 由构建生成。**不要手改这些生成物**，改源文件后运行生成链。
+
+```bash
+# 0) 如为新克隆，先安装依赖
+cd site && npm ci && cd ..
+
+# 1) 修改 content/pages/<slug>.md（正文不要写一级标题 #；互链用 x.md 或 x.md#锚点）
+#    正文脚注写 [^alias]，不要手写 [^alias]: 定义；在页面需要的位置放 <!-- FOOTNOTES: alias1, alias2 --> 标记。
+#    新增/修改脚注：编辑 research/footnotes.json（值形如 "[^alias]: 文本. <url>"）。
+
+# 2) 同步页面脚注（展开标记、重写已有定义、补齐缺失定义）
+python3 research/apply_footnotes.py
+
+# 3) 若参考条目有增删，重建 sources.md（全部脚注按组生成）
+python3 research/build_sources_page.py
+
+# 4) 重建线性审阅稿
+python3 research/build_review.py
+
+# 5) 重建站点并跑完整校验（输出会更新 site/dist/）
+cd site && npm run test:content
+```
+
+提交前请确认：
+
+- `npm run test:content` 通过：build 无警告、check 通过、smoke 全部通过。
+- 生成链是幂等的：再次运行第 2–4 步不应产生新的改动；`site/dist/` 已随内容更新。
+- 若新增/删除页面：同步更新 `site/site.config.json` 的 `expectedPages`、导航与 `research/build_review.py` 的页面顺序；并检查 `site/placeholder-pages/` 是否仍可独立回归。
+- 改动互链或标题时，检查锚点是否仍有效（`npm run check` 会报错）。
+
+### 关于 front matter
+
+每个页面开头：
+
+```yaml
+---
+title: 页面标题
+slug: 与文件名一致
+nav: 导航短标签
+order: 1-8
+summary: 一句话摘要（用于 meta description 与搜索）
+---
+```
+
+完整语法（infobox、callout、表格筛选、脚注渲染、原始 HTML、链接规则）见 [site/README.md](site/README.md)。不要使用 LaTeX `$...$` 语法（渲染器不解析），公式请用行内代码或文字。
+
+### 关于脚注与参考条目
+
+- 同一 alias 可跨页复用；每个页面的定义由 `apply_footnotes.py` 按 `footnotes.json` 写入。
+- 页面末尾的 `<!-- FOOTNOTES: ... -->` 标记会被脚本替换为定义；新增 alias 时把它加入该标记。
+- `sources.md` 由 `build_sources_page.py` 按固定分组生成，新增条目需同时在 `footnotes.json` 与分组中登记。
+- 修改脚注内容后请重跑生成链，否则 CI 会因生成物不一致而失败。
+
+## 4. 站点与脚本改动流程
+
+- 引擎说明见 [site/README.md](site/README.md)；修改 `site/scripts/`、`site/assets/` 后运行 `cd site && npm run test:content`，并额外跑 `npm run test` 验证占位页隔离构建。
+- 修改生成脚本（`research/*.py`）后，必须重跑生成链并确认幂等；若改变了审阅稿结构，请同步更新 `research/build_review.py` 中的检查说明。
+- 站点必须保持：离线可用、无外部请求、8 页齐全、`npm run check` 零警告、smoke 全通过。
+
+## 5. PR 检查清单
+
+- [ ] 事实类改动附原始 URL、访问日期、原文依据与来源层级。
+- [ ] 没有把候选/D 级线索、自评、条件结论或手稿写成已核实事实。
+- [ ] 名称与合并口径与 `content/pages/naming.md` 一致（前身为 MYGO 与 Our Proof；更正记录保留）。
+- [ ] 已运行生成链（脚注 → sources → review）并检查生成物已纳入提交。
+- [ ] `cd site && npm run test:content` 通过；引擎改动另跑 `npm run test`。
+- [ ] 未提交 `node_modules/`、`dist-test/`、`__pycache__/`、密钥或个人敏感信息。
+- [ ] 单个 PR 聚焦一个主题；提交信息能说明“改了什么、依据是什么”。
+
+## 6. 审核与合并
+
+- 维护者会核对来源、证据层级与测试结果；必要时在 PR 中请求补充材料。
+- 涉及事实口径、名称沿革、组织关系或争议性表述的改动，需在 Issue 中形成一致意见后再合并。
+- 合并后 CI 会重新运行生成链并校验生成物一致性、链接/锚点与交互测试。
+- 重要修订会在页面的“更正记录”或 `research/context.md` 的修订说明中留痕；请勿删除历史更正记录。
+
+## 7. 行为规范
+
+- 对事不对人，以证据与可核查来源讨论；不进行人身攻击、骚扰、歧视或泄露他人隐私。
+- 不冒充组织、负责人、研究者或平台官方；不伪造来源、截图、CI 结果或署名。
+- 尊重许可与署名：引用第三方内容时保留出处与许可，不把他人成果写成自己的。
+- 维护者有权编辑、延迟或拒绝不符合上述规则的贡献，并可在必要时隐藏不当内容。
+
+## 8. 许可与署名
+
+- 文字与数据整理：CC BY 4.0（[LICENSE](LICENSE)），署名 yukitakasama（DSH 智能体协助编写）。
+- 代码：MIT（[LICENSE-CODE](LICENSE-CODE)），© 2026 yukitakasama。
+- 第三方截图、引文与依赖保留各自许可：见 [NOTICE](NOTICE) 与 `site/package-lock.json`。
+- 信源仓库 *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry*：CC BY 4.0（数据与文档）、MIT（脚本），署名 yukitakasama，<https://github.com/yukitakasama/goldbach-sources>。
+
+## 9. 提交信息与分支
+
+- 建议小步提交，信息以中文或英文说明“改了什么 + 依据”，例如：`naming: 记录 2026-12-17 前身构成更正（据项目方说明）`。
+- 可直接在 fork 上建分支发 PR；不需要改历史提交。维护者可能 squash 合并。
+- 若使用 AI 助手生成改动，请在 PR 描述中说明，并自行核对来源、原文与测试结果。

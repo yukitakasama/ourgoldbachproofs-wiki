@@ -1,0 +1,26 @@
+{
+  "siteTitle": "OurGoldbachProofs Wiki",
+  "lang": "zh-CN",
+  "snapshotDate": "2026-12-16",
+  "snapshotLabel": "资料截至 2026-12-16 快照",
+  "pageNote": "资料截至 2026-12-16 快照；动态信息（如组织、仓库与平台状态）均以该日期为准。",
+  "pagesDir": "../content/pages",
+  "placeholderDir": "placeholder-pages",
+  "contentAssetsDir": "../content/assets",
+  "staticDir": "static",
+  "outDir": "dist",
+  "expectedPages": ["index", "history", "organization", "repositories", "results", "publishing", "naming", "sources"],
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "yukitakasama（DSH 智能体协助编写）",
+    "_attributionNote": "wiki 自身署名（2026-12-17 公开发布时改为 yukitakasama（DSH 智能体协助编写））；信源仓库署名独立保存在 source.name（yukitakasama），不随此字段变化。"
+  },
+  "source": {
+    "name": "yukitakasama",
+    "work": "Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry",
+    "url": "https://github.com/yukitakasama/goldbach-sources",
+    "license": "CC BY 4.0"
+  },
+  "footerDisclaimer": "本站为独立编写的百科资料，非 OurGoldbachProofs 官方站点。"
+}

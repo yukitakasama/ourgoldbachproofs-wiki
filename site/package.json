@@ -1,0 +1,26 @@
+{
+  "name": "ourgoldbachproofs-wiki-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static offline wiki for OurGoldbachProofs (build source + generated dist/)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:placeholder": "node scripts/build.mjs --placeholder",
+    "check": "node scripts/check.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "test": "node scripts/build.mjs --placeholder --out dist-test && node scripts/check.mjs --dist dist-test && node scripts/smoke.mjs --dist dist-test",
+    "test:content": "node scripts/build.mjs && node scripts/check.mjs && node scripts/smoke.mjs",
+    "serve": "python3 -m http.server 8080 --directory dist"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "markdown-it": "^14.1.0",
+    "markdown-it-container": "^4.0.0",
+    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-task-lists": "^2.1.1"
+  },
+  "devDependencies": {
+    "jsdom": "^26.0.0"
+  }
+}

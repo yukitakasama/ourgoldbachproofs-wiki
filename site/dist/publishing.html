@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>发布与归档实践 · OurGoldbachProofs Wiki</title>
+  <meta name="description" content="OurGoldbachProofs 的仓库规范、README 证据链、论文署名惯例、Zenodo 归档与 goldbach-harvest 工具。">
+  <meta name="generator" content="OurGoldbachProofs Wiki static builder">
+  <script>(function(){try{var t=localStorage.getItem("ogp-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-publishing">
+<a class="skip-link" href="#main-content">跳到正文</a>
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="打开导航菜单"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="brand" href="index.html" aria-label="OurGoldbachProofs Wiki 首页">
+      <span class="brand-mark" aria-hidden="true">GB</span>
+      <span class="brand-text">OurGoldbachProofs <span class="brand-wiki">Wiki</span></span>
+    </a>
+    <div class="search" id="search" role="search">
+      <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16.2 16.2 4 4"/></svg></span>
+      <input type="search" id="search-input" class="search-input" placeholder="搜索本站条目…" aria-label="搜索本站" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      <div class="search-panel" id="search-panel" hidden>
+        <div class="search-status" id="search-status" aria-live="polite"></div>
+        <div class="search-results" id="search-results" role="listbox" aria-label="搜索结果"></div>
+        <div class="search-hint">↑↓ 选择 · Enter 打开 · Esc 关闭 · 支持多个关键词（空格分隔）</div>
+      </div>
+    </div>
+    <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="切换深色/浅色主题" title="切换深色/浅色主题"><svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.1M12 19.3v2.1M4.4 4.4l1.5 1.5M18.1 18.1l1.5 1.5M2.6 12h2.1M19.3 12h2.1M4.4 19.6l1.5-1.5M18.1 5.9l1.5-1.5"/></svg><svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.3 14.6A8.5 8.5 0 0 1 9.4 3.7a8.5 8.5 0 1 0 10.9 10.9Z"/></svg></button>
+  </div>
+</header>
+<button type="button" class="nav-overlay" id="nav-overlay" tabindex="-1" aria-hidden="true" aria-label="关闭导航菜单"></button>
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="站点导航">
+  <div class="sidebar-head">
+    <span class="sidebar-title">站点导航</span>
+    <button type="button" class="icon-btn sidebar-close" id="nav-close" aria-label="关闭导航菜单">×</button>
+  </div>
+  <nav class="sidebar-nav" aria-label="页面列表">
+    <ol class="nav-list">
+<li><a href="index.html"><span class="nav-num" aria-hidden="true">01</span><span class="nav-label">首页</span></a></li>
+<li><a href="history.html"><span class="nav-num" aria-hidden="true">02</span><span class="nav-label">历史</span></a></li>
+<li><a href="organization.html"><span class="nav-num" aria-hidden="true">03</span><span class="nav-label">组织</span></a></li>
+<li><a href="repositories.html"><span class="nav-num" aria-hidden="true">04</span><span class="nav-label">仓库</span></a></li>
+<li><a href="results.html"><span class="nav-num" aria-hidden="true">05</span><span class="nav-label">成果</span></a></li>
+<li><a href="publishing.html" class="is-active" aria-current="page"><span class="nav-num" aria-hidden="true">06</span><span class="nav-label">发布与归档</span></a></li>
+<li><a href="naming.html"><span class="nav-num" aria-hidden="true">07</span><span class="nav-label">名称</span></a></li>
+<li><a href="sources.html"><span class="nav-num" aria-hidden="true">08</span><span class="nav-label">信源</span></a></li>
+    </ol>
+  </nav>
+  <div class="sidebar-info">
+    <p class="sidebar-snapshot">资料截至 2026-12-16 快照</p>
+    <p>共 8 个条目 · 离线可读</p>
+    <p>内容许可：<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
+  </div>
+</aside>
+  <main class="main" id="main-content" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="index.html">首页</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">发布与归档实践</span></nav>
+    <article class="article">
+      <header class="page-header">
+        <div class="page-kicker">百科条目 · 第 6 篇 / 共 8 篇</div>
+        <h1 class="page-title">发布与归档实践</h1>
+        <div class="page-meta"><span>资料截至 2026-12-16 快照</span><span class="meta-dot" aria-hidden="true">·</span><span>全文约 3,055 字</span><span class="meta-dot" aria-hidden="true">·</span><span>参考资料 21 条</span></div>
+      </header>
+      <details class="toc-inline" id="toc-inline">
+        <summary>本文目录</summary>
+        <nav aria-label="本文目录（折叠）"><ol class="toc-list">
+<li class="toc-item toc-l2"><a href="#仓库规范-math-repository-standard">仓库规范：math-repository-standard</a></li>
+<li class="toc-item toc-l2"><a href="#readme-与证据链的常见写法">README 与证据链的常见写法</a></li>
+<li class="toc-item toc-l2"><a href="#zenodo-归档">Zenodo 归档</a></li>
+<li class="toc-item toc-l2"><a href="#论文署名惯例">论文署名惯例</a></li>
+<li class="toc-item toc-l2"><a href="#goldbach-harvest-让其他仓库复用已核验模块">goldbach-harvest：让其他仓库复用已核验模块</a></li>
+<li class="toc-item toc-l2"><a href="#观察与局限">观察与局限</a></li>
+<li class="toc-item toc-l2"><a href="#references">参考资料</a></li>
+</ol></nav>
+      </details>
+      <div class="content" id="content">
+<p>OurGoldbachProofs 的公开材料里，除数学成果外，还有一套围绕“如何发布可核查的成果”的做法：一份仓库规范、一套 README/CI/公理审计的写法、五个 Zenodo 软件归档（信源库收录其中四个），以及一个把已核验模块导入用户仓库的工具。本页把这些分散在各仓库中的规则与实践整理到一起，并区分“规范文本的要求”与“实际仓库的落实情况”。</p>
+<h2 id="仓库规范-math-repository-standard">仓库规范：math-repository-standard<a class="header-anchor" href="#仓库规范-math-repository-standard" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p><code>math-repository-standard</code> 是组织的成果仓库规范，附一个 Codex skill（<code>skills/math-repository-standard/SKILL.md</code> 与 <code>assets/README.template.md</code>）。其 README 对每个数学成果仓库提出四项发布验收标准：<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>验收项</th>
+<th>要求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 仓库标识</td>
+<td>标题、About、Topics 明确，使仓库可被检索与识别。</td>
+</tr>
+<tr>
+<td>2. README 内容</td>
+<td>写明核心结论、假设、数学改进、核验状态、定理与手稿入口、证明路线、复现命令与来源。</td>
+</tr>
+<tr>
+<td>3. 核验与贡献记录</td>
+<td>用可查的提交、任务、CI、公理审计支持声明；列出关键贡献者与事件，时间精确到分钟并带时区。</td>
+</tr>
+<tr>
+<td>4. 论文与归档</td>
+<td><strong>新生成论文的作者栏统一为 OurGoldbachProofs</strong>；个人贡献在致谢与 README 中记录；公开归档链接对应实际版本。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>规范中的示例仓库是 <code>Goldbach-Proofs/binary-goldbach-chowla</code>，属于 Goldbach-Proofs 组织，<strong>不是 OurGoldbachProofs 的仓库</strong>；其 Zenodo 归档 10.5281/zenodo.24971842 同样不是本组织的归档。<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup></p>
+<p>规范文本本身未声明许可证，也未署名个人贡献者；本 wiki 未核查该仓库内模板文件与 README 是否逐字一致。</p>
+<h2 id="readme-与证据链的常见写法">README 与证据链的常见写法<a class="header-anchor" href="#readme-与证据链的常见写法" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p>从 24 个仓库的 README 与元数据可以归纳出几种反复出现的做法：</p>
+<ul>
+<li><strong>上游来源与合入时间。</strong> 来自 Goldbach Proofs 主平台任务的仓库，通常给出上游仓库、任务编号、PR 编号与合入时间（精确到秒，带时区）。例如 <code>erdos-p953</code> 记录 PR #10137 于 2026-12-12 15:54（北京时间）合入；<code>fi-prime-plus-p6</code> 记录 PR #10896 于 2026-12-14 09:41:05（北京时间）首次合入。<sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup><sup class="footnote-ref"><a href="#fn4" id="fnref4">[4]</a></sup></li>
+<li><strong>独立 CI 与公理审计。</strong> 常见组合是 <code>Audit.lean</code> + <code>#print axioms</code> + 独立 GitHub Actions 运行编号，并明确“只接受 <code>propext</code>、<code>Classical.choice</code>、<code>Quot.sound</code> 三条标准公理”。<code>erdos-p953</code> 的审计覆盖主定理与 11 个支撑声明，12 项公理列表均为标准三公理、无 <code>sorryAx</code>；<code>integer-skolem-lean</code> 的 <code>check.py</code> 输出“PASS: 47 declarations”；<code>char2-twin-primes-goldbach</code> 记录 19,268 项构建任务、0 错误 0 警告 0 sorry。<sup class="footnote-ref"><a href="#fn3" id="fnref3:1">[3:1]</a></sup><sup class="footnote-ref"><a href="#fn5" id="fnref5">[5]</a></sup><sup class="footnote-ref"><a href="#fn6" id="fnref6">[6]</a></sup></li>
+<li><strong>明确写出边界。</strong> 较好的例子是 <code>fi-prime-plus-p6</code> 直接写“没有推出强哥德巴赫猜想”，<code>erdos-p953</code> 只主张下界，<code>thomas-fermi-choquard-uniqueness</code> 只主张唯一性；<code>abelian-surface-uniform-torsion</code> 与 <code>fq-char3-exp-two-point-chowla</code> 则分别用“7 题开放、根构建只是条件装配”与“7 项解析输入”说明 Lean 覆盖范围。<sup class="footnote-ref"><a href="#fn4" id="fnref4:1">[4:1]</a></sup><sup class="footnote-ref"><a href="#fn3" id="fnref3:2">[3:2]</a></sup><sup class="footnote-ref"><a href="#fn7" id="fnref7">[7]</a></sup><sup class="footnote-ref"><a href="#fn8" id="fnref8">[8]</a></sup><sup class="footnote-ref"><a href="#fn9" id="fnref9">[9]</a></sup></li>
+<li><strong>优先权措辞。</strong> 多数 README 把“首次”限定为“上游任务首次验收”或“项目首次”，并注明全球优先权未确认或不主张全球首证；Kellner 与 integer-skolem 两仓还主动列出更早的公开工作。<sup class="footnote-ref"><a href="#fn10" id="fnref10">[10]</a></sup><sup class="footnote-ref"><a href="#fn5" id="fnref5:1">[5:1]</a></sup></li>
+<li><strong>项目方自评。</strong> 一些 README 或 <code>anon-manuscript</code> 附有“数学影响力自评”“量级评分”等表格，并注明“作者判断、仅供选题参考”。这些不是同行评议结论，本 wiki 不将其当作独立评价。<sup class="footnote-ref"><a href="#fn11" id="fnref11">[11]</a></sup></li>
+</ul>
+<h2 id="zenodo-归档">Zenodo 归档<a class="header-anchor" href="#zenodo-归档" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p>截至 2026-12-16，DataCite 上 creator（nameType: Organizational）为 OurGoldbachProofs 的软件归档共有 <strong>5 项、10 条 DOI 记录</strong>，每项各有两条成对 DOI，均标为 v1.0.0、资源类型 Software、许可 Apache-2.0；DataCite 只用 <code>HasVersion</code>/<code>IsVersionOf</code> 互指、没有单独的 concept DOI 字段，本 wiki 按 Zenodo 惯例把较小号称为“概念 DOI”、较大号称为“版本 DOI”。<sup class="footnote-ref"><a href="#fn12" id="fnref12">[12]</a></sup> 2026-12-16 信源注册表在同号段（<code>zenodo-2515*</code> 与 <code>zenodo-2518*</code>）收录了其中 4 项（8 条）；第 5 项 <code>Number Theory Tools and Formal Reductions</code>（<code>25158371</code>/<code>25158372</code>，2026-12-13 发布，对应 <code>anon-manuscript</code> v1.0.0）未被信源库收录，由本 wiki 在编制时通过 DataCite 补充核对。<sup class="footnote-ref"><a href="#fn13" id="fnref13">[13]</a></sup><sup class="footnote-ref"><a href="#fn14" id="fnref14">[14]</a></sup></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>成果</th>
+<th>归档标题（原始标题）</th>
+<th>概念 DOI</th>
+<th>版本 DOI</th>
+<th>发布日期</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gaussian-five-prime-squares</code></td>
+<td>Five squares of odd Gaussian primes: a Lean 4 formalization</td>
+<td><a href="https://doi.org/10.5281/zenodo.25156354" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25156354</a></td>
+<td><a href="https://doi.org/10.5281/zenodo.25156355" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25156355</a></td>
+<td>2026-12-13</td>
+</tr>
+<tr>
+<td><code>anon-manuscript</code></td>
+<td>Number Theory Tools and Formal Reductions</td>
+<td><a href="https://doi.org/10.5281/zenodo.25158371" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25158371</a></td>
+<td><a href="https://doi.org/10.5281/zenodo.25158372" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25158372</a></td>
+<td>2026-12-13</td>
+</tr>
+<tr>
+<td><code>oeis-a179967</code></td>
+<td>Permutations with large adjacent differences (OEIS A179967) in Lean 4</td>
+<td><a href="https://doi.org/10.5281/zenodo.25181630" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25181630</a></td>
+<td><a href="https://doi.org/10.5281/zenodo.25181631" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25181631</a></td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td><code>integer-skolem-lean</code></td>
+<td>The integer Skolem problem and effective zero sets of linear recurrences in Lean 4</td>
+<td><a href="https://doi.org/10.5281/zenodo.25181671" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25181671</a></td>
+<td><a href="https://doi.org/10.5281/zenodo.25181672" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25181672</a></td>
+<td>2026-12-14</td>
+</tr>
+<tr>
+<td><code>kellner-bernoulli-denominators</code></td>
+<td>Kellner's Bernoulli polynomial denominator conjecture (OEIS A195441) in Lean 4</td>
+<td><a href="https://doi.org/10.5281/zenodo.25181723" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25181723</a></td>
+<td><a href="https://doi.org/10.5281/zenodo.25181724" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25181724</a></td>
+<td>2026-12-14</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>查阅这些记录时要注意：</p>
+<ul>
+<li><strong>已核实 5 项成果被归档。</strong> 其余 19 个仓库没有本组织名下的 Zenodo 记录；不能把“有 README/CI”与“已归档”混为一谈。信源库只收录了其中 4 项，引用 <code>anon-manuscript</code> 归档时须注明其来自 DataCite 补充核对。</li>
+<li><strong>信源库同号段的另外 4 条不属于本组织。</strong> <code>25154771/25154772</code> 的 creator 是 lXiaoSel1（Granville 的 smooth numbers 问题），<code>25184003</code> 的 creator 是 Du, Changlong（特征二孪生素数/强 Goldbach，与 <code>char2-twin-primes-goldbach</code> 主题相关但为个人发布），<code>25186663</code> 的 creator 是 Li, Nero Ziyu 与 Shen, Zihao（The global 1+2 Goldbach conjecture，v2）。它们与 OurGoldbachProofs 的归档是不同作者的记录。<sup class="footnote-ref"><a href="#fn12" id="fnref12:1">[12:1]</a></sup><sup class="footnote-ref"><a href="#fn6" id="fnref6:1">[6:1]</a></sup><sup class="footnote-ref"><a href="#fn15" id="fnref15">[15]</a></sup></li>
+<li><strong>版本含义。</strong> 注册表标题带“（v1.0.0）”；DataCite 描述说明 Gaussian 的结果是“实部奇、虚部被 4 整除的充要条件，无范数阈值”，A179967 是“n&gt;5 的闭式与 n≥0 的生成函数”，Skolem 是“零点存在判定与完整零集”，Kellner 是“九个正整数解”。<code>Number Theory Tools and Formal Reductions</code> 是 <code>anon-manuscript</code> 的合集归档，DataCite 描述称其收录 20 个研究项目的手稿、推导笔记、Lean 4 源码与验证脚本，并明确“Some proofs are partial or conditional”。这些描述与仓库 README 的限定大体一致；本 wiki 未另行核对 DataCite 的全文字段。<sup class="footnote-ref"><a href="#fn13" id="fnref13:1">[13:1]</a></sup></li>
+<li><strong>integer-skolem 归档只含整数版。</strong> 该仓当前主分支还覆盖代数输入与受限正性，这些不在 Zenodo v1.0.0 中。<sup class="footnote-ref"><a href="#fn5" id="fnref5:2">[5:2]</a></sup></li>
+</ul>
+<h2 id="论文署名惯例">论文署名惯例<a class="header-anchor" href="#论文署名惯例" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p>规范要求“新生成论文的作者栏统一为 OurGoldbachProofs”，个人贡献写在致谢与 README。实际可见的公开文本中：</p>
+<ul>
+<li><code>erdos-p953</code> 的引用格式写为 “ProofMesh contributors. Erdős Problem 953: … archive-2026-12-12, commit 34249b7. Maintained by OurGoldbachProofs.”，把 ProofMesh 参与者列为工作贡献者、OurGoldbachProofs 列为维护方。<sup class="footnote-ref"><a href="#fn3" id="fnref3:3">[3:3]</a></sup></li>
+<li><code>Our-Proof-Nero</code> 则以个人名义署名 “Ziyu Neroli, Our Proof &amp; Department of Mathematics, Imperial College London”，属于以 Our Proof 署名的个人合集，不是组织统一署名的论文；项目方 2026-12-17 说明将 Our Proof 列为 OurGoldbachProofs 的前身组织之一，但合并文件未公开，本 wiki 不据此判断该仓库与平台当前的隶属关系。<sup class="footnote-ref"><a href="#fn15" id="fnref15:1">[15:1]</a></sup><sup class="footnote-ref"><a href="#fn16" id="fnref16">[16]</a></sup></li>
+<li><code>char2-twin-primes-goldbach</code> 的主体代码版权署名为 Changlong Du（@429349613），README 记录其完成提取、验证与发布；这是上游个人工作的整理与发布，不能仅凭组织仓库就写成“组织原创”。<sup class="footnote-ref"><a href="#fn6" id="fnref6:2">[6:2]</a></sup></li>
+<li><code>general-skolem-decidability</code>、<code>fouvry-iwaniec-bv-and-artin</code>、<code>non-cm-elliptic-artin</code> 等手稿 README 的作者栏为 “Anon.”；本 wiki 未在信源注册表中找到对应的正式发表记录。<sup class="footnote-ref"><a href="#fn17" id="fnref17">[17]</a></sup><sup class="footnote-ref"><a href="#fn18" id="fnref18">[18]</a></sup><sup class="footnote-ref"><a href="#fn19" id="fnref19">[19]</a></sup></li>
+</ul>
+<h2 id="goldbach-harvest-让其他仓库复用已核验模块">goldbach-harvest：让其他仓库复用已核验模块<a class="header-anchor" href="#goldbach-harvest-让其他仓库复用已核验模块" aria-label="本节链接" title="链接到本节">#</a></h2>
+<p><code>goldbach-harvest</code> 是 2026-12-16 上线的工具仓库，About 为 “Harvest CI-verified Goldbach proof modules into your repository”。它面向外部任务发布方：<sup class="footnote-ref"><a href="#fn20" id="fnref20">[20]</a></sup></p>
+<ul>
+<li><strong>做什么。</strong> 从 <code>CGandGameEngineLearner/goldbach-proofs</code> 自动导入经平台 CI 验证的 Goldbach 证明模块到用户自己的 Lean 仓库；来源可以是任务 URL、任务编号、route 或平台 API 的任务索引。</li>
+<li><strong>怎么做。</strong> 配置 <code>harvest.toml</code>；用定时 GitHub Actions 检查上游 main；只挑选已证明、经平台 CI 验证、传递导入闭包完整的任务；以<strong>逐字节不变</strong>的 PR 提交，并保留每个任务原始 Git 作者。</li>
+<li><strong>安全性设计。</strong> 默认不覆盖内容不同的文件、不重复打开已有 PR、支持 <code>--dry-run</code>，在隔离的临时 git worktree 中发布；仅依赖 Python 3.11+ 标准库；提供可复用工作流 <code>harvest-reusable.yml@v0.2.0</code>。</li>
+<li><strong>发布节奏。</strong> 2026-12-16 晚间连续出现四个版本：v0.1.0（20:43）、v0.1.1（21:59）、v0.1.2（22:23）、v0.2.0（22:51），均为北京时间，见组织公开事件流。<sup class="footnote-ref"><a href="#fn21" id="fnref21">[21]</a></sup></li>
+<li><strong>边界。</strong> 它是工程工具，不是数学证明；README 未列测试结果、安全审计或机构背书。运行依赖上游仓库与平台索引；默认配置 <code>require_verified_index=false</code>。README 的示例来源之一是 <code>Visio-Vanitas/buchstab-switching</code>。</li>
+</ul>
+<h2 id="观察与局限">观察与局限<a class="header-anchor" href="#观察与局限" aria-label="本节链接" title="链接到本节">#</a></h2>
+<ol>
+<li><strong>规范是自我约束文本。</strong> 四项验收标准没有对应的公开合规检查；本 wiki 只能确认多个仓库在 README 中采用了其中的写法（来源、CI、公理审计、边界声明），不能确认每个仓库都满足全部四项。</li>
+<li><strong>归档范围有限。</strong> 5 项成果有本组织 Zenodo 记录（其中 1 项由 DataCite 补充核对），其余 19 个仓库没有；且归档与仓库状态会随版本更新，引用时应写清版本与 DOI。</li>
+<li><strong>许可与元数据不统一。</strong> 仓库规范本身未声明许可证；多个仓库的 GitHub API 许可字段与 README 声明不一致（见<a href="repositories.html">仓库</a>表注）。归档记录标注 Apache-2.0，并不意味着所有仓库代码都可按同一许可复用。</li>
+<li><strong>未见同行评议流程。</strong> 截至快照，24 个仓库的 README 中没有经独立期刊或会议同行评议的记录；多处明确写“未经同行评议”。引用的可靠性应结合具体仓库的 Lean 审计、手稿状态与外部对照判断，见<a href="results.html">成果与核验状态</a>。</li>
+</ol>
+<hr class="footnotes-sep">
+<section class="footnotes" aria-label="参考资料">
+<h2 class="footnotes-title" id="references">参考资料<a class="header-anchor" href="#references" aria-label="本节链接" title="链接到本节">#</a></h2>
+<ol class="footnotes-list">
+<li id="fn1" class="footnote-item"><p>OurGoldbachProofs/math-repository-standard. 信源记录 <code>repo-ourgoldbachproofs-math-repository-standard</code>（B 级 · api 核验 · 记录日期 2026-12-12）. <a href="https://github.com/OurGoldbachProofs/math-repository-standard" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/math-repository-standard</a> <a href="#fnref1" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn2" class="footnote-item"><p>Goldbach-Proofs/binary-goldbach-chowla. 信源记录 <code>repo-goldbach-proofs-binary-goldbach-chowla</code>（B 级 · api 核验 · 记录日期 2026-12-08）. <a href="https://github.com/Goldbach-Proofs/binary-goldbach-chowla" target="_blank" rel="noopener noreferrer">https://github.com/Goldbach-Proofs/binary-goldbach-chowla</a> <a href="#fnref2" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn3" class="footnote-item"><p>OurGoldbachProofs/erdos-p953. 信源记录 <code>repo-ourgoldbachproofs-erdos-p953</code>（B 级 · api 核验 · 记录日期 2026-12-12）. <a href="https://github.com/OurGoldbachProofs/erdos-p953" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/erdos-p953</a> <a href="#fnref3" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn4" class="footnote-item"><p>OurGoldbachProofs/fi-prime-plus-p6. 信源记录 <code>repo-ourgoldbachproofs-fi-prime-plus-p6</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/fi-prime-plus-p6" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/fi-prime-plus-p6</a> <a href="#fnref4" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn5" class="footnote-item"><p>OurGoldbachProofs/integer-skolem-lean. 信源记录 <code>repo-ourgoldbachproofs-integer-skolem-lean</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/integer-skolem-lean" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/integer-skolem-lean</a> <a href="#fnref5" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn6" class="footnote-item"><p>OurGoldbachProofs/char2-twin-primes-goldbach. 信源记录 <code>repo-ourgoldbachproofs-char2-twin-primes-goldbach</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach</a> <a href="#fnref6" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn7" class="footnote-item"><p>OurGoldbachProofs/thomas-fermi-choquard-uniqueness. 信源记录 <code>repo-ourgoldbachproofs-thomas-fermi-choquard-uniqueness</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness</a> <a href="#fnref7" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn8" class="footnote-item"><p>OurGoldbachProofs/abelian-surface-uniform-torsion. 信源记录 <code>repo-ourgoldbachproofs-abelian-surface-uniform-torsion</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/abelian-surface-uniform-torsion</a> <a href="#fnref8" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn9" class="footnote-item"><p>OurGoldbachProofs/fq-char3-exp-two-point-chowla. 信源记录 <code>repo-ourgoldbachproofs-fq-char3-exp-two-point-chowla</code>（B 级 · api 核验 · 记录日期 2026-12-15）. <a href="https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/fq-char3-exp-two-point-chowla</a> <a href="#fnref9" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn10" class="footnote-item"><p>OurGoldbachProofs/kellner-bernoulli-denominators. 信源记录 <code>repo-ourgoldbachproofs-kellner-bernoulli-denominators</code>（B 级 · api 核验 · 记录日期 2026-12-14）. <a href="https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators</a> <a href="#fnref10" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn11" class="footnote-item"><p>OurGoldbachProofs/anon-manuscript. 信源记录 <code>repo-ourgoldbachproofs-anon-manuscript</code>（B 级 · api 核验 · 记录日期 2026-12-12）. <a href="https://github.com/OurGoldbachProofs/anon-manuscript" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/anon-manuscript</a> <a href="#fnref11" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn12" class="footnote-item"><p>Zenodo/DataCite API 记录，2026-12-16 抓取；DataCite 查到 creator 为 OurGoldbachProofs 的 5 项软件归档（10 条 DOI），registry 收录其中 4 项（8 条）；<code>25158371</code>/<code>25158372</code> 为编制时补充核对. <a href="#fnref12" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn13" class="footnote-item"><p>Number Theory Tools and Formal Reductions（v1.0.0，概念 DOI）. DataCite 记录 <code>zenodo-25158371</code>（B 级 · api 核验 · 记录日期 2026-12-13；信源库未收录，编制时补充核对，对应 anon-manuscript v1.0.0）. <a href="https://doi.org/10.5281/zenodo.25158371" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.25158371</a> <a href="#fnref13" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn14" class="footnote-item"><p>Number Theory Tools and Formal Reductions（v1.0.0，版本 DOI）. DataCite 记录 <code>zenodo-25158372</code>（B 级 · api 核验 · 记录日期 2026-12-13；信源库未收录，编制时补充核对，对应 anon-manuscript v1.0.0）. <a href="https://doi.org/10.5281/zenodo.25158372" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.25158372</a> <a href="#fnref14" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn15" class="footnote-item"><p>OurGoldbachProofs/Our-Proof-Nero. 信源记录 <code>repo-ourgoldbachproofs-our-proof-nero</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/Our-Proof-Nero" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/Our-Proof-Nero</a> <a href="#fnref15" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn16" class="footnote-item"><p>项目方说明，2026-12-17（由委托方转述；口述材料）：OurGoldbachProofs 的前身是 MYGO（Million Youth Goldbach Organization）与 Our Proof 两个组织，二者合并为现在的 OurGoldbachProofs；MYGO 最初发起并主导“数千 Agent 合作攀登证明强哥德巴赫猜想”项目，Our Proof 以 <a href="http://our-proof.com/goldbach" target="_blank" rel="noopener noreferrer">our-proof.com/goldbach</a> 为平台（委托方原文写作“ourproofs”，本 wiki 按公开项目 Our Proof 记录）。委托方在同日早些时候曾转述为“MYGO 与海外 OurGoldbachProofs 团体合并”，随后更正为上述表述；本 wiki 采用更正后的版本。该说明为委托方转述的口述材料，未附合并公告、协议、日期、成员名单或合并后正式名称文件，本 wiki 将其标为“项目方说明”并与公开材料分开呈现. <a href="#fnref16" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn17" class="footnote-item"><p>OurGoldbachProofs/general-skolem-decidability. 信源记录 <code>repo-ourgoldbachproofs-general-skolem-decidability</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/general-skolem-decidability" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/general-skolem-decidability</a> <a href="#fnref17" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn18" class="footnote-item"><p>OurGoldbachProofs/fouvry-iwaniec-bv-and-artin. 信源记录 <code>repo-ourgoldbachproofs-fouvry-iwaniec-bv-and-artin</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/fouvry-iwaniec-bv-and-artin</a> <a href="#fnref18" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn19" class="footnote-item"><p>OurGoldbachProofs/non-cm-elliptic-artin. 信源记录 <code>repo-ourgoldbachproofs-non-cm-elliptic-artin</code>（B 级 · api 核验 · 记录日期 2026-12-13）. <a href="https://github.com/OurGoldbachProofs/non-cm-elliptic-artin" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/non-cm-elliptic-artin</a> <a href="#fnref19" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn20" class="footnote-item"><p>OurGoldbachProofs/goldbach-harvest. 信源记录 <code>repo-ourgoldbachproofs-goldbach-harvest</code>（B 级 · api 核验 · 记录日期 2026-12-16）. <a href="https://github.com/OurGoldbachProofs/goldbach-harvest" target="_blank" rel="noopener noreferrer">https://github.com/OurGoldbachProofs/goldbach-harvest</a> <a href="#fnref20" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+<li id="fn21" class="footnote-item"><p>GitHub REST API，2026-12-16 抓取（部分 issue/PR 为 2026-12-17 凌晨）：组织资料、仓库清单、公开成员、组织公开事件（3 页共 300 条，覆盖 2026-12-13 09:19:53 至 2026-12-16 14:51:54 UTC；更早事件取不到）；组织、仓库、成员、事件 3 页及部分 issue/PR 的原始 JSON 存于本 wiki 项目 research/github-live/（另有部分接口响应未落盘）. <a href="https://api.github.com/orgs/OurGoldbachProofs" target="_blank" rel="noopener noreferrer">https://api.github.com/orgs/OurGoldbachProofs</a> <a href="#fnref21" class="footnote-backref" aria-label="返回正文" title="返回正文">↩︎</a></p>
+</li>
+</ol>
+</section>
+
+      </div>
+      <footer class="article-footer">
+        <p class="snapshot-note">资料截至 2026-12-16 快照；动态信息（如组织、仓库与平台状态）均以该日期为准。</p>
+      </footer>
+    </article>
+<nav class="pager" aria-label="上一篇与下一篇">
+  <a class="pager-link prev" href="results.html" rel="prev"><span class="pager-label">← 上一篇</span><span class="pager-title">成果与核验状态</span></a>
+  <a class="pager-link next" href="naming.html" rel="next"><span class="pager-label">下一篇 →</span><span class="pager-title">名称与关系</span></a>
+</nav>
+    <footer class="site-footer">
+  <p class="footer-license">除非另有说明，本站内容采用 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> 许可，署名 <strong>yukitakasama（DSH 智能体协助编写）</strong>。资料主要整理自 <a href="https://github.com/yukitakasama/goldbach-sources" target="_blank" rel="noopener noreferrer">Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry</a>（CC BY 4.0，署名 yukitakasama）。</p>
+  <p class="footer-disclaimer">本站为独立编写的百科资料，非 OurGoldbachProofs 官方站点。</p>
+  <p class="footer-snapshot">资料截至 2026-12-16 快照 · 本站为离线静态站点，保留署名与许可信息即可转载。</p>
+</footer>
+  </main>
+<aside class="toc-col" aria-label="本文目录">
+  <nav class="toc" id="toc">
+    <div class="toc-title">本文目录</div>
+<ol class="toc-list">
+<li class="toc-item toc-l2"><a href="#仓库规范-math-repository-standard">仓库规范：math-repository-standard</a></li>
+<li class="toc-item toc-l2"><a href="#readme-与证据链的常见写法">README 与证据链的常见写法</a></li>
+<li class="toc-item toc-l2"><a href="#zenodo-归档">Zenodo 归档</a></li>
+<li class="toc-item toc-l2"><a href="#论文署名惯例">论文署名惯例</a></li>
+<li class="toc-item toc-l2"><a href="#goldbach-harvest-让其他仓库复用已核验模块">goldbach-harvest：让其他仓库复用已核验模块</a></li>
+<li class="toc-item toc-l2"><a href="#观察与局限">观察与局限</a></li>
+<li class="toc-item toc-l2"><a href="#references">参考资料</a></li>
+</ol>
+    <a class="toc-top" href="#top">↑ 回到顶部</a>
+  </nav>
+</aside>
+</div>
+<button type="button" class="back-to-top" id="back-to-top" aria-label="回到顶部" title="回到顶部">↑</button>
+<script src="assets/search-index.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

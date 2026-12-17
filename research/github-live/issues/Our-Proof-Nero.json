@@ -1,0 +1,167 @@
+[
+  {
+    "url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/3",
+    "repository_url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero",
+    "labels_url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/3/labels{/name}",
+    "comments_url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/3/comments",
+    "events_url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/3/events",
+    "html_url": "https://github.com/OurGoldbachProofs/Our-Proof-Nero/pull/3",
+    "id": 7003488110,
+    "node_id": "PR_kwDOWRn9kM8AAAABWyG_mw",
+    "number": 3,
+    "title": "Fix Czipszer Lean build target and pin dependencies",
+    "user": {
+      "login": "WowQAQ",
+      "id": 39850088,
+      "node_id": "MDQ6VXNlcjM5ODUwMDg4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/39850088?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/WowQAQ",
+      "html_url": "https://github.com/WowQAQ",
+      "followers_url": "https://api.github.com/users/WowQAQ/followers",
+      "following_url": "https://api.github.com/users/WowQAQ/following{/other_user}",
+      "gists_url": "https://api.github.com/users/WowQAQ/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/WowQAQ/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/WowQAQ/subscriptions",
+      "organizations_url": "https://api.github.com/users/WowQAQ/orgs",
+      "repos_url": "https://api.github.com/users/WowQAQ/repos",
+      "events_url": "https://api.github.com/users/WowQAQ/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/WowQAQ/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-14T14:48:22Z",
+    "updated_at": "2026-12-14T14:48:22Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/pulls/3",
+      "html_url": "https://github.com/OurGoldbachProofs/Our-Proof-Nero/pull/3",
+      "diff_url": "https://github.com/OurGoldbachProofs/Our-Proof-Nero/pull/3.diff",
+      "patch_url": "https://github.com/OurGoldbachProofs/Our-Proof-Nero/pull/3.patch",
+      "merged_at": null
+    },
+    "body": "This PR makes the Czipszer Lean subproject buildable with a plain `lake build` and pins its dependency graph.\n\nChanges:\n- Add a `Czipszer` Lean library with roots `Base`, `Trim`, `Blow`, `Limit`, `Cert`, and `Main`.\n- Set `defaultTargets = [\"Czipszer\"]` so `lake build` builds all six modules.\n- Add the generated `lake-manifest.json`, pinning Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` and its transitive dependencies.\n\nValidation with Lean 4.36.0:\n- `lake build` completes successfully (18,262 jobs, exit 0).\n- `Main.lean` reports `Cz.bound`, `Cz.counterexamples`, and `Cz.asymptotic` depend only on `[propext, Classical.choice, Quot.sound]`.\n\nFixes #2.\n",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/3/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/3/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  {
+    "url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/2",
+    "repository_url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero",
+    "labels_url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/2/labels{/name}",
+    "comments_url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/2/comments",
+    "events_url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/2/events",
+    "html_url": "https://github.com/OurGoldbachProofs/Our-Proof-Nero/issues/2",
+    "id": 7003170866,
+    "node_id": "I_kwDOWRn9kM8AAAABoWvoMg",
+    "number": 2,
+    "title": "Czipszer Lean subproject has no Lake library target or lake-manifest.json",
+    "user": {
+      "login": "WowQAQ",
+      "id": 39850088,
+      "node_id": "MDQ6VXNlcjM5ODUwMDg4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/39850088?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/WowQAQ",
+      "html_url": "https://github.com/WowQAQ",
+      "followers_url": "https://api.github.com/users/WowQAQ/followers",
+      "following_url": "https://api.github.com/users/WowQAQ/following{/other_user}",
+      "gists_url": "https://api.github.com/users/WowQAQ/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/WowQAQ/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/WowQAQ/subscriptions",
+      "organizations_url": "https://api.github.com/users/WowQAQ/orgs",
+      "repos_url": "https://api.github.com/users/WowQAQ/repos",
+      "events_url": "https://api.github.com/users/WowQAQ/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/WowQAQ/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-14T14:33:58Z",
+    "updated_at": "2026-12-14T14:33:58Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "In the subproject `A counterexample to Czipszer's translation conjecture/Lean` at commit `ccef4a31264da7da5c36ccd1a1a7efdd298638c2`:\n\n- `lakefile.toml` only declares the `mathlib` requirement; it has no `lean_lib` target/default target, so `lake build` does not build the six Lean modules (`Base`, `Trim`, `Blow`, `Limit`, `Cert`, `Main`).\n- There is no `lake-manifest.json` in the subproject, so `lake update` is needed and transitive dependency revisions are not pinned by the repository.\n- The README's audit invocation uses Unix-shell `LEAN_PATH=\".:$LEAN_PATH\"` syntax; on Windows MSYS/Git Bash the separator/path form differs.\n\nThe actual verification entrypoint works: `audit.py Main` compiled all six modules and replayed all six through the kernel; the main declarations depend only on `[propext, Classical.choice, Quot.sound]`.\n\nSuggested improvements:\n\n1. Add a `lean_lib` (or default target) covering the six Lean modules.\n2. Commit `lake-manifest.json` or document the expected `lake update` step.\n3. Make the audit command cross-platform, or document the Windows/PowerShell equivalent.\n\nCross-reference: the full reproduction report is in Discussion #1.\n",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/2/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/OurGoldbachProofs/Our-Proof-Nero/issues/2/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  }
+]

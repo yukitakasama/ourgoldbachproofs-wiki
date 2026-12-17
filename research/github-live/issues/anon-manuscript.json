@@ -1,0 +1,89 @@
+[
+  {
+    "url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3",
+    "repository_url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript",
+    "labels_url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3/labels{/name}",
+    "comments_url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3/comments",
+    "events_url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3/events",
+    "html_url": "https://github.com/OurGoldbachProofs/anon-manuscript/issues/3",
+    "id": 7006002465,
+    "node_id": "I_kwDOWQ5qLM8AAAABoZcdIQ",
+    "number": 3,
+    "title": "CommunityTasks check.py fails: Audit.lean import collision (CI run 49242188396)",
+    "user": {
+      "login": "ElixirTradingSystem",
+      "id": 190297478,
+      "node_id": "U_kgDOC1e1hg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/190297478?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ElixirTradingSystem",
+      "html_url": "https://github.com/ElixirTradingSystem",
+      "followers_url": "https://api.github.com/users/ElixirTradingSystem/followers",
+      "following_url": "https://api.github.com/users/ElixirTradingSystem/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ElixirTradingSystem/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ElixirTradingSystem/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ElixirTradingSystem/subscriptions",
+      "organizations_url": "https://api.github.com/users/ElixirTradingSystem/orgs",
+      "repos_url": "https://api.github.com/users/ElixirTradingSystem/repos",
+      "events_url": "https://api.github.com/users/ElixirTradingSystem/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ElixirTradingSystem/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-14T16:40:23Z",
+    "updated_at": "2026-12-14T16:40:23Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "## 问题\n\nCommunityTasks 的独立验收脚本在 CI（workflow `eps-tasks.yml`，run [49242188396](https://github.com/OurGoldbachProofs/anon-manuscript/actions/runs/49242188396)，commit `1257027d`）中失败；`lake build` 成功后执行 `python3 check.py` 时 Lean 报错并退出 1：\n\n```text\nAudit.lean:1:0: error: import Conjectures.Erdos.EpsMrtMajorArc.P001 failed, environment already contains 'OAI.TwoPointCorrelations.FiniteLaw.weight' from Conjectures.Erdos.P1201\n```\n\n`check.py` 随后因 `lake env lean Audit.lean` 返回 1 而抛出 `CalledProcessError`，因此没有产生 `PASS: 17 declarations`。\n\n## 原因\n\n`Audit.lean` 一次性导入 17 个顶层模块，每个模块本身都能单独构建，但其中两个模块定义了同一个全局名称：\n\n- `Conjectures/Erdos/EpsMrtMajorArc/P001.lean`（2691 行）包含重复的 `namespace TwoPointCorrelations` 块；例如第 1963 行 `structure FiniteLaw`、第 1968 行 `namespace FiniteLaw`、第 1972/1975 行 `average`/`probability`。\n- `Conjectures/Erdos/P1201.lean`（33530 行）也定义了 `OAI.TwoPointCorrelations` 下的相同辅助定义，并且被 `Audit.lean` 中的其他模块（经 `EpsMrtHalaszBound`）间接导入。\n\n因此，单独检查声明时 17 项都能通过，但把全部模块放进同一个 Lean 环境时发生全局名称冲突；这不是证明错误，而是验收环境的导入冲突。\n\n## 建议修复\n\n无需改动证明源码。可以让 `check.py` 像逐项验收一样，对每个 `#check` 名称在**独立的 Lean 进程**中导入对应模块并运行 `#print axioms`，同时保留现有的名称一一对应检查、公理白名单和 `PASS: 17 declarations` 输出；并同步更新 README 对验收方式的说明。这样既避免不相关模块的全局名称冲突，也保持逐条声明审计的强度。\n\n我可以提交包含该修复和本地复现结果的 PR。",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/OurGoldbachProofs/anon-manuscript/issues/3/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  }
+]

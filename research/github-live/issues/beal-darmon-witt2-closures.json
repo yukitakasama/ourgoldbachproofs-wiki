@@ -1,0 +1,167 @@
+[
+  {
+    "url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/5",
+    "repository_url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures",
+    "labels_url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/5/labels{/name}",
+    "comments_url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/5/comments",
+    "events_url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/5/events",
+    "html_url": "https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures/pull/5",
+    "id": 7003009517,
+    "node_id": "PR_kwDOWRlrgM8AAAABWxuROA",
+    "number": 5,
+    "title": "docs: fix README PDF page count (29 -> 56)",
+    "user": {
+      "login": "ElixirTradingSystem",
+      "id": 190297478,
+      "node_id": "U_kgDOC1e1hg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/190297478?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ElixirTradingSystem",
+      "html_url": "https://github.com/ElixirTradingSystem",
+      "followers_url": "https://api.github.com/users/ElixirTradingSystem/followers",
+      "following_url": "https://api.github.com/users/ElixirTradingSystem/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ElixirTradingSystem/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ElixirTradingSystem/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ElixirTradingSystem/subscriptions",
+      "organizations_url": "https://api.github.com/users/ElixirTradingSystem/orgs",
+      "repos_url": "https://api.github.com/users/ElixirTradingSystem/repos",
+      "events_url": "https://api.github.com/users/ElixirTradingSystem/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ElixirTradingSystem/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-14T14:26:42Z",
+    "updated_at": "2026-12-14T14:26:42Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/pulls/5",
+      "html_url": "https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures/pull/5",
+      "diff_url": "https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures/pull/5.diff",
+      "patch_url": "https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures/pull/5.patch",
+      "merged_at": null
+    },
+    "body": "README lines 46 and 89 said 29 pages while line 114 and the checked-in paper/main.pdf have 56 pages. This updates lines 46 and 89 to 56 pages. Fixes #4.",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/5/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/5/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  {
+    "url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/4",
+    "repository_url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures",
+    "labels_url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/4/labels{/name}",
+    "comments_url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/4/comments",
+    "events_url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/4/events",
+    "html_url": "https://github.com/OurGoldbachProofs/beal-darmon-witt2-closures/issues/4",
+    "id": 7003007123,
+    "node_id": "I_kwDOWRlrgM8AAAABoWlokw",
+    "number": 4,
+    "title": "README claims a 29-page PDF, but paper/main.pdf has 56 pages",
+    "user": {
+      "login": "ElixirTradingSystem",
+      "id": 190297478,
+      "node_id": "U_kgDOC1e1hg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/190297478?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ElixirTradingSystem",
+      "html_url": "https://github.com/ElixirTradingSystem",
+      "followers_url": "https://api.github.com/users/ElixirTradingSystem/followers",
+      "following_url": "https://api.github.com/users/ElixirTradingSystem/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ElixirTradingSystem/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ElixirTradingSystem/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ElixirTradingSystem/subscriptions",
+      "organizations_url": "https://api.github.com/users/ElixirTradingSystem/orgs",
+      "repos_url": "https://api.github.com/users/ElixirTradingSystem/repos",
+      "events_url": "https://api.github.com/users/ElixirTradingSystem/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ElixirTradingSystem/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [
+
+    ],
+    "state": "open",
+    "locked": false,
+    "assignees": [
+
+    ],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2026-12-14T14:26:36Z",
+    "updated_at": "2026-12-14T14:26:36Z",
+    "closed_at": null,
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [
+
+    ],
+    "type": null,
+    "status": {
+      "id": 2,
+      "name": "Backlog",
+      "category": "backlog"
+    },
+    "active_lock_reason": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "issue_dependencies_summary": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "body": "The README is inconsistent about the compiled preprint length. On current main (ce9656e2019f5da7479730cead8636c173e23d87), README.md lines 46 and 89 state 29 pages, while line 114 states 56 pages. The checked-in paper/main.pdf actually has 56 pages (checked with pypdf). This is a documentation-only inconsistency; a fix PR updating lines 46 and 89 to 56 pages follows.",
+    "closed_by": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/4/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/OurGoldbachProofs/beal-darmon-witt2-closures/issues/4/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null,
+    "pinned_comment": null
+  }
+]
