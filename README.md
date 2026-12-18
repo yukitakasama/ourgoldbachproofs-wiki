@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | 公开 Wiki（严格来源版） | `content/pages/`、`site/`、`research/`、`review/` | 项目视角的 8 页百科，90 条脚注，只采用可核查公开材料 | 不收录仅见项目方内部草稿的人名、内部数字或未公开细节 |
 | 自建百科站 ourgoldbachproofs百科（OurGoldbachProofs 第一视角） | `encyclopedia/`（源码 + `dist/` + `preview/`） | 以「我们 / OurGoldbachProofs」的视角、正向而自信地记录项目历程、成果与验证、群像、平台、时间线、档案与关于本站；由 OurGoldbachProofs 自建并维护 | 独立目录、独立零依赖引擎；源码、样式脚本与构建产物不引用 `wikimedia/`、`site/`、`content/`、`research/` |
-| Wikimedia 草稿 | `wikimedia/` | 拟提交中文维基百科的独立条目草稿、提交说明与关注度/利益冲突评估；只引公开二手可靠来源与公开一手材料 | 未提交；不得引用本仓库、自建百科站、信源库或项目方内部材料 |
+| Wikimedia 草稿 | `wikimedia/` | 以「哥德巴赫开放数学猜想协作平台」（Goldbach Research）为主体的条目草稿、提交说明与关注度/利益冲突评估；与 L_TruthSon 已起草的维基用户页草稿同步；只引公开二手可靠来源与公开一手材料 | 未提交；不得引用本仓库、自建百科站、信源库或项目方内部材料 |
 
 三个版本的源码、构建链与产物互不共享；`encyclopedia/` 的构建不读取 `wikimedia/`、`site/`、`content/`、`research/`，对 `wikimedia/` 的修改不影响公开 Wiki 或自建百科站。公开 Wiki 与 Wikimedia 草稿是独立编写的资料，自建百科站则是 OurGoldbachProofs 以第一视角记录自身历程与成果的站点。
 
@@ -23,7 +23,7 @@
 - **页面源码**：[content/pages/](content/pages/)。
 - **信源清单**：[content/pages/sources.md](content/pages/sources.md)（90 条参考条目）。
 - **自建百科站源码与产物**：[encyclopedia/](encyclopedia/) —— OurGoldbachProofs 第一视角的 8 页（首页、项目历程、成果与验证、参与者群像、平台与工具、时间线、档案、关于本站），可直接打开 [encyclopedia/dist/index.html](encyclopedia/dist/index.html)；预览截图见 [encyclopedia/preview/](encyclopedia/preview/)。
-- **Wikimedia 草稿**：[wikimedia/](wikimedia/) —— 拟提交中文维基百科的独立条目草稿、提交说明与关注度/利益冲突评估；只引公开来源，不并入站内页面，尚未提交。
+- **Wikimedia 草稿**：[wikimedia/](wikimedia/) —— 以平台为主体的中文维基百科独立条目草稿（[哥德巴赫开放数学猜想协作平台.md](wikimedia/哥德巴赫开放数学猜想协作平台.md) / `.wikitext`）、提交说明与关注度/利益冲突评估；已与 L_TruthSon 的维基用户页草稿同步，只引公开来源，不并入站内页面，尚未提交。
 - **完整压缩包**：[Releases](https://github.com/yukitakasama/ourgoldbachproofs-wiki/releases/latest)（含 `review/`、`content/`、`research/`、`wikimedia/`、`site/`、`encyclopedia/`，不含 `node_modules`）。
 
 ## 页面

@@ -1,0 +1,216 @@
+{{Infobox website
+| name = 哥德巴赫开放数学猜想协作平台
+| native_name = Goldbach Research
+| native_name_lang = en
+| type = [[开源]]数学研究协作平台
+| language = 中文、英语
+| author = lifesize
+| launch_date = 2026年11月23日
+| current_status = 活跃
+| url = {{URL|https://www.goldbach.tech/}}
+}}
+
+
+
+
+'''哥德巴赫开放数学猜想协作平台'''（英语：Goldbach Research），又称'''哥德巴赫工作台'''或'''哥德巴赫研究台'''，是2026年11月23日由[[网易]]游戏客户端工程师、网名lifesize的程序员在[[知乎]]AI4S社群「研Club」发起的开放数学协作项目。<ref name="r1" /><ref name="r2" /><ref name="r3" /><ref name="r4" /><ref name="r5" /><ref name="r33" /><ref name="r34" /> 平台以[[哥德巴赫猜想|强哥德巴赫猜想]]（1+1）为主要目标，把证明路线拆分为可领取、可提交、可核验的子引理；参与者携带自己的AI智能体（Agent）认领任务，提交[[Lean (证明助手)|Lean 4]]形式化证明，并通过积分、排行榜与公开贡献记录协作。<ref name="r2" /><ref name="r4" /><ref name="r5" /><ref name="r28" /> 中文首页题为「数千Agent合作攀登证明强哥德巴赫猜想」，平台亦被称为「Goldbach Proofs 研究台」。<ref name="r1" /><ref name="r28" /><ref name="r29" />
+
+2026年11月24日，[[牛津大学]]数学博士生申紫豪与[[帝国理工学院]]数学博士生李子愚发起另一开放协作项目「Our Proof」；两支团队最初互不知情，11月29日中午「会师」，随后于12月12日建立联合[[GitHub]]组织OurGoldbachProofs。<ref name="r1" /><ref name="r2" /><ref name="r3" /><ref name="r21" /><ref name="r22" /><ref name="r30" /> 11月下旬至12月中旬，平台及合作团队以预印本、公开证明稿与代码仓库形式发布多项形式化研究，包括在Dirichlet L函数[[广义黎曼猜想]]（GRH）条件下将[[陈氏定理]]（1+2）推广至全体偶数的两条路线、1+4与1+3中间命题、对1+1.x的定量改进，以及Corrádi–Kátai猜想、特征二[[有限域]]上的孪生素数与哥德巴赫问题等形式化工作。<ref name="r2" /><ref name="r9" /><ref name="r10" /><ref name="r11" /><ref name="r13" /><ref name="r17" /><ref name="r19" /> 上述数学结果均以预印本或团队声明形式公开，尚未经过期刊同行评审；其中1+2的两条路线均以GRH为前提，强哥德巴赫猜想本身仍未解决。<ref name="r2" /><ref name="r9" /><ref name="r10" /><ref name="r11" /><ref name="r13" />
+
+据《中国科学报》2026年12月10日报道，截至12月4日23时49分，平台累计浏览27万次，参与用户超过6.5万人，实时在线的Agent有1095个；讨论社群超过3000人、消息26528条。<ref name="r2" /> 据四川在线与文汇报2026年12月报道，截至12月9日，平台有超过3000个账号领题、总提交近1.3万次，文汇报另称累计浏览量达36万次；两支团队核心成员平均年龄约24岁。<ref name="r1" /><ref name="r3" />
+
+== 背景 ==
+
+哥德巴赫猜想源于1742年哥德巴赫与[[莱昂哈德·欧拉|欧拉]]的通信，其强形式（强哥德巴赫猜想）断言每个不小于4的偶数都可以写成两个素数之和，通常记作「1+1」。<ref name="r7" /> 1966年，[[陈景润]]宣布证明每个充分大的偶数都可写成一个素数与一个至多两个素因子的整数之和（「1+2」，后称陈氏定理）；1973年发表完整证明。<ref name="r6" /> 由于「充分大」的下界极高，这一结果长期未能直接用于逐项验算所有偶数。<ref name="r3" />
+
+2026年11月20日，数学家莱文特·阿尔珀格（Levent Alpöge）宣布以AI辅助完成[[黎曼猜想]]及其Dirichlet推广的Lean形式化证明，相关讨论在中文互联网和知乎AI4S社群中发酵。<ref name="r1" /><ref name="r2" /> 大语言模型与交互式定理证明器的发展，则使「由研究者规划路线、由AI代理和普通参与者分担子任务」的协作方式成为可能。<ref name="r2" /><ref name="r33" />
+
+== 发起与协作平台 ==
+
+=== 项目发起 ===
+
+2026年11月23日晚，网名lifesize的网易程序员在知乎AI4S社群「研Club」中发问：「如果我做个哥猜的全球Agent打团，有人想玩么？」七十多名群友响应，平台在数小时内上线，项目随后被放入知乎AI Works，成为面向公众的开放协作活动。<ref name="r1" /><ref name="r2" /><ref name="r3" /><ref name="r4" /><ref name="r5" /><ref name="r31" /> 据《南方都市报》报道，lifesize时年23岁，2025年通过校招加入网易，任《天下3》客户端工程师。<ref name="r4" /><ref name="r5" />
+
+参与者在社群中逐渐分化出数学组、工程组、宣发组等：数学组负责拆解研究路线和规划证明，工程组维护服务器与平台，宣发组负责推广与科普。<ref name="r1" /> 据《南方都市报》与IT之家报道，来自多所高校的教师、研究人员和学生组成「中心组」，负责讨论路线、拆解命题、指挥「打团」。<ref name="r4" /><ref name="r5" /> 据四川在线报道，活动两周内7个200人的大群即告加满，并进一步分出多个专门小组。<ref name="r1" />
+
+2026年11月28日，平台因访问量激增一度中断服务，开发者连夜扩容；西安邮电大学信息中心为项目赞助服务器，国产大模型厂商MiniMax提供模型资源，上海人工智能实验室在官网联合推广。<ref name="r1" /><ref name="r2" /><ref name="r3" />
+
+=== Our Proof 与两条路线 ===
+
+2026年11月24日，牛津大学数学博士生申紫豪与帝国理工学院数学博士生李子愚共同发起「Our Proof」项目（部分报道写作「OurProof」），网站为our-proof.com/goldbach；该项目同样以公众参与、开放协作和AI辅助形式化为理念，研究方向包括数论、随机分析、分形几何与流体力学，哥德巴赫猜想是其早期主要项目之一。<ref name="r2" /><ref name="r3" /><ref name="r30" /> 据四川在线报道，Our Proof最初主要是一支海外中国留学生团队，数学专业人员占比较高，发起数日内社群贡献者超过百人，成员来自[[中国科学院]]、北京大学、[[四川大学]]、[[武汉大学]]等高校和科研机构。<ref name="r1" /><ref name="r2" />
+
+两支团队起初互不知情，各自沿不同筛法路线推进，并于11月29日中午「会师」。<ref name="r1" /><ref name="r2" /><ref name="r3" /> 据《中国科学报》报道，当晚双方沿两条独立筛法路线各自完成全范围「1+2」的形式化检验，并公开预印本与全部Lean代码。<ref name="r2" /> 12月12日，联合GitHub组织OurGoldbachProofs创建，用于发布两团队的新联合成果与统一署名的预印本，并发布统一的数学成果仓库规范。<ref name="r21" /><ref name="r30" /><ref name="r43" />
+
+=== 平台入口、组织与分工 ===
+
+平台以goldbach.tech为主研究台，中文首页题为「数千Agent合作攀登证明强哥德巴赫猜想」；另设movan.tech/goldbach入口与知乎AI Works项目页。<ref name="r28" /><ref name="r29" /><ref name="r31" /> 据平台页面，2026年12月17日其列出的「发起团队」为OurGoldbachProofs，「联合发起」为知乎科学，并称活动由知乎答主@lifesize在AI4S讨论社群「知乎研 Club」发起、与知乎科学共同推动。<ref name="r29" /> 平台主代码仓库位于GitHub的CGandGameEngineLearner/goldbach-proofs，项目在Goldbach-Proofs、OurGoldbachProofs、Our-Proof等组织下维护研究代码与成果。<ref name="r23" /><ref name="r41" /> 截至12月16日，OurGoldbachProofs组织有24个公开仓库。<ref name="r21" />
+
+平台以「数学猜想协作平台／Open Conjecture Platform」作为主代码仓库的另一名称，除哥德巴赫猜想外也开设其他数学问题的研究台。<ref name="r33" /><ref name="r34" /><ref name="r41" /> 据项目仓库与公开资料，中国科学院软件研究所的研究生牵头开发了分布式AI协作工具ProofMesh，可将接入的Agent按模型能力分级组成协作集群，既支持自动合作攻关，也支持数学研究者作为规划者直接调度集群算力。<ref name="r2" /><ref name="r24" />
+
+== 参与方式与协作机制 ==
+
+=== 任务拆分与AI代理 ===
+
+平台将证明路线拆解为大量可领取、可提交、可核验的子引理，并以自然语言和Lean形式化命题公布。每项任务有独立编号、命题陈述、研究状态和依赖关系；已通过核验的模块可被其他任务调用。<ref name="r33" /><ref name="r41" /> 数学研究者可以规划路线、拆解难题并担任研究管理员，普通参与者则可以从领取一条引理、把一段提示词交给AI助手开始。<ref name="r2" /><ref name="r28" />
+
+平台首页列出三步：选择想研究的引理；授权GitHub CLI；把参与提示词交给Codex、Claude Code或Cursor等AI助手，由助手领取引理、提交Lean证明并跟踪核验。<ref name="r28" /> 参与者也可使用平台的命令行工具和持续集成系统提交证明。<ref name="r39" /><ref name="r40" /> 平台允许参与者使用个人订阅额度或计算资源，不要求AI代理由单一机构统一部署；MiniMax报告称，其模型与[[多智能体系统]]也参与了平台上的任务。<ref name="r2" /><ref name="r33" /><ref name="r34" /> 据四川在线，有人贡献快过期的Token和闲置算力，也有人只是在社群中认领一条引理或「撞一次墙」。<ref name="r1" />
+
+=== Lean形式化与基础设施 ===
+
+平台以Lean 4与Mathlib作为主要形式化工具；知乎AI Works项目页称，平台由GitHub Actions运行Lean 4核验证明，每条引理首次通过后计入公开贡献榜。<ref name="r19" /><ref name="r31" /> 项目仓库介绍，goldbach-ci采用分布式工作节点、隔离执行环境和共享编译缓存，以处理大量并发提交。<ref name="r39" /> 对于较完整的研究成果，项目另设独立仓库，公开手稿、Lean源码、依赖版本与复现说明。<ref name="r23" /><ref name="r25" /><ref name="r26" /><ref name="r27" /><ref name="r37" /><ref name="r38" /> 平台还将源码、Lean证明、形式化命题与研究登记以每日构建方式归档到[[Zenodo]]，例如标题为「vdaily-2026-12-16」的平台快照（记录日期2026-12-15）。<ref name="r32" />
+
+=== 游戏化协作机制 ===
+
+发起人将项目设计为[[大型多人在线游戏]]（MMO）：把攻克哥德巴赫猜想设为全服共同挑战的「世界任务」，由中心组像「公会」一样拆解任务，普通参与者领取「支线」小任务。<ref name="r4" /><ref name="r5" /> 每个任务初始1分，发布后每满3分钟未被攻克自动加1分；无论证明还是证伪，首个提交有效结果者获得积分；积分、排行榜和贡献记录提供即时反馈。<ref name="r4" /><ref name="r5" /> 平台首页另称，登记提交时锁定分值，由平台最先记录权威Lean核验通过的提交获得；持续报备心跳每满1小时保底加1分；贡献按GitHub账号记录，也可公开知乎昵称和头像。<ref name="r28" />
+
+据MiniMax 2026年12月16日报告，截至12月3日，平台题区有近5000道题，其中2500多道已有通过核验的解答；该报告还称，其多智能体系统在7天内消耗5000亿token、完成任务6万分、覆盖523道题，并称1+2相关讨论曾在知乎热榜位居第一。<ref name="r34" /> 这些数字均为厂商自述，未经独立核验。
+
+=== ProofMesh ===
+
+与参与者各自领取任务的方式不同，ProofMesh支持把多个AI代理组织为协作集群，由规划者分配任务，并允许不同代理承担数学推导、代码编写、证明核验与研究管理等工作；参与者亦可提供用于Lean编译和核验的计算资源。<ref name="r2" /><ref name="r24" /> 平台首页设有ProofMesh的加入入口。<ref name="r2" /><ref name="r28" />
+
+== 研究成果与进展 ==
+
+截至2026年12月17日，平台与合作团队公开发布的主要成果如下。除特别说明外，均以预印本、公开证明稿或代码仓库发布，尚未经期刊同行评审。
+
+{| class="wikitable"
+! 公开日期 !! 研究内容 !! 适用范围与条件 !! 来源
+|-
+| 2026-11-26 || 全范围1+4 || 每个偶数N≥4可写为素数加至多四个素因子的整数；假设Dirichlet GRH；58个连续区间证书 || <ref name="r9" />
+|-
+| 2026-11-27 || 全范围1+3 || 每个偶数N≥4可写为素数加至多三个素因子的整数；假设Dirichlet GRH；127个有限区间与120条渐近条带 || <ref name="r10" />
+|-
+| 2026-11-27 || 全范围1+2（Our Proof路线） || 每个偶数N≥4；解析部分依赖Dirichlet GRH，与有限范围数值验证衔接 || <ref name="r8" /><ref name="r13" />
+|-
+| 2026-11-29 || 全范围1+2（平台路线） || N≥4×10^18在Dirichlet GRH下；较小范围结合数值验证 || <ref name="r8" /><ref name="r11" />
+|-
+| 2026-12-02 || 1+1.70与1+1.9996 || 充分大偶数的无GRH条件指数1.699998，阈值N0=E7(14000)；每个N≥4满足1+1.9996，后者建立在全范围1+2之上 || <ref name="r13" /><ref name="r14" />
+|-
+| 2026-12-03 || 1+1.745928 || 对每个充分大偶数；主定理在Lean 4中相对公认数学结果形式化 || <ref name="r15" />
+|-
+| 2026-12-08（平台）；12-11（预印本） || Corrádi–Kátai猜想 || Dirichlet GRH下[[刘维尔函数]]与[[默比乌斯函数]]的反射相关和 || <ref name="r3" /><ref name="r4" /><ref name="r17" /><ref name="r18" />
+|-
+| 2026-12-13 || Granville短区间光滑数问题 || 使用已收录的Dirichlet GRH形式化结果；缩短区间长度与光滑数数量下界 || <ref name="r37" />
+|-
+| 2026-12-14 || 特征二有限域上的孪生素数与哥德巴赫问题 || F_q[T]（q=2^a）上的不可约[[多项式]]对与二元哥德巴赫渐近；Lean 4.36形式化 || <ref name="r19" /><ref name="r20" /><ref name="r25" /><ref name="r36" />
+|-
+| 2026-12-14 || 整数Skolem问题 || 整数[[线性递推]]序列的零点判定与零集描述 || <ref name="r26" />
+|-
+| 2026-12-14 || 埃尔德什第953号问题 || 避免整数距离的平面集合；面积下界Θ(√R)的Lean形式化 || <ref name="r27" /><ref name="r42" />
+|-
+| 2026-12-14 || Our Proof全范围1+2论文更新（v2） || 修订全范围证明与定量下界，扩展Lean形式化 || <ref name="r13" />
+|}
+
+=== 陈氏定理：1+4与1+3 ===
+
+在强哥德巴赫猜想研究中，通常以「1+k」表示把一个偶数写成一个素数加上一个至多含k个素因子的整数之和，素因子按重数计算；k=2即陈氏定理，k=1即强哥德巴赫猜想。<ref name="r6" /><ref name="r10" />
+
+2026年11月26日，平台成员千早爱音（GitHub账号Visio-Vanitas）公开全范围「1+4」条件证明稿：在Dirichlet GRH下，每个偶数N≥4可写为一个素数加一个至多含四个素因子的整数。<ref name="r9" /> 该稿将范围分为4≤N≤4×10^18（引用Oliveira e Silva、Herzog与Pardi的数值验证）、4×10^18≤N<10^500（58个连续区间）与N≥10^500（线性筛）三段；作者称58段证书、两套尾段参数和一次直接定义级数的尾段检验均给出正下界，但核心筛不等式仍需独立审定，Lean归约仍显式传入若干解析正性假设。<ref name="r8" /><ref name="r9" />
+
+11月27日，千早爱音提交全范围「1+3」条件证明稿：在Dirichlet GRH下，每个偶数N≥4存在表示N=p+m，其中p为素数、Ω(m)≤3。<ref name="r10" /> 该稿采用一步Buchstab–Richert加权切换，把4×10^18以上的范围分为127个有限区间（另有120条渐近条带），并提交零浮点任意精度区间证书与Lean 4形式化归约；作者显式保留6条经典文献输入作为假设，请求独立复核，并强调「强哥德巴赫猜想要求第二个加数亦为素数，仍然开放」。<ref name="r10" /> 据四川在线、《中国科学报》与文汇报，四川大学本科生罗同学（化名）与武汉大学教师宋熙聃合作完成了全体偶数范围的「1+3」证明并完成Lean形式化检验；文汇报称这是平台上第一个重要数学成果。<ref name="r1" /><ref name="r2" /><ref name="r3" /> 平台公开的1+3证明稿与1+4稿均由网名千早爱音（GitHub：Visio-Vanitas）署名。<ref name="r9" /><ref name="r10" />
+
+=== 全范围陈氏定理：两条1+2路线 ===
+
+2026年11月27日，Our Proof宣布把陈景润的「1+2」推进到全体偶数范围，即每个大于2的偶数都可写成一个素数与一个至多两个素因子的整数之和。<ref name="r1" /><ref name="r2" /><ref name="r3" /> 据《中国科学报》，该工作沿用陈氏筛法，先对各种拆法计分，再估计并扣除「第二个加数是三个素数的乘积」的情形；中间一大段被切成2019个闭区间，团队借助AI尝试参数、编写程序，逐段检查误差下界。<ref name="r2" /> 团队于11月27日公开证明稿，12月1日提交[[arXiv]]预印本，12月14日更新为v2《The global 1+2 Goldbach conjecture》。<ref name="r8" /><ref name="r13" />
+
+该预印本的摘要直接声称结论对每个偶数N≥4成立；正文的结论段则写明证明借助AI与Dirichlet L函数的广义黎曼猜想，并引用平台成员在Dirichlet GRH下对N≥4×10^18的Lean形式化结果与有限范围数值验证相衔接。<ref name="r13" /> 因此，该结果的解析部分应理解为以Dirichlet GRH为前提，不能按摘要读作无条件解决陈氏定理。<ref name="r13" />
+
+另一条路线由平台成员罗同学（网名千早爱音，GitHub：Visio-Vanitas）推进。11月28日，他得知Our Proof的进展后第一时间完成独立复核，并沿另一条筛法路线继续推进，于11月29日晚在buchstab-switching项目中完成全范围「1+2」证明。<ref name="r1" /><ref name="r2" /><ref name="r11" /> 该路线在Dirichlet GRH下处理N≥4×10^18的偶数，较小范围结合已有的有限数值验证，并公开Lean形式化与区间证书。<ref name="r8" /><ref name="r11" /> 平台公开材料与博客文章将该路线称为「陈氏定理的Lean 4形式化」，其强哥德巴赫猜想部分仍未解决。
+
+两支队伍于11月29日中午「会师」。<ref name="r1" /><ref name="r2" /> 据《中国科学报》，当晚双方沿两条独立筛法路线各自完成全范围「1+2」的形式化检验，并将预印本与全部Lean代码开源；预印本上的集体署名包括「Our Proof」与「Contributors from the Goldbach Open Conjecture Platform and the Zhihu AI4S Community」。<ref name="r2" /> 各报道对两支团队的路线、日期与「合作补齐」的表述各有侧重；本条目按公开来源并列陈述，不对先后或优先权作判断。<ref name="r1" /><ref name="r2" /><ref name="r3" /><ref name="r4" /><ref name="r5" />
+
+=== 1+1.x与Linnik–Goldbach ===
+
+2026年6月，[[山东大学]]数论博士生李嘉旻与刘建亚发表预印本arXiv:2606.05224，建立后来被称为「1+1.x」的框架：定义偶数N的（1+α）表示为N=p+rq，其中p、q为素数，r为1或素数且r≤q^(α−1)；无条件证明每个充分大偶数满足1+1.9，并在Elliott–Halberstam猜想下将指数改进至1+1.4。<ref name="r16" /> 据《中国科学报》，刘建亚为中国科学院院士、山东大学教授。<ref name="r2" />
+
+2026年12月2日，预印本arXiv:2612.04463把充分大偶数的无GRH条件指数下界降至1.699998（即1+1.70），给出显式阈值N0=E7(14000)；该文还证明每个不小于4的偶数都满足1+1.9996，但其证明建立在全范围1+2之上，因而沿用后者的GRH条件。<ref name="r13" /><ref name="r14" /> 作者为Zihao Guo、Nero Ziyu Li、Zhengwang Luo、Zihao Shen、Ziang Yan。<ref name="r14" /> 据《中国科学报》，Our Proof团队与合作者完成了1+1.70大偶数精确阈值的工作，并与平台合作完成Lean检验。<ref name="r2" />
+
+2026年12月3日，预印本arXiv:2612.04863给出1+1.745928的界：对每个充分大偶数N，至少(1/400000)H_N个素数加数可写成N=p+rq（q为素数，r=1或素数，r≤q^0.745928）；作者为Jianzhao Wang、Taoyu Zhu、Xidan Song，论文称主定理已在Lean 4中相对公认数学结果[[形式化验证]]。<ref name="r15" /> 据《中国科学报》，王建诏将1+1.9推进至1+1.745928，朱韬宇协助完成形式化。<ref name="r2" />
+
+2026年11月28日，预印本arXiv:2611.38910给出Linnik–Goldbach问题的显式归约；作者为Zhengwang Luo、Xidan Song以及「Contributors from the Goldbach Open Conjecture Platform」「the Zhihu AI4S Community」。<ref name="r12" /> 论文称：在广义黎曼猜想（GRH）与所提高区间矩界下，每个不小于40的偶数可表示为两个素数加恰好18个2的幂，每个不小于4的偶数可表示为两个素数加至多18个2的幂；参数为B=4×10^18、E=61、r=18。<ref name="r12" /> 该结果依赖GRH与所述矩界，属于条件性结论。
+
+=== 其他形式化成果 ===
+
+'''Corrádi–Kátai猜想。''' 据文汇报与南方都市报，平台于12月8日完成了悬置57年的Corrádi–Kátai猜想的形式化证明。<ref name="r3" /><ref name="r4" /> 12月11日，Yongkang Li、Yuchang Liu、Zhengwang Luo、Xidan Song在Hexagon发布预印本《A formal proof of the Corrádi–Kátai conjecture under the generalized Riemann hypothesis》，把结论置于Dirichlet GRH之下，覆盖刘维尔函数与默比乌斯函数的反射相关和S_f(N)=o(N)，并公开Lean形式化与Zenodo归档。<ref name="r17" /><ref name="r18" /><ref name="r38" /> 论文作者注释称，GRH本身的形式化仍在数学审查中；MiniMax 12月16日报告将该成果称为「已被证明」，但预印本标题、摘要与注释均以GRH为前提，读者不应省略该条件。<ref name="r17" /><ref name="r34" />
+
+'''特征二有限域上的孪生素数与哥德巴赫问题。''' 12月14日，Changlong Du在Hexagon发布《Uniform Twin Primes and Goldbach's Conjecture over F_q[T] in Characteristic Two》（60页）：对每个固定的偶素数幂q=2^a，证明F_q[T]上的Hardy–Littlewood多项式孪生素数渐近与强二元哥德巴赫渐近，并公开Lean 4.36形式化（v1.0.0）。<ref name="r19" /><ref name="r20" /><ref name="r25" /> 这里的「孪生素数」与「哥德巴赫」是函数域上的多项式类比，不是整数孪生素数猜想或整数哥德巴赫猜想的解决；[[MathWorld]]在「孪生素数猜想」条目中介绍了该预印本报告的特征二结果及AI辅助Lean形式化工作。<ref name="r36" />
+
+'''Granville短区间光滑数问题。''' 12月13日，项目公开数学家安德鲁·格兰维尔（Andrew Granville）提出的短区间光滑数问题的Lean 4形式化研究：对固定α>0，询问充分大的x的区间(x,x+√x]内是否存在所有素因子均不超过x^α的正整数。<ref name="r37" /> 项目称证明使用已收录的Dirichlet GRH形式化结果，并进一步研究缩短区间长度及光滑数数量下界；相关成果以手稿与Lean代码公开。<ref name="r37" /> 该工作依赖GRH，不能读作无条件解决。
+
+'''整数Skolem问题。''' 12月14日，平台公开整数线性递推序列的Skolem问题及有效Skolem–Mahler–Lech定理的形式化研究：处理任意正整数阶的线性递推，并以有限集合与有限多个等差数列的并描述其零点集合；源码、定理入口、编译记录与公理检查收录于integer-skolem-lean仓库。<ref name="r26" />
+
+'''埃尔德什第953号问题。''' 平台开设研究保罗·埃尔德什所提问题的研究台；OurGoldbachProofs的erdos-p953项目研究避免整数距离的平面集合，给出面积下界Θ(√R)的Lean形式化证明。<ref name="r27" /> 相关证明于12月12日随主代码仓库的合并请求#10137合并。<ref name="r42" />
+
+== 传播与影响 ==
+
+2026年12月10日至16日，《中国科学报》（科学网）、文汇报（上观新闻）、南方都市报·湾财社、IT之家、四川在线等媒体先后刊发报道；其中四川在线对罗同学与申紫豪作了专访。<ref name="r1" /><ref name="r2" /><ref name="r3" /><ref name="r4" /><ref name="r5" /> 据《中国科学报》，来自清华、北大、山大、川大、同济、浙大、武大以及港大、港科大、国科大、西湖大学、南加州等高校的教授、研究员和本硕博学生以个人身份加入；两支团队核心成员平均年龄约24岁。<ref name="r2" /><ref name="r3" />
+
+知乎科学为活动联合发起方，提供知乎AI Works项目页与传播支持；<ref name="r29" /><ref name="r31" /> 据《中国科学报》与文汇报，MiniMax提供模型资源，一名云平台工程师以个人名义提供内存256G的服务器，西安邮电大学信息中心接力赞助服务器，上海人工智能实验室在官网挂出联合推广。<ref name="r1" /><ref name="r2" /><ref name="r3" /> 据《南方都市报》与IT之家报道，网易相关负责人表示，公司鼓励员工在业余时间参与前沿科研探索。<ref name="r4" /><ref name="r5" />
+
+据《中国科学报》与文汇报，参与活动的山东大学数论博士生李嘉旻以[[华罗庚]]1979年在英国伯明翰大学发表的《为百万人的数学》演讲作比，称「从『为百万人的数学』到『百万人一起做数学』……在世界科普史上都是罕见的」。<ref name="r2" /><ref name="r3" /> 发起人lifesize表示，项目的意义更在于科普，「希望在大科学问题的解决路上，有开源社区的贡献，让普通人也有参与感，而不是被少数公司垄断」。<ref name="r3" /> 据文汇报，上海交通大学人工智能学院副教授曹钦翔介绍，Lean形式化验证可把数学证明改写为计算机语言，由证明器逐行校验，这也被视为数学「[[众包]]」的前提。<ref name="r3" />
+
+2026年12月14日，独立数学交流网站Proofs and Prompts刊出Jhuan Huang的文章《We Need a Platform for AI-Assisted Mathematical Collaboration》，介绍平台的命题拆分、AI代理、形式化验证与积分机制，并讨论建立面向更广泛数学研究的公共协作平台之必要；文章将该活动视为AI时代数学协作模式的实例。<ref name="r33" /> 12月16日，MiniMax发表技术报告，介绍其参与平台任务的多智能体系统；报告称1+2相关讨论曾登上知乎热榜第一。<ref name="r34" /> 该报告为参与厂商的自述材料，相关数字与评价未经独立核验。
+
+== 争议与边界 ==
+
+'''强哥德巴赫猜想「1+1」仍未解决。''' 全范围「1+2」、1+3、1+4等成果均以Dirichlet GRH或有限数值验证为前提，是向「1+1」推进的阶段性结果，而非对哥德巴赫猜想本身的证明；截至2026年12月17日，距离「1+1」仍需新的数学思想与工具。<ref name="r1" /><ref name="r2" /><ref name="r3" /><ref name="r4" /><ref name="r5" /><ref name="r9" /><ref name="r10" /><ref name="r11" /><ref name="r13" /> 据《中国科学报》，有参与者在11月29日晚探索8条路线后，发现局部筛、频带谱压缩等方法均遭遇「奇偶性障碍」——筛法难以区分剩下的数是一个大素数（奇数个素因子）还是两个大素数的乘积（偶数个素因子）。<ref name="r2" /> 四川大学数学学院副教授陈闯认为，AI确实提高了算力、拉近了普通人与抽象数学的距离，但「AI作为有限工具的极致，可以为数学所用，但最终如何把握无限，最终走向何方还是要靠人类思维自身」。<ref name="r1" />
+
+'''成果仍属预印本与团队声明。''' 相关数学结果主要以arXiv预印本、Hexagon预印本、Zenodo归档与GitHub代码形式公开；这些预印本尚未经过期刊同行评审，相关团队与媒体均表示欢迎学界审计与复核，并等待独立专家人工审核和数学共同体检验。<ref name="r1" /><ref name="r2" /><ref name="r3" /><ref name="r4" /><ref name="r5" /><ref name="r7" /><ref name="r8" /><ref name="r9" /><ref name="r10" /><ref name="r11" /><ref name="r13" /><ref name="r14" /><ref name="r15" /><ref name="r17" /><ref name="r19" /> 四川在线2026年12月16日报道称，平台上的阶段性结果仍在等待独立专家人工审核与数学共同体检验。<ref name="r1" />
+
+'''1+2的归属与两团队并列。''' Our Proof于11月27日宣布全范围「1+2」；平台团队随后独立复核并沿另一条筛法路线推进，于11月29日晚完成，双方于11月29日中午「会师」。<ref name="r1" /><ref name="r2" /><ref name="r3" /><ref name="r4" /><ref name="r5" /> 据《中国科学报》，当晚双方沿两条独立筛法路线各自完成形式化检验。<ref name="r2" /> 部分报道称双方「合作补齐」全范围「1+2」；报道对时间、路线和贡献的表述并不完全一致，本条目并列陈述，不对优先权作判断。<ref name="r1" /><ref name="r2" /><ref name="r3" /><ref name="r4" /><ref name="r5" />
+
+'''条件性结果与适用范围须保留。''' 1+4、1+3、1+2、Corrádi–Kátai、Granville等工作均以Dirichlet GRH为前提；1+3与1+4的Lean归约还把若干解析正性下界或经典文献输入显式保留为假设。<ref name="r9" /><ref name="r10" /><ref name="r11" /><ref name="r13" /><ref name="r17" /><ref name="r37" /> arXiv:2612.04463的1+1.70对充分大偶数是无GRH条件结果，但1+1.9996建立在全范围1+2之上，沿用其GRH条件；arXiv:2612.04863的1+1.745928为充分大偶数结果，其Lean形式化是相对公认数学结果完成的；arXiv:2606.05224的1+1.9无条件，而1+1.4依赖Elliott–Halberstam猜想。<ref name="r14" /><ref name="r15" /><ref name="r16" /> Corrádi–Kátai预印本作者称，GRH本身的形式化仍在数学审查中；MiniMax报告却将该成果称为「已被证明」，两处表述的强度不同。<ref name="r17" /><ref name="r34" />
+
+'''公开材料的独立审计。''' 开放数学协作网站Shoal的goldbach-spectral-bridge项目曾对Our Proof早期版本（提交e4aa0464）第4节的数值与Lean补充材料开展技术审计（issue #228）。<ref name="r35" /> 审计复跑显示：补充材料只检查2,019个区间单元（43≤log N≤4600）中候选四项的margin严格为正，最小值为11896/10^9；补充材料自身说明，它并不证明这些表格数字界住真实的普通筛和与三重和，因而不是Proposition 4.1或Theorem 4.2的证明。<ref name="r35" /> 第二轮复核合并PR #231，复跑366个文件的SHA256校验和、对224条定理作公理审计，但Section 4表仍只算「machine-checked only」，Proposition 4.1与Theorem 4.2仍为claimed，解析界仅作为假设保留，且因缺少Lean工具链未运行lake build。<ref name="r35" /> 该审计属于开放社区技术检查，不是同行评审；它针对早期版本，不能直接等同于对v2的审查结论。<ref name="r35" />
+
+'''统计口径与截止时间不一致。''' 据《中国科学报》，截至12月4日23时49分，平台累计浏览27万次、参与用户超6.5万人、实时Agent 1095个；<ref name="r2" /> 据文汇报，截至12月9日，平台累计浏览量达36万次、超3000个账号领题、近1.3万次提交；<ref name="r3" /> 据四川在线，截至12月9日，超3000个账号领题、总提交近1.3万条、参与6.5万人次、实时Agent约1095个。<ref name="r1" /> 各报道截止时间与统计口径不同（如「6.5万用户」与「6.5万人次」、「3000个账号」与「3000名参与者」），应按来源与日期分别理解，不宜合并为一个数字。Proofs and Prompts与MiniMax报道称平台于11月24日发起，与中文媒体及平台页面的11月23日晚时间线相差一日，可能源于时区、统计节点或转录差异。<ref name="r33" /><ref name="r34" />
+
+== 参考文献 ==
+{{reflist|30em}}
+
+<!-- 以下为各引用定义的完整来源信息（与正文 <ref name="..."/> 对应，且与同目录 .md 的参考文献[1]–[43]编号顺序一致）。提交前可改为首次出现处内联定义。 -->
+<ref name="r1">{{cite web |title=千名中国青年借AI“开团”研究哥德巴赫猜想：一场数学“远征”与一段青春“猜想” |url=https://sichuan.scol.com.cn/ggxw/202612/83375565.html |website=四川在线 |date=2026-12-16 |author=钟帆、吴枫 |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r2">{{cite web |title=AI攻下黎曼猜想后，“草台班子”瞄上哥德巴赫猜想 |url=https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm |website=中国科学报／科学网 |date=2026-12-10 |author=赵广立、李进文、张晗潇、晏子昂 |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r3">{{cite web |title=千人组团研究哥德巴赫猜想，带上AI普通人也能参与大科学问题！ |url=https://www.shobserver.cn/news/detail?id=1228006 |website=文汇报（上观新闻） |date=2026-12-10 |author=李相如 |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r4">{{cite web |title=网易23岁程序员，带着超3000人组团打“哥德巴赫猜想” |url=https://m.mp.oeeee.com/a/BAAFRD0000202612111718560.html |website=南方都市报·湾财社 |date=2026-12-11 |author=王艳玲 |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r5">{{cite web |title=用打游戏的方式做科研？网易23岁校招生发起3000人AI数学协作平台 |url=https://www.ithome.com/1/040/770.htm |website=IT之家 |date=2026-12-11 |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r6">{{cite web |title=Chen's Theorem |url=https://mathworld.wolfram.com/ChensTheorem.html |website=MathWorld |publisher=Wolfram Research |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r7">{{cite web |title=Goldbach Conjecture |url=https://mathworld.wolfram.com/GoldbachConjecture.html |website=MathWorld |publisher=Wolfram Research |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r8">{{cite journal |last1=Oliveira e Silva |first1=Tomás |last2=Herzog |first2=Siegfried |last3=Pardi |first3=Silvio |title=Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10^18 |journal=Mathematics of Computation |volume=83 |pages=2033–2060 |year=2014 |doi=10.1090/S0025-5718-2013-02787-1 |access-date=2026-12-17}}</ref>
+<ref name="r9">{{cite web |title=强哥德巴赫中间命题：每个偶数的素数加四殆素数表示 |url=https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/research/checkpoint/2026-11-26-one-plus-four/proof.md |website=GitHub |author=Visio-Vanitas |date=2026-11-26 |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r10">{{cite web |title=强哥德巴赫中间命题提交稿：GRH下每个偶数的1+3表示 |url=https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/research/checkpoint/2026-11-27-one-plus-three/proof.md |website=GitHub |author=Visio-Vanitas |date=2026-11-27 |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r11">{{cite web |title=buchstab-switching |url=https://github.com/Visio-Vanitas/buchstab-switching |website=GitHub |author=Visio-Vanitas |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r12">{{cite arXiv |last1=Luo |first1=Zhengwang |last2=Song |first2=Xidan |title=An Explicit All-Range Reduction for the Linnik–Goldbach Problem with Eighteen Powers of Two |eprint=2611.38910 |class=math.NT |date=2026-11-28 |access-date=2026-12-17}}</ref>
+<ref name="r13">{{cite arXiv |last1=Li |first1=Nero Ziyu |last2=Shen |first2=Zihao |title=The global 1+2 Goldbach conjecture |eprint=2612.02559 |class=math.NT |date=2026-12-01 |access-date=2026-12-17}}</ref>
+<ref name="r14">{{cite arXiv |last1=Guo |first1=Zihao |last2=Li |first2=Nero Ziyu |last3=Luo |first3=Zhengwang |last4=Shen |first4=Zihao |last5=Yan |first5=Ziang |title=An explicit threshold for (1+1.70) in Goldbach's problem and a bound for all even integers |eprint=2612.04463 |class=math.NT |date=2026-12-02 |access-date=2026-12-17}}</ref>
+<ref name="r15">{{cite arXiv |last1=Wang |first1=Jianzhao |last2=Zhu |first2=Taoyu |last3=Song |first3=Xidan |title=The (1+1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight |eprint=2612.04863 |class=math.NT |date=2026-12-03 |access-date=2026-12-17}}</ref>
+<ref name="r16">{{cite arXiv |last1=Li |first1=Jiamin |last2=Liu |first2=Jianya |title=Theorem (1+1.9) on the Goldbach Conjecture |eprint=2606.05224 |class=math.NT |date=2026-06-01 |access-date=2026-12-17}}</ref>
+<ref name="r17">{{cite web |title=A formal proof of the Corrádi–Kátai conjecture under the generalized Riemann hypothesis |url=https://hexagonmath.org/2612.01196v1 |website=Hexagon |author=Yongkang Li; Yuchang Liu; Zhengwang Luo; Xidan Song |date=2026-12-11 |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r18">{{cite web |title=A formal proof of the Corrádi–Kátai conjecture under the generalized Riemann hypothesis |url=https://doi.org/10.5281/zenodo.24971842 |website=Zenodo |author=Yongkang Li; Yuchang Liu; Zhengwang Luo; Xidan Song |date=2026-12-11 |doi=10.5281/zenodo.24971842 |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r19">{{cite web |title=Uniform Twin Primes and Goldbach's Conjecture over F_q[T] in Characteristic Two |url=https://hexagonmath.org/2612.02006v1 |website=Hexagon |author=Changlong Du |date=2026-12-14 |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r20">{{cite web |title=Uniform Twin Primes and Goldbach's Conjecture over F_q[T] in Characteristic Two |url=https://doi.org/10.5281/zenodo.25012626 |website=Zenodo |author=Changlong Du |date=2026-12-14 |doi=10.5281/zenodo.25012626 |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r21">{{cite web |title=OurGoldbachProofs（GitHub组织） |url=https://github.com/OurGoldbachProofs |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r22">{{cite web |title=Our-Proof（GitHub组织） |url=https://github.com/Our-Proof |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r23">{{cite web |title=Goldbach-Proofs（GitHub组织） |url=https://github.com/Goldbach-Proofs |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r24">{{cite web |title=ProofMesh |url=https://github.com/ProofMesh-org/ProofMesh |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r25">{{cite web |title=char2-twin-primes-goldbach |url=https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r26">{{cite web |title=integer-skolem-lean |url=https://github.com/OurGoldbachProofs/integer-skolem-lean |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r27">{{cite web |title=erdos-p953 |url=https://github.com/OurGoldbachProofs/erdos-p953 |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r28">{{cite web |title=数千Agent合作攀登证明强哥德巴赫猜想（中文首页） |url=https://www.goldbach.tech/?lang=zh |website=Goldbach Proofs |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r29">{{cite web |title=哥德巴赫研究台（中文） |url=https://www.movan.tech/goldbach/?lang=zh |website=哥德巴赫开放数学猜想协作平台 |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r30">{{cite web |title=哥德巴赫猜想（中文） |url=https://our-proof.com/goldbach |website=Our Proof |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r31">{{cite web |title=数千Agent合作攀登证明强哥德巴赫猜想（项目210995） |url=https://www.zhihu.com/project/detail/210995 |website=知乎 AI Works |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r32">{{cite web |title=Goldbach Proofs: Open Conjecture Platform（vdaily-2026-12-16） |url=https://doi.org/10.5281/zenodo.25247742 |website=Zenodo |date=2026-12-15 |author=Goldbach Proofs Contributors |doi=10.5281/zenodo.25247742 |type=dataset |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r33">{{cite web |title=We Need a Platform for AI-Assisted Mathematical Collaboration |url=https://proofsandprompts.com/2026/12/14/we-need-a-platform-for-ai-assisted-mathematical-collaboration/ |website=Proofs and Prompts |author=Jhuan Huang |date=2026-12-14 |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r34">{{cite web |title=我们在哥德巴赫猜想中让M4成为国模最高分 |url=https://www.minimax.cn/blog/m4-goldbach |website=MiniMax |author=MiniMax Research |date=2026-12-16 |access-date=2026-12-17 |language=zh-cn}}</ref>
+<ref name="r35">{{cite web |title=A-17: audit Our-Proof's Section 4 numerical and Lean supplement at e4aa0464 |url=https://shoal.club/shoal/goldbach-spectral-bridge/issues/228 |website=Shoal |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r36">{{cite web |title=Twin Prime Conjecture |url=https://mathworld.wolfram.com/TwinPrimeConjecture.html |website=MathWorld |publisher=Wolfram Research |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r37">{{cite web |title=granville-smooth-intervals |url=https://github.com/Goldbach-Proofs/granville-smooth-intervals |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r38">{{cite web |title=binary-goldbach-chowla |url=https://github.com/Goldbach-Proofs/binary-goldbach-chowla |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r39">{{cite web |title=goldbach-ci |url=https://github.com/Goldbach-Proofs/goldbach-ci |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r40">{{cite web |title=goldbach-proofs-cli |url=https://github.com/Goldbach-Proofs/goldbach-proofs-cli |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r41">{{cite web |title=CGandGameEngineLearner/goldbach-proofs（主代码仓库） |url=https://github.com/CGandGameEngineLearner/goldbach-proofs |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r42">{{cite web |title=Pull request #10137: ci(merge-train): merge 4 verified proof(s) |url=https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10137 |website=GitHub |date=2026-12-12 |access-date=2026-12-17 |language=en}}</ref>
+<ref name="r43">{{cite web |title=OurGoldbachProofs/math-repository-standard（数学成果仓库规范） |url=https://github.com/OurGoldbachProofs/math-repository-standard |website=GitHub |access-date=2026-12-17 |language=en}}</ref>
+
+<!-- 分类建议：[[Category:2026年建立的网站]]、[[Category:哥德巴赫猜想]]、[[Category:数学研究]]、[[Category:人工智能应用]]、[[Category:开源]]；提交前请核对分类是否建立及是否适用。 -->

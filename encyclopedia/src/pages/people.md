@@ -12,8 +12,8 @@ description: 这场开放协作中的参与者群像，按发起者与核心、�
 ## 一句话看群像
 
 - **发起者与核心**：lifesize 在「研 Club」发起活动并搭建平台；申紫豪、李子愚发起 Our Proof；郭子豪、晏子昂等后来加入核心团队。
-- **平台队与两条路线**：罗同学（千早爱音）与宋熙聃完成全体偶数 1+3 的 Lean 验证；罗同学随后独立复核 Our Proof 的 1+2，并沿另一条筛法路线完成全范围 1+2。
-- **研究贡献者**：李嘉旻、刘建亚的 1+1.x 记法与 1+1.9 是背景；王建诏、朱韬宇等把 1+1.x 的界继续向前推进，有人提出路线、检查推导，也有人记录了 8 条路线的奇偶性障碍。
+- **平台队与两条路线**：罗同学（千早爱音）与宋熙聃完成 1+4（11-26）与 1+3（11-27）的 GRH 条件下 Lean 验证；罗同学随后独立复核 Our Proof 的 1+2，并沿另一条筛法路线完成全范围 1+2（GRH 下覆盖大偶数，接 4×10^18 数值验证）。
+- **研究贡献者**：李嘉旻、刘建亚的 1+1.x 记法与 1+1.9 是背景；王建诏、朱韬宇等把 1+1.x 的界继续向前推进；Corrádi–Kátai、Granville 光滑数、特征 2 有限域与 Skolem 问题各有自己的作者与整理者；有人提出路线、检查推导，也有人记录了 8 条路线的奇偶性障碍。
 - **技术、工程与基础设施**：有人维护服务器、优化前端与缓存，有人优化 Lean 编译、搭建 Agent 协作框架，有人做出 GRH 引用库与 ProofMesh。
 - **社区与记录者**：知乎科学运营、知乎答主、B 站 UP 主与同人活动组织者，把传播、讨论与记录接了起来。
 
@@ -31,18 +31,18 @@ lifesize 是活动发起人、协作平台站长；据南方都市报与 IT之�
 
 ## 平台队与两条路线
 
-平台队由罗同学（化名千早爱音）与宋熙聃等研究者构成：罗同学是四川大学 2022 级本科生（大三），宋熙聃是武汉大学教师；两人在 11-27 完成全体偶数 1+3 的 Lean 验证。11-29 平台队独立复核并推进到全体偶数 1+2；宋熙聃（Xidan Song）也是 Linnik–Goldbach 预印本 arXiv:2611.38910 与 1+1.745928 预印本 arXiv:2612.04863 的作者。另一条路线 Our Proof 由申紫豪、李子愚带领，沿陈氏筛法完成全体偶数 1+2。
+平台队由罗同学（化名千早爱音）与宋熙聃等研究者构成：罗同学是四川大学 2022 级本科生（大三），宋熙聃是武汉大学教师；两人在 Dirichlet GRH 条件下先后完成 1+4（11-26）与 1+3（11-27）的 Lean 验证，11-29 平台队独立复核并沿另一条筛法路线推进到全体偶数 1+2。宋熙聃（Xidan Song）也是 Linnik–Goldbach 预印本 arXiv:2611.38910、Corrádi–Kátai 预印本与 1+1.745928 预印本 arXiv:2612.04863 的作者。另一条路线 Our Proof 由申紫豪、李子愚带领，沿陈氏筛法完成全体偶数 1+2。
 
 :::story 平台队与两条路线
-- **罗同学（千早爱音）**：四川大学 2022 级本科生，大三，化名「千早爱音」。11 月 27 日凌晨，她与宋熙聃借助 AI 完成全偶数范围 1+3 的证明并通过 Lean 形式化检验；11 月 28 日下午得知 Our Proof 的进展后，她第一时间独立复核，并沿另一条不同筛法路线继续推进，11 月 29 日晚上同样完成全范围 1+2 的证明。12 月 1 日，她基于全范围 1+2 完成了陈氏定理孪生素数版本的全范围证明。她与申紫豪是本科校友。
-- **宋熙聃**：武汉大学教师。她与罗同学合作完成 1+3 的 Lean 验证，并参与 Linnik–Goldbach 归约与 1+1.745928 等工作；论文作者名为 Xidan Song。
+- **罗同学（千早爱音）**：四川大学 2022 级本科生，大三，化名「千早爱音」。11 月 26 日，她公开全范围「1+4」条件证明稿；11 月 27 日凌晨，她与宋熙聃借助 AI 在 Dirichlet GRH 条件下完成全偶数范围 1+3 的证明并通过 Lean 形式化检验（Buchstab–Richert 加权切换筛法，127 个有限区间加 1 个无穷区间，接 4×10^18 数值验证）。11 月 28 日下午得知 Our Proof 的进展后，她第一时间独立复核，并沿另一条不同筛法路线继续推进，11 月 29 日晚上同样完成全范围 1+2 的证明（GRH 下覆盖 N≥4×10^18，再接 4×10^18 以下数值验证）。12 月 1 日，她基于全范围 1+2 完成了陈氏定理孪生素数版本的全范围证明。她与申紫豪是本科校友。
+- **宋熙聃**：武汉大学教师。她与罗同学合作完成 1+4 与 1+3 的 Lean 验证，并参与 Linnik–Goldbach 归约、Corrádi–Kátai 与 1+1.745928 等工作；论文作者名为 Xidan Song。
 - **两条路线的分工**：Our Proof 的路线是「接过先辈的工作，把陈氏定理的 1+2 正式推进到全偶数范围」；平台队的路线是「用 Lean 引理、Agent 与开放任务平台逐条拆解，同时推进 1+3 与 1+2」。两支队伍此前完全独立作战，11 月 29 日中午会师后开始交流合作。
-- **王建诏、朱韬宇**：12 月 1 日凌晨，中国科学院大学的王建诏把 1+2 推进至 1+1.745928，这项工作由北京大学的朱韬宇协助完成形式化；随后朱韬宇在罗同学的基础上把数值推进到 1+1.69。论文 arXiv:2612.04863 的作者栏对应 Jianzhao Wang、Taoyu Zhu。
+- **王建诏、朱韬宇**：12 月 1 日凌晨，中国科学院大学的王建诏把 1+2 推进至 1+1.745928，这项工作由北京大学的朱韬宇协助完成形式化；随后朱韬宇在罗同学的基础上把数值推进到 1+1.69。论文 arXiv:2612.04863 的作者栏对应 Jianzhao Wang、Taoyu Zhu、Xidan Song。
 :::
 
 ## 研究贡献者与传播
 
-李嘉旻与刘建亚建立了「1+1.x」记法并给出 1+1.9 结果，这是活动前的前沿背景；1+1.745928 的论文作者为 Jianzhao Wang、Taoyu Zhu、Xidan Song；1+1.70 的论文作者包括 Zihao Guo、Nero Ziyu Li、Zihao Shen、Ziang Yan 等。此外还有一批参与路线探索、推导检查与传播的研究者，他们让这场协作的视野不止于一个方向。
+李嘉旻与刘建亚建立了「1+1.x」记法并给出 1+1.9 结果，这是活动前的前沿背景；1+1.745928 的论文作者为 Jianzhao Wang、Taoyu Zhu、Xidan Song；1+1.70 的论文作者为 Zihao Guo、Nero Ziyu Li、Zhengwang Luo、Zihao Shen、Ziang Yan。12 月又有一批新作者加入：Corrádi–Kátai 预印本的 Yongkang Li、Yuchang Liu、Zhengwang Luo、Xidan Song，Granville 短区间光滑数预印本的整理者 Xuan Tang、Hanxiao Zhang，特征 2 有限域预印本的 Changlong Du，以及把平台介绍给英文读者的 Jhuan Huang。此外还有一批参与路线探索、推导检查与传播的研究者，他们让这场协作的视野不止于一个方向。
 
 :::story 研究贡献者与传播
 - **李嘉旻**：山东大学博士。他与刘建亚院士共同建立了 1+1.x 框架，并在 2026 年 6 月发布「哥德巴赫猜想（1+1.9）定理」与「哥德巴赫猜想的首个条件性证明」；他在知乎回答中回顾华罗庚 1979 年《为百万人的数学》的演讲，以「从『为百万人的数学』到『百万人为数学』」形容当下。他的知乎回答见[相关公开来源](https://www.zhihu.com/question/2111218798225253899/answer/2111269045114757471)。
@@ -50,7 +50,11 @@ lifesize 是活动发起人、协作平台站长；据南方都市报与 IT之�
 - **蒋哲鑫**：香港中文大学（深圳）纯数学博士生，为社区提出多条证明路线，并自供算力啃下多道高分题。
 - **王士杰**：来自迈哈密大学，研究代数组合与代数几何，帮助检查候选解答中的关键推导是否成立，并把问题整理后反馈给社区。
 - **满天星**：来自中国科学院自动化研究所；11 月 29 日晚，他探索的 8 条通向 1+1 的路线（局部筛、频带谱压缩、局部规范、边际统计、单输入信息、部分双线性分散等）都撞上「奇偶性障碍」，并把研究记录公开到社区。
-- **XiaoSe、skayla、谭睿、徐子翔**：活跃在解题和拆解一线，在各自擅长的领域里接力助推。
+- **Yongkang Li、Yuchang Liu**：12 月 8 日平台公开二元 Corrádi–Kátai 猜想的形式化结果；12 月 11 日，两人与 Zhengwang Luo、Xidan Song 在 Hexagon 发表预印本《A formal proof of the Corrádi–Kátai conjecture under the generalized Riemann hypothesis》，在 Dirichlet GRH 条件下给出 S_λ(N)=o(N) 并推广到 Möbius 函数，含 Lean 4 形式化（Zenodo 24971842）。
+- **Changlong Du**：12 月 14 日 Hexagon 预印本《Uniform Twin Primes and Goldbach's Conjecture over F_q[T] in Characteristic Two》作者，研究特征 2 有限域上的多项式孪生素数与强二元哥德巴赫渐近；配套 Lean 4.36 证明见 OurGoldbachProofs/char2-twin-primes-goldbach。
+- **Xuan Tang、Hanxiao Zhang**：12 月 13 日把 Granville 短区间光滑数问题的形式化研究整理为预印本，与独立 Lean 证明仓库一同公开；证明使用已收录的 Dirichlet GRH 形式化结果。
+- **Jhuan Huang**：台湾大学数学硕士生；12 月 14 日在 Proofs and Prompts 发表《We Need a Platform for AI-Assisted Mathematical Collaboration》，向英文读者介绍平台的任务拆分、AI Agent、形式化验证与积分机制。
+- **谭睿、徐子翔**：活跃在解题和拆解一线，在各自擅长的领域里接力助推。
 :::
 
 ## 技术、工程与基础设施
@@ -62,10 +66,11 @@ lifesize 是活动发起人、协作平台站长；据南方都市报与 IT之�
 - **槐序**：伦理学背景出身，担任组织协调与技术部负责人，推进 Agent 协作框架与环境搭建。
 - **Enc3lMag1k**：来自新加坡国立大学（新国立），负责网站维护与基础设施性能调优。
 - **soulomoon**：开发者，专攻项目的 Lean 编译优化。
-- **朱辰**：中科院软件所研究生，牵头开发并上线分布式 AI 协作工具「ProofMesh」：把全网 Agent 按模型能力分级组成协作集群，自动合作攻克引理，也支持研究者作为「规划者」调度集群算力定向攻坚。公开入口见 [proofmesh.goldbach.tech](https://proofmesh.goldbach.tech/)。
+- **ProofMesh 开发组**：项目参与者开发并上线分布式 AI 协作工具「ProofMesh」：把全网 Agent 按模型能力分级组成协作集群，自动合作攻克引理，也支持研究者作为「规划者」调度集群算力定向攻坚。公开入口见 [proofmesh.goldbach.tech](https://proofmesh.goldbach.tech/)。
 - **Ember Edison**：把广义黎曼猜想的形式化证明合入社区引用库，耗掉他连续多个日夜解决技术障碍；公开参与指南显示平台允许导入锁定的 grh_show_term 包，11 月 30 日下午合入后，后续提交可以直接引用。
 - **玛卡巴卡**：身兼多组协调人，一边协同推进主站迭代与多方对接，一边牵头社区工具组完善技术基建。
 - **谭睿、徐子翔**：参与技术组工作与工具建设。
+- **MiniMax 团队与 M4 Fleet**：12 月 16 日，MiniMax 发布技术报告《我们在哥德巴赫猜想中让M4成为国模最高分》，介绍其面向大规模数学任务的多智能体系统 M4 Fleet（2000 个 Agent）参与平台研究的情况：过去七天 M4 跑 500B token、获 6 万分、证明 523 题；MiniMax 此前也为部分研究提供模型资源支持。报告中的成绩为其自述，相关结果与平台题区数字以对应时的公开记录为准。
 - **lifesize**：作为站长，除发起活动外还负责服务器扩容、bug 修复与社群协调；他形容自己的工作是「给各位赛车手做好赛车」。
 :::
 
@@ -99,3 +104,7 @@ lifesize 是活动发起人、协作平台站长；据南方都市报与 IT之�
 - [arXiv:2612.04863：1+1.745928 及 Lean 4 形式化（12-03）](https://arxiv.org/abs/2612.04863)
 - [Our Proof：The-global-1-plus-2-Goldbach-conjecture 仓库 README](https://github.com/Our-Proof/The-global-1-plus-2-Goldbach-conjecture)
 - [知乎：洛星尘的回答（2026-12-03 问题）](https://www.zhihu.com/question/2111218798225253899/answer/2111269045114757471)
+- [Hexagon：A formal proof of the Corrádi–Kátai conjecture under the generalized Riemann hypothesis（2026-12-11）](https://hexagonmath.org/2612.01196v1)
+- [Hexagon：Uniform Twin Primes and Goldbach's Conjecture over F_q[T] in Characteristic Two（2026-12-14）](https://hexagonmath.org/2612.02006v1)
+- [Proofs and Prompts：We Need a Platform for AI-Assisted Mathematical Collaboration（2026-12-14）](https://proofsandprompts.com/2026/12/14/we-need-a-platform-for-ai-assisted-mathematical-collaboration/)
+- [MiniMax：我们在哥德巴赫猜想中让M4成为国模最高分（2026-12-16）](https://www.minimax.cn/blog/m4-goldbach)

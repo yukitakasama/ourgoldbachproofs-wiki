@@ -18,7 +18,7 @@
 
 引用信源库 *Goldbach Conjecture AI Crowdsourcing / Our Proof — Source Registry* 时，请保留 **“Source Registry by yukitakasama, CC BY 4.0”** 并链接 <https://github.com/yukitakasama/goldbach-sources>。
 
-`wikimedia/` 中的中文维基百科条目草稿（Markdown 与 wikitext）、提交说明与关注度评估同样按 CC BY 4.0 授权、署名 yukitakasama（DSH 智能体协助编写）；它们是**未提交草稿**，不并入 `content/pages/`、审阅稿或站点；提交与再利用前须按 [wikimedia/提交说明与关注度评估.md](wikimedia/提交说明与关注度评估.md) 复核来源、关注度与利益冲突，并遵守维基百科的许可与引用要求。
+`wikimedia/` 中的中文维基百科条目草稿（Markdown 与 wikitext，条目主体为哥德巴赫开放数学猜想协作平台）、提交说明与关注度评估同样按 CC BY 4.0 授权、署名 yukitakasama（DSH 智能体协助编写）；它们是**未提交草稿**，不并入 `content/pages/`、审阅稿或站点；提交与再利用前须按 [wikimedia/提交说明与关注度评估.md](wikimedia/提交说明与关注度评估.md) 复核来源、关注度与利益冲突，并遵守维基百科的许可与引用要求。
 
 `encyclopedia/` 是 OurGoldbachProofs 自建百科站（ourgoldbachproofs百科），以 OurGoldbachProofs 第一视角编写，在目录、构建链与产物上与 `wikimedia/`、`site/`、`content/`、`research/` 技术隔离：其源码、构建产物与预览不引用 Wikimedia 草稿、公开 Wiki 页面或研究底稿；自建站不得作为 Wikimedia 草稿的来源，Wikimedia 草稿也不得引用自建站或本仓库。
 

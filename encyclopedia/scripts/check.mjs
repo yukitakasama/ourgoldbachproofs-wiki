@@ -159,7 +159,10 @@ for (const file of pageFiles) {
     if (/(^|\/)(wikimedia|content|research|site)\//.test(v)) fail(file + ': 检测到跨版本路径引用 ' + v);
     if (v.startsWith('/')) fail(file + ': 禁止站点根绝对路径 ' + v);
   }
-  if (/(wikimedia|content|research|site)\/[A-Za-z0-9_./-]+\.(md|html|js|json|css)/.test(body)) {
+  // Strip external URLs first: a GitHub URL such as .../research/checkpoint/proof.md
+  // is an external link, not a reference to another version directory in this repo.
+  const bodyNoUrls = body.replace(/https?:\/\/[^\s)\]"'<>]+/g, '');
+  if (/(wikimedia|content|research|site)\/[A-Za-z0-9_./-]+\.(md|html|js|json|css)/.test(bodyNoUrls)) {
     fail(file + ': 正文疑似引用其他版本文件路径');
   }
 
