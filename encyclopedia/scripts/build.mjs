@@ -342,6 +342,56 @@ function renderPager(pages, index) {
   return '<nav class="pager" aria-label="相邻页面">' + prevHtml + nextHtml + '</nav>';
 }
 
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+// 页头装饰：确定性生成的协作星图（无文字、无外部资源、每页不同）
+function constellationSvg(seed) {
+  const rnd = mulberry32(seed * 7919 + 17);
+  const pts = [];
+  for (let i = 0; i < 24; i += 1) pts.push([40 + rnd() * 320, 40 + rnd() * 320]);
+  const lines = [];
+  const seen = new Set();
+  for (let i = 0; i < pts.length; i += 1) {
+    for (let j = i + 1; j < pts.length; j += 1) {
+      const d = Math.hypot(pts[i][0] - pts[j][0], pts[i][1] - pts[j][1]);
+      if (d < 92 && !seen.has(i + '-' + j)) { seen.add(i + '-' + j); lines.push([i, j]); }
+    }
+  }
+  const arcs = [];
+  for (let k = 0; k < 4; k += 1) {
+    const a = Math.floor(rnd() * pts.length);
+    const b = Math.floor(rnd() * pts.length);
+    if (a !== b) arcs.push([a, b]);
+  }
+  const parts = ['<svg class="page-head-net" viewBox="0 0 400 400" aria-hidden="true" focusable="false">'];
+  for (const [i, j] of lines) {
+    parts.push('<line class="net-line" x1="' + pts[i][0].toFixed(1) + '" y1="' + pts[i][1].toFixed(1) + '" x2="' + pts[j][0].toFixed(1) + '" y2="' + pts[j][1].toFixed(1) + '"/>');
+  }
+  for (const [i, j] of arcs) {
+    const mx = (pts[i][0] + pts[j][0]) / 2 + (rnd() - 0.5) * 120;
+    const my = (pts[i][1] + pts[j][1]) / 2 + (rnd() - 0.5) * 120;
+    parts.push('<path class="net-arc" d="M' + pts[i][0].toFixed(1) + ' ' + pts[i][1].toFixed(1) + ' Q' + mx.toFixed(1) + ' ' + my.toFixed(1) + ' ' + pts[j][0].toFixed(1) + ' ' + pts[j][1].toFixed(1) + '"/>');
+  }
+  pts.forEach((p, i) => {
+    const cls = i % 5 === 0 ? 'net-dot net-dot-gold' : 'net-dot';
+    const r = i % 5 === 0 ? 3 : 1.9 + (i % 3) * 0.5;
+    parts.push('<circle class="' + cls + '" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="' + r.toFixed(1) + '"/>');
+  });
+  parts.push('</svg>');
+  return parts.join('');
+}
+
+function footerNavHtml(pages) {
+  return pages.map((p, i) => '<a href="' + p.slug + '.html"><span class="footer-link-no">' + String(i + 1).padStart(2, '0') + '</span>' + escapeHtml(p.nav) + '</a>').join('');
+}
+
 function headerHtml(pages, currentSlug, currentTitle) {
   const nav = renderNav(pages, currentSlug);
   const brandMark = config.brand && config.brand.mark ? config.brand.mark : '1+1';
@@ -362,6 +412,7 @@ function headerHtml(pages, currentSlug, currentTitle) {
     '      <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobile-drawer"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></button>',
     '    </div>',
     '  </div>',
+    '  <div class="read-progress" aria-hidden="true"><span id="read-progress-bar"></span></div>',
     '</header>',
     '<div class="mobile-drawer" id="mobile-drawer" hidden>',
     '  <nav class="mobile-nav" aria-label="移动端导航">' + nav + '</nav>',
@@ -378,7 +429,7 @@ function headerHtml(pages, currentSlug, currentTitle) {
   ].join('\n');
 }
 
-function footerHtml(currentTitle) {
+function footerHtml(pages) {
   const license = config.license || {};
   return [
     '<footer class="site-footer">',
@@ -388,12 +439,21 @@ function footerHtml(currentTitle) {
     '      <p class="footer-statement">' + escapeHtml(config.footerStatement || '') + '</p>',
     '      <p class="footer-note">本站由 OurGoldbachProofs 维护，记录我们的历程、成果与参与者。</p>',
     '    </div>',
+    '    <nav class="footer-nav" aria-label="页脚导航">',
+    '      <p class="footer-col-title">阅读本站</p>',
+    '      <div class="footer-links">' + footerNavHtml(pages) + '</div>',
+    '    </nav>',
     '    <div class="footer-meta">',
     '      <p><strong>资料快照</strong> ' + escapeHtml(config.snapshot || '') + ' · 动态核对至 ' + escapeHtml(config.verified || '') + '</p>',
     '      <p><strong>许可</strong> 正文 ' + escapeHtml(license.content || 'CC BY 4.0') + ' · 代码 ' + escapeHtml(license.code || 'MIT') + '</p>',
     '      <p><strong>署名</strong> ' + escapeHtml(license.author || '') + '</p>',
     '      <p class="footer-quote">哥德巴赫猜想仍是开放问题，我们的协作仍在继续。</p>',
     '    </div>',
+    '  </div>',
+    '  <div class="container footer-base">',
+    '    <span>© 2026 OurGoldbachProofs</span>',
+    '    <span class="footer-orn" aria-hidden="true">✦</span>',
+    '    <span>1 + 1，仍在继续。</span>',
     '  </div>',
     '</footer>',
   ].join('\n');
@@ -411,10 +471,13 @@ function pageShell(page, pages, contentHtml, toc, index) {
     mainContent = [
       '<main id="main" class="site-main">',
       '  <section class="page-head">',
+      '    ' + constellationSvg(index + 1),
+      '    <span class="chapter-no" aria-hidden="true">' + String(index + 1).padStart(2, '0') + '</span>',
       '    <div class="container">',
-      '      <p class="kicker">' + escapeHtml(page.kicker) + '</p>',
+      '      <p class="kicker"><span class="eyebrow-dot" aria-hidden="true"></span>' + escapeHtml(page.kicker) + '</p>',
       '      <h1>' + escapeHtml(page.title) + '</h1>',
       '      <p class="page-desc">' + escapeHtml(page.description) + '</p>',
+      '      <p class="page-meta"><span class="meta-ch">第 ' + String(index + 1).padStart(2, '0') + ' 章 · 共 ' + String(pages.length).padStart(2, '0') + ' 章</span><span class="meta-ch">约 ' + (page.readMin || 1) + ' 分钟读完</span><span class="meta-ch">资料快照 ' + escapeHtml(config.snapshot || '') + ' · 核对至 ' + escapeHtml(config.verified || '') + '</span></p>',
       '    </div>',
       '  </section>',
       '  <div class="container layout">',
@@ -445,7 +508,7 @@ function pageShell(page, pages, contentHtml, toc, index) {
     '<body class="page-' + page.slug + '">',
     headerHtml(pages, page.slug, page.title),
     mainContent,
-    footerHtml(page.title),
+    footerHtml(pages),
     '<script src="search-index.js" defer></script>',
     '<script src="assets/app.js" defer></script>',
     '</body>',
@@ -478,6 +541,8 @@ function build() {
     } catch (err) {
       throw new Error(page.file + ': ' + err.message);
     }
+    const bodyChars = page.body.replace(/\s+/g, '').length;
+    page.readMin = Math.max(1, Math.round(bodyChars / 420));
     const html = pageShell(page, pages, contentHtml, state.toc, idx);
     fs.writeFileSync(path.join(DIST, page.slug + '.html'), html + '\n');
     stats.pages += 1;

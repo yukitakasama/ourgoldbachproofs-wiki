@@ -22,7 +22,7 @@
 - **直接打开站点**：[site/dist/index.html](site/dist/index.html) —— 克隆或下载后双击即可离线使用（`file://`），无外部 CDN、字体或网络请求。
 - **页面源码**：[content/pages/](content/pages/)。
 - **信源清单**：[content/pages/sources.md](content/pages/sources.md)（90 条参考条目）。
-- **自建百科站源码与产物**：[encyclopedia/](encyclopedia/) —— OurGoldbachProofs 第一视角的 8 页（首页、项目历程、成果与验证、参与者群像、平台与工具、时间线、档案、关于本站），可直接打开 [encyclopedia/dist/index.html](encyclopedia/dist/index.html)；预览截图见 [encyclopedia/preview/](encyclopedia/preview/)。
+- **自建百科站源码与产物**：[encyclopedia/](encyclopedia/) —— OurGoldbachProofs 第一视角的 8 页（首页、项目历程、成果与验证、参与者群像、平台与工具、时间线、档案、关于本站）。视觉主题为「Goldbach 星图 / 素数之弦」：首页用 canvas 绘出 2026 的全部 32 组素数对并轮播高亮，配素数对跑马灯；内页有随机星图页头、章节巨号、侧记卡、阅读进度条、回到顶部进度环与明暗主题。可直接打开 [encyclopedia/dist/index.html](encyclopedia/dist/index.html)；预览截图见 [encyclopedia/preview/](encyclopedia/preview/)。
 - **Wikimedia 草稿**：[wikimedia/](wikimedia/) —— 以平台为主体的中文维基百科独立条目草稿（[哥德巴赫开放数学猜想协作平台.md](wikimedia/哥德巴赫开放数学猜想协作平台.md) / `.wikitext`）、提交说明与关注度/利益冲突评估；已与 L_TruthSon 的维基用户页草稿同步，只引公开来源，不并入站内页面，尚未提交。
 - **完整压缩包**：[Releases](https://github.com/yukitakasama/ourgoldbachproofs-wiki/releases/latest)（含 `review/`、`content/`、`research/`、`wikimedia/`、`site/`、`encyclopedia/`，不含 `node_modules`）。
 

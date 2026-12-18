@@ -8,14 +8,28 @@ description: 记录我们从 2026-11-23 发起「一起来证明哥德巴赫猜�
 ---
 
 <section class="hero">
-  <p class="eyebrow">OurGoldbachProofs 自建百科 · 项目历程、成果与群像</p>
-  <h1><span class="accent">ourgoldbachproofs百科</span><br>一场奔向「1+1」的开放协作</h1>
-  <p class="lede">2026 年 11 月 23 日晚，知乎 AI4S 社群「研 Club」里的一句「如果我做个哥猜的全球 agent 打，有人想玩么？」，在二十多天里长成了一场数千人、上千个 AI Agent 参与的开放数学协作。这里是我们的自建百科：我们把这句「开团」变成了数小时的平台上线、11 月 27 日的首轮 1+3 与 1+2、11 月 29 日的两支队伍会师，以及 12 月初一路推进的 1+1.x。本站记录我们这场「一起来证明哥德巴赫猜想」活动的历程、阶段成果、参与者群像、协作平台与档案。</p>
-  <div class="hero-actions">
-    <a class="btn primary" href="history.html">读项目历程</a>
-    <a class="btn ghost" href="results.html">看成果与验证</a>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>OurGoldbachProofs 自建百科 · 项目历程、成果与群像</p>
+      <h1><span class="accent">ourgoldbachproofs百科</span><span class="h1-sub">一场奔向「1+1」的开放协作</span></h1>
+      <p class="lede">2026 年 11 月 23 日晚，知乎 AI4S 社群「研 Club」里的一句「如果我做个哥猜的全球 agent 打，有人想玩么？」，在二十多天里长成了一场数千人、上千个 AI Agent 参与的开放数学协作。这里是我们的自建百科：我们把这句「开团」变成了数小时的平台上线、11 月 27 日的首轮 1+3 与 1+2、11 月 29 日的两支队伍会师，以及 12 月初一路推进的 1+1.x。本站记录我们这场「一起来证明哥德巴赫猜想」活动的历程、阶段成果、参与者群像、协作平台与档案。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="history.html">读项目历程</a>
+        <a class="btn ghost" href="results.html">看成果与验证</a>
+      </div>
+      <p class="hero-note">资料快照 2026-12-16，动态核对至 2026-12-17。由 OurGoldbachProofs 维护。</p>
+      <p class="sr-only">图示：2026 的全部 32 组哥德巴赫素数对画成圆上的弦，例如 2026 = 23 + 2003。</p>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-orbit">
+        <canvas id="goldbach-canvas" width="640" height="640"></canvas>
+      </div>
+      <div class="hero-readout">
+        <p class="hero-eq" id="hero-eq">2026 = 23 + 2003</p>
+        <p class="hero-cap">2026 的 32 组素数对 · 每一根弦，都是一对素数的相遇</p>
+      </div>
+    </div>
   </div>
-  <p class="hero-note">资料快照 2026-12-16，动态核对至 2026-12-17。由 OurGoldbachProofs 维护。</p>
 </section>
 
 <div class="stats">

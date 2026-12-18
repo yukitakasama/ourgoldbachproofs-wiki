@@ -33,6 +33,7 @@
       <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobile-drawer"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></button>
     </div>
   </div>
+  <div class="read-progress" aria-hidden="true"><span id="read-progress-bar"></span></div>
 </header>
 <div class="mobile-drawer" id="mobile-drawer" hidden>
   <nav class="mobile-nav" aria-label="移动端导航"><a href="index.html">首页</a>
@@ -55,10 +56,13 @@
 </div>
 <main id="main" class="site-main">
   <section class="page-head">
+    <svg class="page-head-net" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><line class="net-line" x1="333.4" y1="214.2" x2="268.8" y2="204.8"/><line class="net-line" x1="333.4" y1="214.2" x2="320.2" y2="154.8"/><line class="net-line" x1="268.8" y1="204.8" x2="276.9" y2="126.6"/><line class="net-line" x1="268.8" y1="204.8" x2="320.2" y2="154.8"/><line class="net-line" x1="268.8" y1="204.8" x2="218.8" y2="140.4"/><line class="net-line" x1="268.8" y1="204.8" x2="229.9" y2="217.0"/><line class="net-line" x1="276.9" y1="126.6" x2="232.2" y2="55.1"/><line class="net-line" x1="276.9" y1="126.6" x2="320.2" y2="154.8"/><line class="net-line" x1="276.9" y1="126.6" x2="218.8" y2="140.4"/><line class="net-line" x1="276.9" y1="126.6" x2="216.5" y2="114.5"/><line class="net-line" x1="276.9" y1="126.6" x2="279.5" y2="107.0"/><line class="net-line" x1="276.9" y1="126.6" x2="223.0" y2="91.5"/><line class="net-line" x1="276.9" y1="126.6" x2="287.0" y2="91.3"/><line class="net-line" x1="232.2" y1="55.1" x2="218.8" y2="140.4"/><line class="net-line" x1="232.2" y1="55.1" x2="216.5" y2="114.5"/><line class="net-line" x1="232.2" y1="55.1" x2="184.7" y2="42.1"/><line class="net-line" x1="232.2" y1="55.1" x2="279.5" y2="107.0"/><line class="net-line" x1="232.2" y1="55.1" x2="223.0" y2="91.5"/><line class="net-line" x1="232.2" y1="55.1" x2="155.8" y2="47.7"/><line class="net-line" x1="232.2" y1="55.1" x2="287.0" y2="91.3"/><line class="net-line" x1="162.2" y1="219.7" x2="229.9" y2="217.0"/><line class="net-line" x1="162.2" y1="219.7" x2="126.0" y2="238.9"/><line class="net-line" x1="162.2" y1="219.7" x2="145.3" y2="234.3"/><line class="net-line" x1="162.2" y1="219.7" x2="139.8" y2="268.3"/><line class="net-line" x1="162.2" y1="219.7" x2="161.2" y2="153.3"/><line class="net-line" x1="320.2" y1="154.8" x2="279.5" y2="107.0"/><line class="net-line" x1="320.2" y1="154.8" x2="287.0" y2="91.3"/><line class="net-line" x1="218.8" y1="140.4" x2="216.5" y2="114.5"/><line class="net-line" x1="218.8" y1="140.4" x2="229.9" y2="217.0"/><line class="net-line" x1="218.8" y1="140.4" x2="279.5" y2="107.0"/><line class="net-line" x1="218.8" y1="140.4" x2="223.0" y2="91.5"/><line class="net-line" x1="218.8" y1="140.4" x2="161.2" y2="153.3"/><line class="net-line" x1="218.8" y1="140.4" x2="287.0" y2="91.3"/><line class="net-line" x1="216.5" y1="114.5" x2="184.7" y2="42.1"/><line class="net-line" x1="216.5" y1="114.5" x2="279.5" y2="107.0"/><line class="net-line" x1="216.5" y1="114.5" x2="223.0" y2="91.5"/><line class="net-line" x1="216.5" y1="114.5" x2="155.8" y2="47.7"/><line class="net-line" x1="216.5" y1="114.5" x2="161.2" y2="153.3"/><line class="net-line" x1="216.5" y1="114.5" x2="287.0" y2="91.3"/><line class="net-line" x1="229.9" y1="217.0" x2="145.3" y2="234.3"/><line class="net-line" x1="252.5" y1="338.1" x2="314.5" y2="307.5"/><line class="net-line" x1="252.5" y1="338.1" x2="326.9" y2="322.0"/><line class="net-line" x1="252.5" y1="338.1" x2="160.8" y2="333.6"/><line class="net-line" x1="184.7" y1="42.1" x2="223.0" y2="91.5"/><line class="net-line" x1="184.7" y1="42.1" x2="155.8" y2="47.7"/><line class="net-line" x1="126.0" y1="238.9" x2="145.3" y2="234.3"/><line class="net-line" x1="126.0" y1="238.9" x2="139.8" y2="268.3"/><line class="net-line" x1="126.0" y1="238.9" x2="66.4" y2="242.0"/><line class="net-line" x1="43.4" y1="304.5" x2="66.4" y2="242.0"/><line class="net-line" x1="145.3" y1="234.3" x2="139.8" y2="268.3"/><line class="net-line" x1="145.3" y1="234.3" x2="66.4" y2="242.0"/><line class="net-line" x1="145.3" y1="234.3" x2="161.2" y2="153.3"/><line class="net-line" x1="139.8" y1="268.3" x2="66.4" y2="242.0"/><line class="net-line" x1="139.8" y1="268.3" x2="160.8" y2="333.6"/><line class="net-line" x1="279.5" y1="107.0" x2="223.0" y2="91.5"/><line class="net-line" x1="279.5" y1="107.0" x2="287.0" y2="91.3"/><line class="net-line" x1="314.5" y1="307.5" x2="326.9" y2="322.0"/><line class="net-line" x1="223.0" y1="91.5" x2="155.8" y2="47.7"/><line class="net-line" x1="223.0" y1="91.5" x2="161.2" y2="153.3"/><line class="net-line" x1="223.0" y1="91.5" x2="287.0" y2="91.3"/><path class="net-arc" d="M276.9 126.6 Q254.1 85.2 279.5 107.0"/><path class="net-arc" d="M160.8 333.6 Q211.8 324.1 162.2 219.7"/><path class="net-arc" d="M287.0 91.3 Q256.4 114.9 145.3 234.3"/><path class="net-arc" d="M126.0 238.9 Q235.0 180.1 279.5 107.0"/><circle class="net-dot net-dot-gold" cx="333.4" cy="214.2" r="3.0"/><circle class="net-dot" cx="268.8" cy="204.8" r="2.4"/><circle class="net-dot" cx="276.9" cy="126.6" r="2.9"/><circle class="net-dot" cx="232.2" cy="55.1" r="1.9"/><circle class="net-dot" cx="162.2" cy="219.7" r="2.4"/><circle class="net-dot net-dot-gold" cx="320.2" cy="154.8" r="3.0"/><circle class="net-dot" cx="218.8" cy="140.4" r="1.9"/><circle class="net-dot" cx="216.5" cy="114.5" r="2.4"/><circle class="net-dot" cx="229.9" cy="217.0" r="2.9"/><circle class="net-dot" cx="252.5" cy="338.1" r="1.9"/><circle class="net-dot net-dot-gold" cx="184.7" cy="42.1" r="3.0"/><circle class="net-dot" cx="126.0" cy="238.9" r="2.9"/><circle class="net-dot" cx="43.4" cy="304.5" r="1.9"/><circle class="net-dot" cx="145.3" cy="234.3" r="2.4"/><circle class="net-dot" cx="139.8" cy="268.3" r="2.9"/><circle class="net-dot net-dot-gold" cx="279.5" cy="107.0" r="3.0"/><circle class="net-dot" cx="314.5" cy="307.5" r="2.4"/><circle class="net-dot" cx="326.9" cy="322.0" r="2.9"/><circle class="net-dot" cx="223.0" cy="91.5" r="1.9"/><circle class="net-dot" cx="155.8" cy="47.7" r="2.4"/><circle class="net-dot net-dot-gold" cx="66.4" cy="242.0" r="3.0"/><circle class="net-dot" cx="161.2" cy="153.3" r="1.9"/><circle class="net-dot" cx="287.0" cy="91.3" r="2.4"/><circle class="net-dot" cx="160.8" cy="333.6" r="2.9"/></svg>
+    <span class="chapter-no" aria-hidden="true">06</span>
     <div class="container">
-      <p class="kicker">2026-11-20 至 12-17 · 逐日可查</p>
+      <p class="kicker"><span class="eyebrow-dot" aria-hidden="true"></span>2026-11-20 至 12-17 · 逐日可查</p>
       <h1>时间线</h1>
       <p class="page-desc">按日期排列哥德巴赫开放数学猜想协作平台、Our Proof、论文预印本、形式化成果与 OurGoldbachProofs 组织的关键事件。</p>
+      <p class="page-meta"><span class="meta-ch">第 06 章 · 共 08 章</span><span class="meta-ch">约 26 分钟读完</span><span class="meta-ch">资料快照 2026-12-16 · 核对至 2026-12-17</span></p>
     </div>
   </section>
   <div class="container layout">
@@ -91,12 +95,21 @@
       <p class="footer-statement">本站是 OurGoldbachProofs 自建百科，以我们的视角记录这场奔向「1+1」的开放协作。</p>
       <p class="footer-note">本站由 OurGoldbachProofs 维护，记录我们的历程、成果与参与者。</p>
     </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <p class="footer-col-title">阅读本站</p>
+      <div class="footer-links"><a href="index.html"><span class="footer-link-no">01</span>首页</a><a href="history.html"><span class="footer-link-no">02</span>历程</a><a href="results.html"><span class="footer-link-no">03</span>成果</a><a href="people.html"><span class="footer-link-no">04</span>群像</a><a href="platform.html"><span class="footer-link-no">05</span>平台</a><a href="timeline.html"><span class="footer-link-no">06</span>时间线</a><a href="archive.html"><span class="footer-link-no">07</span>档案</a><a href="sources.html"><span class="footer-link-no">08</span>关于</a></div>
+    </nav>
     <div class="footer-meta">
       <p><strong>资料快照</strong> 2026-12-16 · 动态核对至 2026-12-17</p>
       <p><strong>许可</strong> 正文 CC BY 4.0 · 代码 MIT</p>
       <p><strong>署名</strong> yukitakasama（DSH 智能体协助编写）</p>
       <p class="footer-quote">哥德巴赫猜想仍是开放问题，我们的协作仍在继续。</p>
     </div>
+  </div>
+  <div class="container footer-base">
+    <span>© 2026 OurGoldbachProofs</span>
+    <span class="footer-orn" aria-hidden="true">✦</span>
+    <span>1 + 1，仍在继续。</span>
   </div>
 </footer>
 <script src="search-index.js" defer></script>
